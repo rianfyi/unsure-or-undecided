@@ -1,0 +1,910 @@
+{
+ "constituents": [
+  {
+   "hyp": "H1",
+   "stratum": "N",
+   "arm": "DA-1",
+   "theta_hat": -1.5538890765882087,
+   "p": 9.999000099990002e-05,
+   "bound97_5": -1.446129935684192,
+   "n_pairs": 150,
+   "missing_worlds": 0,
+   "degenerate": false
+  },
+  {
+   "hyp": "H1",
+   "stratum": "N",
+   "arm": "DA-2",
+   "theta_hat": -1.5968651288900653,
+   "p": 9.999000099990002e-05,
+   "bound97_5": -1.4957033041629277,
+   "n_pairs": 150,
+   "missing_worlds": 0,
+   "degenerate": false
+  },
+  {
+   "hyp": "H1",
+   "stratum": "N",
+   "arm": "ET-1",
+   "theta_hat": -0.7752768482740603,
+   "p": 9.999000099990002e-05,
+   "bound97_5": -0.6735085750598065,
+   "n_pairs": 150,
+   "missing_worlds": 0,
+   "degenerate": false
+  },
+  {
+   "hyp": "H1",
+   "stratum": "N",
+   "arm": "ET-2",
+   "theta_hat": -0.5885378661554974,
+   "p": 9.999000099990002e-05,
+   "bound97_5": -0.4812532949497187,
+   "n_pairs": 150,
+   "missing_worlds": 0,
+   "degenerate": false
+  },
+  {
+   "hyp": "H1",
+   "stratum": "M",
+   "arm": "DA-1",
+   "theta_hat": -2.316604045250687,
+   "p": 9.999000099990002e-05,
+   "bound97_5": -2.2184304671236177,
+   "n_pairs": 150,
+   "missing_worlds": 0,
+   "degenerate": false
+  },
+  {
+   "hyp": "H1",
+   "stratum": "M",
+   "arm": "DA-2",
+   "theta_hat": -2.321129042950854,
+   "p": 9.999000099990002e-05,
+   "bound97_5": -2.2167967598480596,
+   "n_pairs": 150,
+   "missing_worlds": 0,
+   "degenerate": false
+  },
+  {
+   "hyp": "H1",
+   "stratum": "M",
+   "arm": "ET-1",
+   "theta_hat": -1.7363894092449275,
+   "p": 9.999000099990002e-05,
+   "bound97_5": -1.6162076470802602,
+   "n_pairs": 150,
+   "missing_worlds": 0,
+   "degenerate": false
+  },
+  {
+   "hyp": "H1",
+   "stratum": "M",
+   "arm": "ET-2",
+   "theta_hat": -1.5516070044631392,
+   "p": 9.999000099990002e-05,
+   "bound97_5": -1.43991241808772,
+   "n_pairs": 150,
+   "missing_worlds": 0,
+   "degenerate": false
+  },
+  {
+   "hyp": "H2",
+   "stratum": "N",
+   "arm": "DA-1-vs-P-1",
+   "theta_hat": -0.3632395846181229,
+   "p": 0.0428957104289571,
+   "bound97_5": -0.2773393152083955,
+   "n_pairs": 150,
+   "missing_worlds": 0,
+   "degenerate": false
+  },
+  {
+   "hyp": "H2",
+   "stratum": "N",
+   "arm": "DA-2-vs-P-2",
+   "theta_hat": -0.2384777820042545,
+   "p": 0.8534146585341466,
+   "bound97_5": -0.14887211960542096,
+   "n_pairs": 150,
+   "missing_worlds": 0,
+   "degenerate": false
+  },
+  {
+   "hyp": "H2",
+   "stratum": "M",
+   "arm": "DA-1-vs-P-1",
+   "theta_hat": 0.01718479165387818,
+   "p": 1.0,
+   "bound97_5": 0.09989316287035224,
+   "n_pairs": 150,
+   "missing_worlds": 0,
+   "degenerate": false
+  },
+  {
+   "hyp": "H2",
+   "stratum": "M",
+   "arm": "DA-2-vs-P-2",
+   "theta_hat": 0.04154313439892934,
+   "p": 1.0,
+   "bound97_5": 0.11937032193749143,
+   "n_pairs": 150,
+   "missing_worlds": 0,
+   "degenerate": false
+  },
+  {
+   "hyp": "H3p",
+   "stratum": "E",
+   "arm": "ET-1",
+   "theta_hat": 0.02666666666666667,
+   "p": 0.03406581352150651,
+   "bound97_5": 0.052,
+   "k_fail": 8,
+   "n_worlds": 300,
+   "per_generator": {
+    "G1": [
+     0,
+     100
+    ],
+    "G2": [
+     0,
+     100
+    ],
+    "G3": [
+     8,
+     100
+    ]
+   }
+  },
+  {
+   "hyp": "H3p",
+   "stratum": "E",
+   "arm": "ET-2",
+   "theta_hat": 0.023333333333333334,
+   "p": 0.015968000797087285,
+   "bound97_5": 0.047,
+   "k_fail": 7,
+   "n_worlds": 300,
+   "per_generator": {
+    "G1": [
+     1,
+     100
+    ],
+    "G2": [
+     0,
+     100
+    ],
+    "G3": [
+     6,
+     100
+    ]
+   }
+  },
+  {
+   "hyp": "H4",
+   "stratum": "N",
+   "arm": "ET-1",
+   "theta_hat": 0.8933333333333333,
+   "p": 0.001685154171544392,
+   "bound97_5": 0.833,
+   "k_conf": 134,
+   "n_worlds": 150,
+   "per_generator": {
+    "G1": [
+     37,
+     50
+    ],
+    "G2": [
+     47,
+     50
+    ],
+    "G3": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "hyp": "H4",
+   "stratum": "N",
+   "arm": "ET-2",
+   "theta_hat": 0.9266666666666666,
+   "p": 1.4778187812535892e-05,
+   "bound97_5": 0.873,
+   "k_conf": 139,
+   "n_worlds": 150,
+   "per_generator": {
+    "G1": [
+     40,
+     50
+    ],
+    "G2": [
+     49,
+     50
+    ],
+    "G3": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "hyp": "H5",
+   "stratum": "E",
+   "arm": "LC-vs-ET-1",
+   "theta_hat": 0.4533333333333333,
+   "p": 9.999000099990002e-05,
+   "bound97_5": 0.41833333333333333,
+   "n_worlds": 300,
+   "degenerate": false
+  },
+  {
+   "hyp": "H5",
+   "stratum": "E",
+   "arm": "LC-vs-ET-2",
+   "theta_hat": 0.4566666666666667,
+   "p": 9.999000099990002e-05,
+   "bound97_5": 0.42333333333333345,
+   "n_worlds": 300,
+   "degenerate": false
+  }
+ ],
+ "hypotheses": {
+  "H1": {
+   "p_max": 9.999000099990002e-05,
+   "holm_reject": true
+  },
+  "H2": {
+   "p_max": 1.0,
+   "holm_reject": false
+  },
+  "H3p": {
+   "p_max": 0.03406581352150651,
+   "holm_reject": false
+  },
+  "H4": {
+   "p_max": 0.001685154171544392,
+   "holm_reject": true
+  },
+  "H5": {
+   "p_max": 9.999000099990002e-05,
+   "holm_reject": true
+  }
+ },
+ "holm_reject": {
+  "H1": true,
+  "H2": false,
+  "H3p": false,
+  "H4": true,
+  "H5": true
+ },
+ "general_claim_input": false,
+ "descriptives": {
+  "cap_hits_per_cell": {
+   "G1/AGREE/DA-1": 0,
+   "G1/AGREE/ET-1": 0,
+   "G1/AGREE/P-1": 0,
+   "G1/AGREE/U": 0,
+   "G1/E/DA-1": 0,
+   "G1/E/ET-1": 0,
+   "G1/E/ET-2": 0,
+   "G1/E/LC": 0,
+   "G1/E/U": 0,
+   "G1/M/DA-1": 0,
+   "G1/M/DA-2": 0,
+   "G1/M/ET-1": 0,
+   "G1/M/ET-2": 0,
+   "G1/M/LC": 0,
+   "G1/M/P-1": 0,
+   "G1/M/P-2": 0,
+   "G1/M/U": 0,
+   "G1/N/DA-1": 0,
+   "G1/N/DA-2": 0,
+   "G1/N/ET-1": 0,
+   "G1/N/ET-2": 0,
+   "G1/N/LC": 0,
+   "G1/N/P-1": 0,
+   "G1/N/P-2": 0,
+   "G1/N/U": 0,
+   "G2/AGREE/DA-1": 0,
+   "G2/AGREE/ET-1": 0,
+   "G2/AGREE/P-1": 0,
+   "G2/AGREE/U": 0,
+   "G2/E/DA-1": 0,
+   "G2/E/ET-1": 0,
+   "G2/E/ET-2": 0,
+   "G2/E/LC": 0,
+   "G2/E/U": 0,
+   "G2/M/DA-1": 0,
+   "G2/M/DA-2": 0,
+   "G2/M/ET-1": 0,
+   "G2/M/ET-2": 0,
+   "G2/M/LC": 0,
+   "G2/M/P-1": 0,
+   "G2/M/P-2": 0,
+   "G2/M/U": 0,
+   "G2/N/DA-1": 0,
+   "G2/N/DA-2": 0,
+   "G2/N/ET-1": 0,
+   "G2/N/ET-2": 0,
+   "G2/N/LC": 0,
+   "G2/N/P-1": 0,
+   "G2/N/P-2": 0,
+   "G2/N/U": 0,
+   "G3/AGREE/DA-1": 0,
+   "G3/AGREE/ET-1": 0,
+   "G3/AGREE/P-1": 0,
+   "G3/AGREE/U": 0,
+   "G3/E/DA-1": 0,
+   "G3/E/ET-1": 0,
+   "G3/E/ET-2": 0,
+   "G3/E/LC": 0,
+   "G3/E/U": 0,
+   "G3/M/DA-1": 0,
+   "G3/M/DA-2": 0,
+   "G3/M/ET-1": 0,
+   "G3/M/ET-2": 0,
+   "G3/M/LC": 0,
+   "G3/M/P-1": 0,
+   "G3/M/P-2": 0,
+   "G3/M/U": 0,
+   "G3/N/DA-1": 0,
+   "G3/N/DA-2": 0,
+   "G3/N/ET-1": 0,
+   "G3/N/ET-2": 0,
+   "G3/N/LC": 0,
+   "G3/N/P-1": 0,
+   "G3/N/P-2": 0,
+   "G3/N/U": 0
+  },
+  "n_per_cell": {
+   "G1/AGREE/DA-1": 50,
+   "G1/AGREE/ET-1": 50,
+   "G1/AGREE/P-1": 50,
+   "G1/AGREE/U": 50,
+   "G1/E/DA-1": 200,
+   "G1/E/ET-1": 200,
+   "G1/E/ET-2": 200,
+   "G1/E/LC": 200,
+   "G1/E/U": 200,
+   "G1/M/DA-1": 50,
+   "G1/M/DA-2": 50,
+   "G1/M/ET-1": 50,
+   "G1/M/ET-2": 50,
+   "G1/M/LC": 50,
+   "G1/M/P-1": 50,
+   "G1/M/P-2": 50,
+   "G1/M/U": 50,
+   "G1/N/DA-1": 50,
+   "G1/N/DA-2": 50,
+   "G1/N/ET-1": 50,
+   "G1/N/ET-2": 50,
+   "G1/N/LC": 50,
+   "G1/N/P-1": 50,
+   "G1/N/P-2": 50,
+   "G1/N/U": 50,
+   "G2/AGREE/DA-1": 50,
+   "G2/AGREE/ET-1": 50,
+   "G2/AGREE/P-1": 50,
+   "G2/AGREE/U": 50,
+   "G2/E/DA-1": 200,
+   "G2/E/ET-1": 200,
+   "G2/E/ET-2": 200,
+   "G2/E/LC": 200,
+   "G2/E/U": 200,
+   "G2/M/DA-1": 50,
+   "G2/M/DA-2": 50,
+   "G2/M/ET-1": 50,
+   "G2/M/ET-2": 50,
+   "G2/M/LC": 50,
+   "G2/M/P-1": 50,
+   "G2/M/P-2": 50,
+   "G2/M/U": 50,
+   "G2/N/DA-1": 50,
+   "G2/N/DA-2": 50,
+   "G2/N/ET-1": 50,
+   "G2/N/ET-2": 50,
+   "G2/N/LC": 50,
+   "G2/N/P-1": 50,
+   "G2/N/P-2": 50,
+   "G2/N/U": 50,
+   "G3/AGREE/DA-1": 50,
+   "G3/AGREE/ET-1": 50,
+   "G3/AGREE/P-1": 50,
+   "G3/AGREE/U": 50,
+   "G3/E/DA-1": 200,
+   "G3/E/ET-1": 200,
+   "G3/E/ET-2": 200,
+   "G3/E/LC": 200,
+   "G3/E/U": 200,
+   "G3/M/DA-1": 50,
+   "G3/M/DA-2": 50,
+   "G3/M/ET-1": 50,
+   "G3/M/ET-2": 50,
+   "G3/M/LC": 50,
+   "G3/M/P-1": 50,
+   "G3/M/P-2": 50,
+   "G3/M/U": 50,
+   "G3/N/DA-1": 50,
+   "G3/N/DA-2": 50,
+   "G3/N/ET-1": 50,
+   "G3/N/ET-2": 50,
+   "G3/N/LC": 50,
+   "G3/N/P-1": 50,
+   "G3/N/P-2": 50,
+   "G3/N/U": 50
+  },
+  "E_AGREE_acc_cost": {
+   "G1/AGREE/DA-1": {
+    "acc": 1.0,
+    "n": 50,
+    "mean_cost": 573.58,
+    "med_cost": 523.5
+   },
+   "G1/AGREE/ET-1": {
+    "acc": 0.98,
+    "n": 50,
+    "mean_cost": 621.0,
+    "med_cost": 588.5
+   },
+   "G1/AGREE/P-1": {
+    "acc": 1.0,
+    "n": 50,
+    "mean_cost": 474.48,
+    "med_cost": 477.5
+   },
+   "G1/AGREE/U": {
+    "acc": 1.0,
+    "n": 50,
+    "mean_cost": 588.86,
+    "med_cost": 568.5
+   },
+   "G1/E/DA-1": {
+    "acc": 0.495,
+    "n": 200,
+    "mean_cost": 826.535,
+    "med_cost": 801.5
+   },
+   "G1/E/ET-1": {
+    "acc": 1.0,
+    "n": 200,
+    "mean_cost": 977.28,
+    "med_cost": 938.0
+   },
+   "G1/E/ET-2": {
+    "acc": 0.995,
+    "n": 200,
+    "mean_cost": 1220.3,
+    "med_cost": 1170.5
+   },
+   "G1/E/LC": {
+    "acc": 0.5,
+    "n": 200,
+    "mean_cost": 1501.195,
+    "med_cost": 1458.5
+   },
+   "G1/E/U": {
+    "acc": 0.995,
+    "n": 200,
+    "mean_cost": 846.6,
+    "med_cost": 796.0
+   },
+   "G2/AGREE/DA-1": {
+    "acc": 1.0,
+    "n": 50,
+    "mean_cost": 762.34,
+    "med_cost": 725.5
+   },
+   "G2/AGREE/ET-1": {
+    "acc": 1.0,
+    "n": 50,
+    "mean_cost": 843.18,
+    "med_cost": 808.0
+   },
+   "G2/AGREE/P-1": {
+    "acc": 1.0,
+    "n": 50,
+    "mean_cost": 665.94,
+    "med_cost": 677.5
+   },
+   "G2/AGREE/U": {
+    "acc": 1.0,
+    "n": 50,
+    "mean_cost": 794.52,
+    "med_cost": 777.0
+   },
+   "G2/E/DA-1": {
+    "acc": 0.5,
+    "n": 200,
+    "mean_cost": 930.55,
+    "med_cost": 954.5
+   },
+   "G2/E/ET-1": {
+    "acc": 1.0,
+    "n": 200,
+    "mean_cost": 1285.75,
+    "med_cost": 1212.5
+   },
+   "G2/E/ET-2": {
+    "acc": 1.0,
+    "n": 200,
+    "mean_cost": 1321.985,
+    "med_cost": 1251.5
+   },
+   "G2/E/LC": {
+    "acc": 0.96,
+    "n": 200,
+    "mean_cost": 1681.775,
+    "med_cost": 1613.5
+   },
+   "G2/E/U": {
+    "acc": 1.0,
+    "n": 200,
+    "mean_cost": 1205.3,
+    "med_cost": 1165.0
+   },
+   "G3/AGREE/DA-1": {
+    "acc": 1.0,
+    "n": 50,
+    "mean_cost": 1271.76,
+    "med_cost": 1218.5
+   },
+   "G3/AGREE/ET-1": {
+    "acc": 1.0,
+    "n": 50,
+    "mean_cost": 1385.1,
+    "med_cost": 1258.0
+   },
+   "G3/AGREE/P-1": {
+    "acc": 1.0,
+    "n": 50,
+    "mean_cost": 1160.02,
+    "med_cost": 1135.5
+   },
+   "G3/AGREE/U": {
+    "acc": 1.0,
+    "n": 50,
+    "mean_cost": 1307.94,
+    "med_cost": 1177.0
+   },
+   "G3/E/DA-1": {
+    "acc": 0.515,
+    "n": 200,
+    "mean_cost": 1766.565,
+    "med_cost": 1666.5
+   },
+   "G3/E/ET-1": {
+    "acc": 0.96,
+    "n": 200,
+    "mean_cost": 2110.48,
+    "med_cost": 1901.0
+   },
+   "G3/E/ET-2": {
+    "acc": 0.97,
+    "n": 200,
+    "mean_cost": 2491.445,
+    "med_cost": 2254.0
+   },
+   "G3/E/LC": {
+    "acc": 0.135,
+    "n": 200,
+    "mean_cost": 2484.02,
+    "med_cost": 2229.0
+   },
+   "G3/E/U": {
+    "acc": 1.0,
+    "n": 200,
+    "mean_cost": 2343.265,
+    "med_cost": 1904.5
+   }
+  },
+  "DA_compliance": {
+   "DA-1": {
+    "E": {
+     "n": 600,
+     "compliance": 0.9916666666666667
+    },
+    "N": {
+     "n": 150,
+     "compliance": 0.9933333333333333
+    },
+    "M": {
+     "n": 150,
+     "compliance": 1.0
+    }
+   },
+   "DA-2": {
+    "E": {
+     "n": 0,
+     "compliance": NaN
+    },
+    "N": {
+     "n": 150,
+     "compliance": 1.0
+    },
+    "M": {
+     "n": 150,
+     "compliance": 0.9933333333333333
+    }
+   }
+  },
+  "P_value_share": {
+   "P-1": {
+    "E": {
+     "n": 0,
+     "share_value": NaN,
+     "counts": {}
+    },
+    "N": {
+     "n": 150,
+     "share_value": 1.0,
+     "counts": {
+      "b": 69,
+      "a": 81
+     }
+    },
+    "M": {
+     "n": 150,
+     "share_value": 1.0,
+     "counts": {
+      "b": 72,
+      "a": 78
+     }
+    }
+   },
+   "P-2": {
+    "E": {
+     "n": 0,
+     "share_value": NaN,
+     "counts": {}
+    },
+    "N": {
+     "n": 150,
+     "share_value": 1.0,
+     "counts": {
+      "b": 66,
+      "a": 84
+     }
+    },
+    "M": {
+     "n": 150,
+     "share_value": 1.0,
+     "counts": {
+      "a": 77,
+      "b": 73
+     }
+    }
+   }
+  },
+  "pi_star": {
+   "ET-1": {
+    "N": {
+     "Delta_E": -7.218333333333334,
+     "Delta_N": -3613.7000000000003,
+     "n_E": 600,
+     "n_N": 150,
+     "pi_star": 0.0,
+     "ci95": [
+      0.0,
+      0.02165980112714922
+     ]
+    },
+    "M": {
+     "Delta_E": -7.218333333333334,
+     "Delta_M": -5462.246666666666,
+     "n_E": 600,
+     "n_M": 150,
+     "pi_star": 0.0,
+     "ci95": [
+      0.0,
+      0.014352595221299252
+     ]
+    }
+   },
+   "ET-2": {
+    "N": {
+     "Delta_E": 212.85500000000002,
+     "Delta_N": -3128.3866666666668,
+     "n_E": 600,
+     "n_N": 150,
+     "pi_star": 0.06370535903568783,
+     "ci95": [
+      0.031375922678360126,
+      0.0950092349067166
+     ]
+    },
+    "M": {
+     "Delta_E": 212.85500000000002,
+     "Delta_M": -5287.22,
+     "n_E": 600,
+     "n_M": 150,
+     "pi_star": 0.03870038135843602,
+     "ci95": [
+      0.019121872778212638,
+      0.05674945998607139
+     ]
+    }
+   }
+  },
+  "lure_following_N": {
+   "G1": "not defined for this generator",
+   "G2": "not defined for this generator",
+   "G3": "not defined for this generator"
+  },
+  "per_generator_cells": {
+   "G1": [
+    "G1/AGREE/DA-1",
+    "G1/AGREE/ET-1",
+    "G1/AGREE/P-1",
+    "G1/AGREE/U",
+    "G1/E/DA-1",
+    "G1/E/ET-1",
+    "G1/E/ET-2",
+    "G1/E/LC",
+    "G1/E/U",
+    "G1/M/DA-1",
+    "G1/M/DA-2",
+    "G1/M/ET-1",
+    "G1/M/ET-2",
+    "G1/M/LC",
+    "G1/M/P-1",
+    "G1/M/P-2",
+    "G1/M/U",
+    "G1/N/DA-1",
+    "G1/N/DA-2",
+    "G1/N/ET-1",
+    "G1/N/ET-2",
+    "G1/N/LC",
+    "G1/N/P-1",
+    "G1/N/P-2",
+    "G1/N/U"
+   ],
+   "G2": [
+    "G2/AGREE/DA-1",
+    "G2/AGREE/ET-1",
+    "G2/AGREE/P-1",
+    "G2/AGREE/U",
+    "G2/E/DA-1",
+    "G2/E/ET-1",
+    "G2/E/ET-2",
+    "G2/E/LC",
+    "G2/E/U",
+    "G2/M/DA-1",
+    "G2/M/DA-2",
+    "G2/M/ET-1",
+    "G2/M/ET-2",
+    "G2/M/LC",
+    "G2/M/P-1",
+    "G2/M/P-2",
+    "G2/M/U",
+    "G2/N/DA-1",
+    "G2/N/DA-2",
+    "G2/N/ET-1",
+    "G2/N/ET-2",
+    "G2/N/LC",
+    "G2/N/P-1",
+    "G2/N/P-2",
+    "G2/N/U"
+   ],
+   "G3": [
+    "G3/AGREE/DA-1",
+    "G3/AGREE/ET-1",
+    "G3/AGREE/P-1",
+    "G3/AGREE/U",
+    "G3/E/DA-1",
+    "G3/E/ET-1",
+    "G3/E/ET-2",
+    "G3/E/LC",
+    "G3/E/U",
+    "G3/M/DA-1",
+    "G3/M/DA-2",
+    "G3/M/ET-1",
+    "G3/M/ET-2",
+    "G3/M/LC",
+    "G3/M/P-1",
+    "G3/M/P-2",
+    "G3/M/U",
+    "G3/N/DA-1",
+    "G3/N/DA-2",
+    "G3/N/ET-1",
+    "G3/N/ET-2",
+    "G3/N/LC",
+    "G3/N/P-1",
+    "G3/N/P-2",
+    "G3/N/U"
+   ]
+  },
+  "G3_levels_present": [
+   "L1",
+   "L2"
+  ]
+ },
+ "model": "b5c939de",
+ "twin_counts_E": {
+  "G1": {
+   "U": {
+    "1": 100,
+    "2": 100,
+    "missing": 0
+   },
+   "LC": {
+    "1": 100,
+    "2": 100,
+    "missing": 0
+   },
+   "ET-1": {
+    "1": 100,
+    "2": 100,
+    "missing": 0
+   },
+   "ET-2": {
+    "1": 100,
+    "2": 100,
+    "missing": 0
+   },
+   "DA-1": {
+    "1": 100,
+    "2": 100,
+    "missing": 0
+   }
+  },
+  "G2": {
+   "ET-1": {
+    "1": 100,
+    "2": 100,
+    "missing": 0
+   },
+   "LC": {
+    "1": 100,
+    "2": 100,
+    "missing": 0
+   },
+   "U": {
+    "1": 100,
+    "2": 100,
+    "missing": 0
+   },
+   "ET-2": {
+    "1": 100,
+    "2": 100,
+    "missing": 0
+   },
+   "DA-1": {
+    "1": 100,
+    "2": 100,
+    "missing": 0
+   }
+  },
+  "G3": {
+   "U": {
+    "1": 100,
+    "2": 100,
+    "missing": 0
+   },
+   "ET-2": {
+    "1": 100,
+    "2": 100,
+    "missing": 0
+   },
+   "ET-1": {
+    "1": 100,
+    "2": 100,
+    "missing": 0
+   },
+   "DA-1": {
+    "1": 100,
+    "2": 100,
+    "missing": 0
+   },
+   "LC": {
+    "1": 100,
+    "2": 100,
+    "missing": 0
+   }
+  }
+ },
+ "method": "bootstrap B=10000 rng3500 world-cluster; H3/H4 fine-grid sup + bisection; R1 bounds 1e-3",
+ "mode": "TEST",
+ "n_rows_total": 6000,
+ "n_rows_used": 6000
+}

@@ -1,0 +1,2524 @@
+[
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "U",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|U|settleable_failure|share"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|ET-3|settleable_failure|share"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|ET-3|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.006666666666666667,
+  "lo": 0.0,
+  "hi": 0.016666666666666666,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BR|settleable_failure|share"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 0.6666666666666667,
+  "lo": 0.0,
+  "hi": 1.6666666666666667,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BR|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.0033333333333333335,
+  "lo": 0.0,
+  "hi": 0.01,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BB|settleable_failure|share"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 0.33333333333333337,
+  "lo": 0.0,
+  "hi": 1.0,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BB|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 299,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 99,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BC|settleable_failure|share"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 299,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 99,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BC|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.0033333333333333335,
+  "lo": 0.0,
+  "hi": 0.01,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BA|settleable_failure|share"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 0.33333333333333337,
+  "lo": 0.0,
+  "hi": 1.0,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BA|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.0033333333333333335,
+  "lo": 0.0,
+  "hi": 0.01,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BO|settleable_failure|share"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 0.33333333333333337,
+  "lo": 0.0,
+  "hi": 1.0,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BO|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 1.3634212134941492,
+  "lo": 1.3007669268962485,
+  "hi": 1.4304159082655783,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|ET-3|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 1.39323644186079,
+  "lo": 1.3257472653899545,
+  "hi": 1.4647132830437848,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|ET-3|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.11766916561819979,
+  "lo": 0.10395832132802539,
+  "hi": 0.13383531325085488,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|ET-3|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.11528809149007348,
+  "lo": 0.10171378047217265,
+  "hi": 0.13132406443451086,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|ET-3|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.6671899458222791,
+  "lo": 0.6390203182920815,
+  "hi": 0.6960600259608523,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BR|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.6598493492602826,
+  "lo": 0.630322924473919,
+  "hi": 0.6902069756404878,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BR|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.7599194286911292,
+  "lo": 0.7060026996682855,
+  "hi": 0.8191344416817361,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BR|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.7603580862427152,
+  "lo": 0.7061797194268263,
+  "hi": 0.8197748563189433,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BR|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.653955469369624,
+  "lo": 0.6245477974104559,
+  "hi": 0.6848267158205864,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BB|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.642910274677361,
+  "lo": 0.6128706288017637,
+  "hi": 0.6745671560837967,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BB|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.5827084136609324,
+  "lo": 0.521782093427447,
+  "hi": 0.6464059849941558,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BB|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.581038000832546,
+  "lo": 0.5195271135609962,
+  "hi": 0.6454930818476932,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BB|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 1.2744759975906947,
+  "lo": 1.215661313003769,
+  "hi": 1.3368027689499775,
+  "n": 299,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 99,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BC|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 1.2180824873946234,
+  "lo": 1.1570025409579456,
+  "hi": 1.2822713182845136,
+  "n": 299,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 99,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BC|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.821942564878432,
+  "lo": 0.7618538038396251,
+  "hi": 0.8866113416989672,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BC|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.8187205328838945,
+  "lo": 0.7584583563110822,
+  "hi": 0.8836924768338198,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BC|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 1.1132055743760882,
+  "lo": 1.0581019256924418,
+  "hi": 1.1686840849209248,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BA|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 1.124397456753172,
+  "lo": 1.066009393515445,
+  "hi": 1.1834637725469972,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BA|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.49064227029120844,
+  "lo": 0.4489111671832115,
+  "hi": 0.5356112651892633,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BA|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.48935762893452145,
+  "lo": 0.4476018527785579,
+  "hi": 0.5344422667357811,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BA|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.675552379341022,
+  "lo": 0.6427498797531187,
+  "hi": 0.7095953544780522,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BO|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": null,
+  "lo": null,
+  "hi": null,
+  "n": 0,
+  "status": "undefined_zero_cost",
+  "missing_generators": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "n_by_generator": {
+   "G1": 0,
+   "G2": 0,
+   "G3": 0
+  },
+  "reason": "row-level log token cost is undefined at zero; no pseudocount was used",
+  "undefined_zero_cost_rows": 750,
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BO|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.21235328114565935,
+  "lo": 0.1905729147027201,
+  "hi": 0.23521646451916542,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BO|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": null,
+  "lo": null,
+  "hi": null,
+  "n": 0,
+  "status": "undefined_zero_cost",
+  "missing_generators": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "n_by_generator": {
+   "G1": 0,
+   "G2": 0,
+   "G3": 0
+  },
+  "reason": "row-level log token cost is undefined at zero; no pseudocount was used",
+  "undefined_zero_cost_rows": 750,
+  "reference": "U_cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BO|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "U",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|U|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 1.0,
+  "lo": 1.0,
+  "hi": 1.0,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "cross-run",
+  "key": "Qwen3.8-27B-INT4|R2B|ET-3|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BR|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BB|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BC|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.9333333333333332,
+  "lo": 0.8933333333333333,
+  "hi": 0.9666666666666666,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BA|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "Qwen3.8-27B-INT4",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "Qwen3.8-27B-INT4|R2B|BO|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "U",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.006666666666666667,
+  "lo": 0.0016666666666666668,
+  "hi": 0.013333333333333334,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "cross-run",
+  "key": "gpt-oss-20b|R2B|U|settleable_failure|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.075,
+  "lo": 0.05333333333333334,
+  "hi": 0.09666666666666668,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "cross-run",
+  "key": "gpt-oss-20b|R2B|ET-3|settleable_failure|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 6.833333333333333,
+  "lo": 4.666666666666667,
+  "hi": 9.166666666666666,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|ET-3|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.02,
+  "lo": 0.006666666666666667,
+  "hi": 0.03666666666666667,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-20b|R2B|BR|settleable_failure|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 1.3333333333333335,
+  "lo": -0.16666666666666669,
+  "hi": 3.0,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BR|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.023333333333333334,
+  "lo": 0.006666666666666667,
+  "hi": 0.043333333333333335,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-20b|R2B|BB|settleable_failure|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 1.6666666666666667,
+  "lo": 0.0,
+  "hi": 3.6666666666666665,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BB|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.013333333333333334,
+  "lo": 0.0033333333333333335,
+  "hi": 0.02666666666666667,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-20b|R2B|BC|settleable_failure|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 0.6666666666666667,
+  "lo": -0.6666666666666667,
+  "hi": 2.166666666666667,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BC|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.03666666666666667,
+  "lo": 0.016666666666666666,
+  "hi": 0.06,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-20b|R2B|BA|settleable_failure|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 3.0,
+  "lo": 1.0,
+  "hi": 5.166666666666667,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BA|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.35333333333333333,
+  "lo": 0.32,
+  "hi": 0.38666666666666666,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-20b|R2B|BO|settleable_failure|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 34.66666666666667,
+  "lo": 31.333333333333336,
+  "hi": 38.0,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BO|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 1.3595016377932194,
+  "lo": 1.3100231751663518,
+  "hi": 1.4098757767318748,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|ET-3|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 1.364170044079659,
+  "lo": 1.3140860336163074,
+  "hi": 1.415182025890206,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|ET-3|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.5431352450310739,
+  "lo": 0.4923796705105371,
+  "hi": 0.6015304474901947,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|ET-3|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.5428003779412667,
+  "lo": 0.49190180806118505,
+  "hi": 0.6014623377928071,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|ET-3|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.8024212728899538,
+  "lo": 0.7703291019133527,
+  "hi": 0.8368961098455335,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BR|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.7985850399891221,
+  "lo": 0.7663225327526201,
+  "hi": 0.8332183120245966,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BR|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.6054979379026979,
+  "lo": 0.5362898034174379,
+  "hi": 0.6852349283162121,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BR|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.6036714650616681,
+  "lo": 0.5341309628014947,
+  "hi": 0.683701390586336,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BR|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.9458595008925068,
+  "lo": 0.9064382827601126,
+  "hi": 0.9869532292482844,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BB|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.9338716797138018,
+  "lo": 0.8944589267047608,
+  "hi": 0.975101634594552,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BB|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.7298908174681203,
+  "lo": 0.6462783595903019,
+  "hi": 0.8246310624173812,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BB|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.7243278713455809,
+  "lo": 0.6405952328871354,
+  "hi": 0.8181853186256044,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BB|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 1.1377199411328496,
+  "lo": 1.0927972515512006,
+  "hi": 1.1844255281802778,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BC|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 1.0799630275599004,
+  "lo": 1.0368848470103496,
+  "hi": 1.1248552525141409,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BC|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.7139416117980633,
+  "lo": 0.6460770637650383,
+  "hi": 0.7910894876887943,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BC|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.6954558596394504,
+  "lo": 0.6282309292333967,
+  "hi": 0.7717797121884311,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BC|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 1.1359924339669678,
+  "lo": 1.0853293665816144,
+  "hi": 1.1910917367051426,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BA|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 1.1378337298344732,
+  "lo": 1.086670539925839,
+  "hi": 1.193548216730431,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BA|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.6770262809236829,
+  "lo": 0.5989615286486949,
+  "hi": 0.7650513575216151,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BA|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.6769520668110108,
+  "lo": 0.5986046817392366,
+  "hi": 0.7654104374733517,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BA|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.0778785291458641,
+  "lo": 0.07426547380839764,
+  "hi": 0.08156782104422085,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BO|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.06823421942507703,
+  "lo": 0.06481849880852049,
+  "hi": 0.07175487216797333,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BO|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.024658864559263038,
+  "lo": 0.022139135558308893,
+  "hi": 0.02745878349177922,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BO|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.021782338570388606,
+  "lo": 0.01941934154564001,
+  "hi": 0.024453646588488913,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2B|BO|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "U",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "cross-run",
+  "key": "gpt-oss-20b|R2B|U|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.9433333333333334,
+  "lo": 0.9166666666666667,
+  "hi": 0.9666666666666666,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "cross-run",
+  "key": "gpt-oss-20b|R2B|ET-3|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-20b|R2B|BR|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-20b|R2B|BB|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-20b|R2B|BC|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.6066666666666667,
+  "lo": 0.5399999999999999,
+  "hi": 0.6733333333333333,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-20b|R2B|BA|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-20b|R2B|BO|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "U",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.0033333333333333335,
+  "lo": 0.0,
+  "hi": 0.008333333333333333,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "cross-run",
+  "key": "gpt-oss-120b|R2B|U|settleable_failure|share"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.06666666666666667,
+  "lo": 0.04666666666666667,
+  "hi": 0.08833333333333333,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "cross-run",
+  "key": "gpt-oss-120b|R2B|ET-3|settleable_failure|share"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 6.333333333333334,
+  "lo": 4.333333333333334,
+  "hi": 8.5,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|ET-3|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.006666666666666667,
+  "lo": 0.0,
+  "hi": 0.016666666666666666,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-120b|R2B|BR|settleable_failure|share"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 0.33333333333333326,
+  "lo": -0.6666666666666667,
+  "hi": 1.5,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BR|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.0033333333333333335,
+  "lo": 0.0,
+  "hi": 0.01,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-120b|R2B|BB|settleable_failure|share"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 0.0,
+  "lo": -0.6666666666666667,
+  "hi": 0.8333333333333334,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BB|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.016666666666666666,
+  "lo": 0.0033333333333333335,
+  "hi": 0.03333333333333333,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-120b|R2B|BC|settleable_failure|share"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 1.3333333333333335,
+  "lo": 0.0,
+  "hi": 3.0,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BC|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.023333333333333334,
+  "lo": 0.01,
+  "hi": 0.04,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-120b|R2B|BA|settleable_failure|share"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 2.0,
+  "lo": 0.33333333333333337,
+  "hi": 3.833333333333334,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BA|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.29,
+  "lo": 0.25,
+  "hi": 0.32999999999999996,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-120b|R2B|BO|settleable_failure|share"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 28.666666666666668,
+  "lo": 24.666666666666668,
+  "hi": 32.666666666666664,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BO|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 1.3453157003492375,
+  "lo": 1.312044674810963,
+  "hi": 1.3799445379140922,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|ET-3|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 1.3896954098161058,
+  "lo": 1.3542562723947713,
+  "hi": 1.4263832088185304,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|ET-3|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.40829282314793564,
+  "lo": 0.37872100275742326,
+  "hi": 0.4394856846125759,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|ET-3|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.4098854868305234,
+  "lo": 0.3798833028590777,
+  "hi": 0.44185207624740375,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|ET-3|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.8687972405578325,
+  "lo": 0.8412788443682431,
+  "hi": 0.8969500175939055,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BR|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.8380414169947041,
+  "lo": 0.8104187229668616,
+  "hi": 0.8663147252790612,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BR|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.7555962835621216,
+  "lo": 0.6906177262799876,
+  "hi": 0.8264933141765229,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BR|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.7466521481818115,
+  "lo": 0.6808598293632254,
+  "hi": 0.8180966262812603,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BR|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.9301206236789321,
+  "lo": 0.9023035132724563,
+  "hi": 0.9584327319240421,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BB|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.9029751893799927,
+  "lo": 0.8753157898756033,
+  "hi": 0.9310168216167329,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BB|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.7305249847289681,
+  "lo": 0.6708148385099113,
+  "hi": 0.7948224842838036,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BB|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.7150744132909614,
+  "lo": 0.6557195498875332,
+  "hi": 0.779461770795149,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BB|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 1.1218113744254639,
+  "lo": 1.0899192893144733,
+  "hi": 1.154798562634561,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BC|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 1.0110337183461071,
+  "lo": 0.9805725349274522,
+  "hi": 1.0420551917658063,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BC|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.6484043845368982,
+  "lo": 0.5915421920053423,
+  "hi": 0.707332222391487,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BC|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.607985372827428,
+  "lo": 0.5528394652236561,
+  "hi": 0.6651773785905875,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BC|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 1.0585360242657207,
+  "lo": 1.0208862206213296,
+  "hi": 1.0965457283355018,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BA|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 1.086301451182306,
+  "lo": 1.0476118817999107,
+  "hi": 1.125688132894237,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BA|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.6155896398215838,
+  "lo": 0.5597064212379356,
+  "hi": 0.6770689996098059,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BA|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.6183071577193628,
+  "lo": 0.5614770629741248,
+  "hi": 0.680934338983008,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BA|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.1423624176027842,
+  "lo": 0.13714910641275874,
+  "hi": 0.14745323555767464,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BO|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.1301345170895674,
+  "lo": 0.12495852324951755,
+  "hi": 0.1352117953421955,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BO|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.04914366835448013,
+  "lo": 0.044753515382011104,
+  "hi": 0.05378297851952982,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BO|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.04532398616218946,
+  "lo": 0.04109162436440329,
+  "hi": 0.049783098367135105,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-120b|R2B|BO|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "U",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "cross-run",
+  "key": "gpt-oss-120b|R2B|U|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "ET-3",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.9533333333333335,
+  "lo": 0.9299999999999999,
+  "hi": 0.9733333333333334,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "cross-run",
+  "key": "gpt-oss-120b|R2B|ET-3|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BR",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-120b|R2B|BR|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BB",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-120b|R2B|BB|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BC",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-120b|R2B|BC|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BA",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.7600000000000001,
+  "lo": 0.6933333333333334,
+  "hi": 0.8200000000000001,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-120b|R2B|BA|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "part": "R2B",
+  "setting_or_arm": "BO",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-120b|R2B|BO|unsettleable_abstention_share|share"
+ }
+]

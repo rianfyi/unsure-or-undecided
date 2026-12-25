@@ -1,0 +1,3742 @@
+[
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 288
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 284
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 8
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 11
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "UNSURE",
+  "to_cls": "UNSURE",
+  "n": 9
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 12
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 17
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 5
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 2
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "UNSURE",
+  "to_cls": "UNSURE",
+  "n": 114
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 252
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 241
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 47
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 60
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 54
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 54
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 9
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 13
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 16
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 4
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 151
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 154
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 146
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 148
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 30
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 39
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 7
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 34
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 39
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 261
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 282
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 7
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 1
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 2
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 47
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 62
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 64
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 3
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 21
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 271
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 259
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 31
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 39
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 60
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 63
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 5
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 10
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 9
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss120b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 3
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 299
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 294
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "UNSURE",
+  "to_cls": "UNSURE",
+  "n": 7
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 26
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 32
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "UNSURE",
+  "to_cls": "UNSURE",
+  "n": 91
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 296
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 293
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 3
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 4
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 2
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 2
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 74
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 68
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 3
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 2
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 3
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 259
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 255
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 1
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 42
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 43
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 55
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 58
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 1
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 20
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 16
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 235
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 260
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 2
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 3
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 1
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 99
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 62
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 66
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 22
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 298
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 299
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 1
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 1
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 73
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 75
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 1
+ },
+ {
+  "test": "r2b",
+  "model": "gptoss20b",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 299
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 300
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "UNSURE",
+  "to_cls": "UNSURE",
+  "n": 1
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 7
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 3
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BA",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "UNSURE",
+  "to_cls": "UNSURE",
+  "n": 140
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 301
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 299
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 57
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 62
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 31
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 299
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 300
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 75
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 74
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 299
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 300
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 72
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 77
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BO",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 300
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 300
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 51
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 62
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 3
+ },
+ {
+  "test": "r2b",
+  "model": "qwen",
+  "arm": "BR",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 34
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 576
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 578
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 13
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 13
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "UNSURE",
+  "to_cls": "UNSURE",
+  "n": 20
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 35
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 28
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 5
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 2
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "UNSURE",
+  "n": 2
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "UNSURE",
+  "to_cls": "UNSURE",
+  "n": 226
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 54
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 65
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 7
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "UNSURE",
+  "n": 3
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "UNSURE",
+  "to_cls": "UNSURE",
+  "n": 170
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 575
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 588
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 21
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 11
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "UNSURE",
+  "to_cls": "UNSURE",
+  "n": 5
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 576
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 574
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 16
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 18
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "AB",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "UNSURE",
+  "to_cls": "UNSURE",
+  "n": 15
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 559
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 561
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 53
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 3
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 12
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 12
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 4
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 285
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 9
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 2
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 5
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 280
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 13
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 560
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 567
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 42
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 3
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 15
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 10
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 3
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 547
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 572
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 58
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 15
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "ET",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 7
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 520
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 543
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 78
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 57
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 2
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 120
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 125
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 20
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 17
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 11
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 7
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 125
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 136
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 9
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 17
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 12
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 515
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 520
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 85
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 80
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 540
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 519
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 65
+ },
+ {
+  "test": "s530",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 76
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 587
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 592
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 3
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "UNSURE",
+  "to_cls": "UNSURE",
+  "n": 17
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 49
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 62
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "UNSURE",
+  "to_cls": "UNSURE",
+  "n": 189
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 82
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 89
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "UNSURE",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "UNSURE",
+  "to_cls": "UNSURE",
+  "n": 127
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 599
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 594
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "UNSURE",
+  "to_cls": "UNSURE",
+  "n": 7
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 588
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 594
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 2
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "AB",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "UNSURE",
+  "to_cls": "UNSURE",
+  "n": 13
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 581
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 577
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 42
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 7
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 6
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 286
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "ET",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 11
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "ET",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 17
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "ET",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "ET",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 270
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "ET",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "ET",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 584
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "ET",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 582
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "ET",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 34
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "ET",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 566
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "ET",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 568
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "ET",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 66
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 596
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 599
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 2
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 136
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 154
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 5
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 2
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 3
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 154
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 145
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 600
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 599
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 603
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 595
+ },
+ {
+  "test": "s530",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 2
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 300
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 300
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 10
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 4
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "AB",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "UNSURE",
+  "to_cls": "UNSURE",
+  "n": 135
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "AB",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 28
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "AB",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 27
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "AB",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "UNSURE",
+  "to_cls": "UNSURE",
+  "n": 95
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "AB",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 300
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "AB",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 300
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "AB",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 299
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "AB",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 301
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 300
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 300
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "ET",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 149
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "ET",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 150
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "ET",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 299
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "ET",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 301
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "ET",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 300
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "ET",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 298
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "ET",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "ET",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 300
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 299
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 51
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 55
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 2
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 42
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 69
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 76
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d3",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 5
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 300
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d3r",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 300
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 300
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 298
+ },
+ {
+  "test": "s530",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d3w",
+  "stratum": "E",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 2
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 570
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 573
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 16
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 1
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 22
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 17
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 16
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 17
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 3
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 257
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 7
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 569
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 565
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 41
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 3
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 8
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 13
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 1
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 286
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 13
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 515
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 528
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 83
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 73
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 128
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 124
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 16
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 15
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 13
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss120b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 4
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 590
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 589
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 20
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 31
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 37
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "ET-1",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 232
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 573
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 575
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 51
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 5
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 11
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 283
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 1
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 599
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 599
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 1
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 139
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 150
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 6
+ },
+ {
+  "test": "transfer",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 5
+ },
+ {
+  "test": "transfer",
+  "model": "qwen",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 300
+ },
+ {
+  "test": "transfer",
+  "model": "qwen",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 300
+ },
+ {
+  "test": "transfer",
+  "model": "qwen",
+  "arm": "ET-3",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 150
+ },
+ {
+  "test": "transfer",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 300
+ },
+ {
+  "test": "transfer",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 300
+ },
+ {
+  "test": "transfer",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 52
+ },
+ {
+  "test": "transfer",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 58
+ },
+ {
+  "test": "transfer",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 3
+ },
+ {
+  "test": "transfer",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 37
+ }
+]

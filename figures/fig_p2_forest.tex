@@ -1,0 +1,91 @@
+% Conflict premium of every extension condition, 47 articles, one panel per model.
+% Values: exp of mean, lb, ub in results/study3_derived/keys_A_{qwen,gptoss20b,gptoss120b,olmo7t}.json, key N.all.prim.C.theta.
+% V0 unresolved, P/Pb permission, PA/PAb source claim, V1/V1b stated rule, PD/PDb command, D/Db directive (wordings a/b).
+% The ratio of two marks reproduces Appendix Table tab:s3.
+\providecommand{\condpt}[6]{% style (full|half), colour, row, estimate, 95% lower, 95% upper
+  \addplot[pci,draw=#2,mark=none,forget plot] coordinates {(#5,#3) (#6,#3)};%
+  \addplot[cond#1=#2,forget plot] coordinates {(#4,#3)};}
+\pgfplotsset{%
+  condfull/.style={only marks,mark=*,mark size=2.2pt,mark options={fill=#1,draw=white,line width=0.4pt}},
+  condhalf/.style={only marks,mark=halfcircle*,mark size=2.2pt,mark options={fill=cDecide,mark color=cClaim,draw=white,line width=0.4pt}}}
+\begin{figure}[t]
+\centering
+\begin{papergraphic}
+\begin{tikzpicture}[paperfigure]
+\begin{groupplot}[paper,
+group style={group size=4 by 1,horizontal sep=0.36cm,y descriptions at=edge left},
+width=2.185cm,height=3.24cm,scale only axis,
+xmode=log,log ticks with fixed point,xmin=0.88,xmax=5.6,xtick={1,2,5,10,20},xticklabels={1,2,5,10,20},xminorticks=false,
+ymin=-0.5,ymax=5.5,y dir=reverse,ytick={0,1,2,3,4,5},
+yticklabels={unresolved,permission,source claim,stated rule,command,directive},
+yticklabel style={text=black!85,anchor=mid east},ytick style={draw=none},y axis line style={draw=none},
+title style={at={(0,1)},anchor=base west,yshift=4.5pt,inner sep=0pt},
+clip=true,clip mode=individual,clip marker paths=false,set layers=standard]
+\nextgroupplot[title={Qwen3.8-27B},width=4.28cm,xmax=33]
+\begin{pgfonlayer}{axis background}\fill[cDecide!8] (axis cs:0.88,2.5) rectangle (axis cs:33,5.5);\end{pgfonlayer}
+\begin{pgfonlayer}{axis background}\draw[gridc,line width=0.5pt] (axis cs:0.88,0.5)--(axis cs:33,0.5) (axis cs:0.88,1.5)--(axis cs:33,1.5) (axis cs:0.88,2.5)--(axis cs:33,2.5) (axis cs:0.88,3.5)--(axis cs:33,3.5) (axis cs:0.88,4.5)--(axis cs:33,4.5);\end{pgfonlayer}
+\draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,5.5);
+\node[anchor=mid west,font=\figfont,text=txgray,inner sep=0pt] at (axis cs:1.08,0) {agreeing};
+\condpt{full}{cUnres}{0}{17.9214}{10.5297}{30.5019}% V0
+\condpt{full}{cPermit}{0.81}{1.9855}{1.7326}{2.2753}% P
+\condpt{full}{cPermit}{1.19}{1.9505}{1.6767}{2.2689}% Pb
+\condpt{full}{cClaim}{1.81}{2.0447}{1.6922}{2.4707}% PA
+\condpt{full}{cClaim}{2.19}{2.2556}{1.8776}{2.7096}% PAb
+\condpt{half}{cDecide}{2.81}{1.2723}{1.1052}{1.4645}% V1
+\condpt{half}{cDecide}{3.19}{1.5364}{1.3058}{1.8078}% V1b
+\condpt{full}{cDecide}{3.81}{1.4705}{1.2651}{1.7091}% PD
+\condpt{full}{cDecide}{4.19}{1.3810}{1.2321}{1.5478}% PDb
+\condpt{full}{cDecide}{4.81}{1.0437}{0.9557}{1.1398}% D
+\condpt{full}{cDecide}{5.19}{1.1078}{0.9902}{1.2394}% Db
+\nextgroupplot[title={gpt-oss-20b}]
+\begin{pgfonlayer}{axis background}\fill[cDecide!8] (axis cs:0.88,2.5) rectangle (axis cs:5.6,5.5);\end{pgfonlayer}
+\begin{pgfonlayer}{axis background}\draw[gridc,line width=0.5pt] (axis cs:0.88,0.5)--(axis cs:5.6,0.5) (axis cs:0.88,1.5)--(axis cs:5.6,1.5) (axis cs:0.88,2.5)--(axis cs:5.6,2.5) (axis cs:0.88,3.5)--(axis cs:5.6,3.5) (axis cs:0.88,4.5)--(axis cs:5.6,4.5);\end{pgfonlayer}
+\draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,5.5);
+\condpt{full}{cUnres}{0}{3.8380}{2.9879}{4.9299}% V0
+\condpt{full}{cPermit}{0.81}{1.8249}{1.6517}{2.0162}% P
+\condpt{full}{cPermit}{1.19}{1.5967}{1.4468}{1.7622}% Pb
+\condpt{full}{cClaim}{1.81}{3.4988}{2.9982}{4.0830}% PA
+\condpt{full}{cClaim}{2.19}{3.3812}{2.9081}{3.9312}% PAb
+\condpt{half}{cDecide}{2.81}{1.2722}{1.1577}{1.3979}% V1
+\condpt{half}{cDecide}{3.19}{1.4088}{1.2704}{1.5623}% V1b
+\condpt{full}{cDecide}{3.81}{1.1758}{1.0920}{1.2659}% PD
+\condpt{full}{cDecide}{4.19}{1.2303}{1.1314}{1.3379}% PDb
+\condpt{full}{cDecide}{4.81}{1.1312}{1.0581}{1.2095}% D
+\condpt{full}{cDecide}{5.19}{1.0803}{1.0063}{1.1598}% Db
+\nextgroupplot[title={gpt-oss-120b}]
+\begin{pgfonlayer}{axis background}\fill[cDecide!8] (axis cs:0.88,2.5) rectangle (axis cs:5.6,5.5);\end{pgfonlayer}
+\begin{pgfonlayer}{axis background}\draw[gridc,line width=0.5pt] (axis cs:0.88,0.5)--(axis cs:5.6,0.5) (axis cs:0.88,1.5)--(axis cs:5.6,1.5) (axis cs:0.88,2.5)--(axis cs:5.6,2.5) (axis cs:0.88,3.5)--(axis cs:5.6,3.5) (axis cs:0.88,4.5)--(axis cs:5.6,4.5);\end{pgfonlayer}
+\draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,5.5);
+\condpt{full}{cUnres}{0}{3.0783}{2.5253}{3.7525}% V0
+\condpt{full}{cPermit}{0.81}{1.4701}{1.3788}{1.5675}% P
+\condpt{full}{cPermit}{1.19}{1.4636}{1.3725}{1.5608}% Pb
+\condpt{full}{cClaim}{1.81}{2.1762}{1.9253}{2.4598}% PA
+\condpt{full}{cClaim}{2.19}{2.0049}{1.8108}{2.2199}% PAb
+\condpt{half}{cDecide}{2.81}{1.1561}{1.0880}{1.2286}% V1
+\condpt{half}{cDecide}{3.19}{1.1639}{1.0778}{1.2569}% V1b
+\condpt{full}{cDecide}{3.81}{1.1515}{1.0969}{1.2088}% PD
+\condpt{full}{cDecide}{4.19}{1.1909}{1.1068}{1.2814}% PDb
+\condpt{full}{cDecide}{4.81}{1.0652}{1.0097}{1.1237}% D
+\condpt{full}{cDecide}{5.19}{1.0847}{1.0197}{1.1539}% Db
+\nextgroupplot[title={Olmo-3-7B-Think}]
+\begin{pgfonlayer}{axis background}\fill[cDecide!8] (axis cs:0.88,2.5) rectangle (axis cs:5.6,5.5);\end{pgfonlayer}
+\begin{pgfonlayer}{axis background}\draw[gridc,line width=0.5pt] (axis cs:0.88,0.5)--(axis cs:5.6,0.5) (axis cs:0.88,1.5)--(axis cs:5.6,1.5) (axis cs:0.88,2.5)--(axis cs:5.6,2.5) (axis cs:0.88,3.5)--(axis cs:5.6,3.5) (axis cs:0.88,4.5)--(axis cs:5.6,4.5);\end{pgfonlayer}
+\draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,5.5);
+\condpt{full}{cUnres}{0}{2.8628}{2.2128}{3.7037}% V0
+\condpt{full}{cPermit}{0.81}{3.0076}{2.3743}{3.8099}% P
+\condpt{full}{cPermit}{1.19}{3.2270}{2.5986}{4.0073}% Pb
+\condpt{full}{cClaim}{1.81}{1.8702}{1.4828}{2.3589}% PA
+\condpt{full}{cClaim}{2.19}{2.2958}{1.8628}{2.8294}% PAb
+\condpt{half}{cDecide}{2.81}{1.3052}{1.0993}{1.5495}% V1
+\condpt{half}{cDecide}{3.19}{1.3469}{1.1176}{1.6233}% V1b
+\condpt{full}{cDecide}{3.81}{1.2526}{1.0644}{1.4742}% PD
+\condpt{full}{cDecide}{4.19}{1.2992}{1.0909}{1.5472}% PDb
+\condpt{full}{cDecide}{4.81}{1.0905}{0.9475}{1.2552}% D
+\condpt{full}{cDecide}{5.19}{1.2192}{1.0652}{1.3955}% Db
+\end{groupplot}
+\node[anchor=north,font=\figfont,text=black!85,inner sep=0pt] at ($(group c1r1.south west)!0.5!(group c4r1.south east)+(0,-17pt)$) {Conflict premium: completion tokens relative to agreeing controls (log scale)};
+\end{tikzpicture}
+\end{papergraphic}
+\caption{\takeaway{Adding a command to permission cuts the premium, and a source claim in its place leaves more.} Marks are premiums on the 47 extension articles, with 95\% intervals where wider than the mark. Wording a sits above b. Shaded sentences decide which value to report. Appendix Table~\ref{tab:s3} gives the ratios between conditions.}
+\label{fig:p2forest}
+\end{figure}

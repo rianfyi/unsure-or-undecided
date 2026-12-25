@@ -1,0 +1,24 @@
+\begin{figure}[p]
+\centering
+{\fontsize{8.5}{10}\selectfont
+\pgfplotstabletypeset[col sep=comma,
+columns/test/.style={string type,column name={},string replace*={_}{\_}},
+columns/Qwen3.8-27B INT4|constructed/.style={string type,column name={QC}},
+columns/Qwen3.8-27B INT4|wikipedia/.style={string type,column name={QW}},
+columns/Qwen3.8-27B bf16|constructed/.style={string type,column name={BC}},
+columns/Qwen3.8-27B bf16|wikipedia/.style={string type,column name={BW}},
+columns/gpt-oss-20b|constructed/.style={string type,column name={GC}},
+columns/gpt-oss-20b|wikipedia/.style={string type,column name={GW}},
+columns/Nemotron-3-Nano-30B|constructed/.style={string type,column name={NC}},
+columns/Nemotron-3-Nano-30B|wikipedia/.style={string type,column name={NW}},
+columns/Olmo-3-32B-Think|constructed/.style={string type,column name={OC}},
+columns/Olmo-3-32B-Think|wikipedia/.style={string type,column name={OW}},
+columns/K2-Horizon-7B|constructed/.style={string type,column name={KC}},
+columns/K2-Horizon-7B|wikipedia/.style={string type,column name={KW}},
+every head row/.style={before row=\toprule,after row=\midrule},
+every last row/.style={after row=\bottomrule},
+]{figs/data/verdict_wide.csv}}
+{\footnotesize Columns pair constructed/wikipedia per model: Q = Qwen3.8-27B INT4, B = Qwen bf16, G = gpt-oss-20b, N = Nemotron, O = Olmo-3-32B-Think, K = K2. Codes: + confirmed, R refuted, F failed reduction, ? inconclusive, NT not testable, -- not run by design.}
+\caption{Registered outcomes differ by hypothesis, model, and corpus (scan aid; estimates stay in tables).}
+\label{fig:verdict-grid}
+\end{figure}

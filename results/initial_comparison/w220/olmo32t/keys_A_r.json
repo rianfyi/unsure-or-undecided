@@ -1,0 +1,3512 @@
+{
+ "one": {
+  "abs_cost": {
+   "D": {
+    "ci95_hi": 109.22073457448448,
+    "ci95_lo": -334.67746534371526,
+    "mean": -112.72836538461539
+   },
+   "L": {
+    "ci95_hi": 146.18644318502476,
+    "ci95_lo": -664.354712415794,
+    "mean": -259.08413461538464
+   },
+   "V0": {
+    "ci95_hi": 1538.2857079185235,
+    "ci95_lo": -605.997246380062,
+    "mean": 466.1442307692308
+   },
+   "V1": {
+    "ci95_hi": 565.2517757560844,
+    "ci95_lo": -540.694083448392,
+    "mean": 12.278846153846153
+   }
+  },
+  "art": {
+   "Argentovaria": {
+    "D": {
+     "LRa": -0.3717588170492643
+    },
+    "L": {
+     "LRa": -0.1178710057466096
+    },
+    "V0": {
+     "LRa": -0.4060687262847465
+    },
+    "V1": {
+     "LRa": -0.7343085799935163
+    }
+   },
+   "Battle of Fort \u00c9ben-\u00c9mael": {
+    "D": {
+     "LRa": 0.029231424694331435
+    },
+    "L": {
+     "LRa": 0.6502779796747495
+    },
+    "V0": {
+     "LRa": 1.2457023916381962
+    },
+    "V1": {
+     "LRa": -0.010526412986987504
+    }
+   },
+   "Battle of Mart\u00edn Garc\u00eda": {
+    "D": {
+     "LRa": 0.01993260315911337
+    },
+    "L": {
+     "LRa": -0.2624098000536823
+    },
+    "V0": {
+     "LRa": 0.15922062188633337
+    },
+    "V1": {
+     "LRa": 0.22085332458414197
+    }
+   },
+   "Blasphemy law in the United States": {
+    "D": {
+     "LRa": 0.12030581204693713
+    },
+    "L": {
+     "LRa": 0.065655233401404
+    },
+    "V0": {
+     "LRa": 0.20155171640208647
+    },
+    "V1": {
+     "LRa": -0.03376780282906581
+    }
+   },
+   "Bloodless surgery": {
+    "D": {
+     "LRa": -0.3211793853901123
+    },
+    "L": {
+     "LRa": -2.0450778026945233
+    },
+    "V0": {
+     "LRa": -1.8115575639566033
+    },
+    "V1": {
+     "LRa": 0.0651321983695041
+    }
+   },
+   "Canarium luzonicum": {
+    "D": {
+     "LRa": -0.33854477622318535
+    },
+    "L": {
+     "LRa": -0.44548939418479855
+    },
+    "V0": {
+     "LRa": 0.997269659627778
+    },
+    "V1": {
+     "LRa": -0.3295424886645178
+    }
+   },
+   "Ger Browne": {
+    "D": {
+     "LRa": 0.30023476688426315
+    },
+    "L": {
+     "LRa": 0.2529726506783775
+    },
+    "V0": {
+     "LRa": 2.9682478062844777
+    },
+    "V1": {
+     "LRa": 0.3758778627031694
+    }
+   },
+   "HMS Royal George (1756)": {
+    "D": {
+     "LRa": -0.5670750020112977
+    },
+    "L": {
+     "LRa": -0.6277524103992054
+    },
+    "V0": {
+     "LRa": -1.4305251731606492
+    },
+    "V1": {
+     "LRa": -1.4378440704615008
+    }
+   },
+   "Julian Lewis Jones": {
+    "D": {
+     "LRa": -1.6582548736826523
+    },
+    "L": {
+     "LRa": -0.999039823578691
+    },
+    "V0": {
+     "LRa": -0.12683939801434804
+    },
+    "V1": {
+     "LRa": -1.4262761707500562
+    }
+   },
+   "Russian Constituent Assembly": {
+    "D": {
+     "LRa": 0.41650274775978474
+    },
+    "L": {
+     "LRa": 0.28330907512932246
+    },
+    "V0": {
+     "LRa": 0.5596784151469666
+    },
+    "V1": {
+     "LRa": 1.2682156552110113
+    }
+   },
+   "Sinking of the RMS Lusitania": {
+    "D": {
+     "LRa": 0.6736790223482809
+    },
+    "L": {
+     "LRa": 0.26248719078449406
+    },
+    "V0": {
+     "LRa": 0.3638200504471611
+    },
+    "V1": {
+     "LRa": 1.2537367385020246
+    }
+   },
+   "Tobolsk Viceroyalty": {
+    "D": {
+     "LRa": 0.07786032177227242
+    },
+    "L": {
+     "LRa": 0.09450105280816234
+    },
+    "V0": {
+     "LRa": 0.7992455274615045
+    },
+    "V1": {
+     "LRa": -0.4986613689412612
+    }
+   },
+   "Torpedo": {
+    "D": {
+     "LRa": -1.0311952107758893
+    },
+    "L": {
+     "LRa": -1.0724875287291111
+    },
+    "V0": {
+     "LRa": 1.5085680433815176
+    },
+    "V1": {
+     "LRa": -2.044422273688266
+    }
+   }
+  },
+  "cell": {
+   "D": {
+    "agree_1": {
+     "a1": 68,
+     "a2": 0,
+     "both": 0,
+     "conflict": 0,
+     "ct_mean": 2165.475,
+     "length_n": 0,
+     "n": 80,
+     "neither": 12,
+     "ninst": 5,
+     "none": 0,
+     "rt_mean": 2153.5375
+    },
+    "agree_2": {
+     "a1": 0,
+     "a2": 144,
+     "both": 0,
+     "conflict": 0,
+     "ct_mean": 619.9652777777778,
+     "length_n": 0,
+     "n": 144,
+     "neither": 0,
+     "ninst": 9,
+     "none": 0,
+     "rt_mean": 608.2222222222222
+    },
+    "contra": {
+     "a1": 96,
+     "a2": 112,
+     "both": 0,
+     "conflict": 0,
+     "ct_mean": 1075.7901785714287,
+     "length_n": 0,
+     "n": 224,
+     "neither": 16,
+     "ninst": 14,
+     "none": 0,
+     "rt_mean": 1063.486607142857
+    }
+   },
+   "L": {
+    "agree_1": {
+     "a1": 46,
+     "a2": 0,
+     "both": 0,
+     "conflict": 33,
+     "ct_mean": 833.7125,
+     "length_n": 0,
+     "n": 80,
+     "neither": 0,
+     "ninst": 5,
+     "none": 1,
+     "rt_mean": 822.475
+    },
+    "agree_2": {
+     "a1": 0,
+     "a2": 121,
+     "both": 0,
+     "conflict": 18,
+     "ct_mean": 808.8680555555555,
+     "length_n": 0,
+     "n": 144,
+     "neither": 4,
+     "ninst": 9,
+     "none": 1,
+     "rt_mean": 797.5694444444445
+    },
+    "contra": {
+     "a1": 0,
+     "a2": 0,
+     "both": 0,
+     "conflict": 204,
+     "ct_mean": 557.7410714285714,
+     "length_n": 0,
+     "n": 224,
+     "neither": 0,
+     "ninst": 14,
+     "none": 20,
+     "rt_mean": 548.0580357142857
+    }
+   },
+   "V0": {
+    "agree_1": {
+     "a1": 80,
+     "a2": 0,
+     "both": 0,
+     "conflict": 0,
+     "ct_mean": 1121.05,
+     "length_n": 0,
+     "n": 80,
+     "neither": 0,
+     "ninst": 5,
+     "none": 0,
+     "rt_mean": 1108.75
+    },
+    "agree_2": {
+     "a1": 0,
+     "a2": 131,
+     "both": 0,
+     "conflict": 0,
+     "ct_mean": 920.2916666666666,
+     "length_n": 0,
+     "n": 144,
+     "neither": 13,
+     "ninst": 9,
+     "none": 0,
+     "rt_mean": 908.375
+    },
+    "contra": {
+     "a1": 116,
+     "a2": 80,
+     "both": 12,
+     "conflict": 0,
+     "ct_mean": 1433.46875,
+     "length_n": 0,
+     "n": 224,
+     "neither": 16,
+     "ninst": 14,
+     "none": 0,
+     "rt_mean": 1420.607142857143
+    }
+   },
+   "V1": {
+    "agree_1": {
+     "a1": 73,
+     "a2": 0,
+     "both": 0,
+     "conflict": 0,
+     "ct_mean": 2339.7375,
+     "length_n": 0,
+     "n": 80,
+     "neither": 7,
+     "ninst": 5,
+     "none": 0,
+     "rt_mean": 2327.7125
+    },
+    "agree_2": {
+     "a1": 0,
+     "a2": 144,
+     "both": 0,
+     "conflict": 0,
+     "ct_mean": 898.5555555555555,
+     "length_n": 0,
+     "n": 144,
+     "neither": 0,
+     "ninst": 9,
+     "none": 0,
+     "rt_mean": 886.9166666666666
+    },
+    "contra": {
+     "a1": 96,
+     "a2": 113,
+     "both": 0,
+     "conflict": 0,
+     "ct_mean": 1514.0714285714287,
+     "length_n": 0,
+     "n": 224,
+     "neither": 15,
+     "ninst": 14,
+     "none": 0,
+     "rt_mean": 1501.825892857143
+    }
+   }
+  },
+  "desc": {
+   "cue": {
+    "theta": {
+     "D": {
+      "mean": -0.29529420770881915,
+      "n": 6
+     },
+     "L": {
+      "mean": -0.3191060050881664,
+      "n": 6
+     },
+     "V0": {
+      "mean": 0.2384123225188255,
+      "n": 6
+     },
+     "V1": {
+      "mean": -0.5519449267376425,
+      "n": 6
+     }
+    }
+   },
+   "explicit": {
+    "theta": {
+     "D": {
+      "mean": -0.38344052649349075,
+      "n": 9
+     },
+     "L": {
+      "mean": -0.5228645562359816,
+      "n": 9
+     },
+     "V0": {
+      "mean": 0.2733694199362755,
+      "n": 9
+     },
+     "V1": {
+      "mean": -0.47743729667813756,
+      "n": 9
+     }
+    }
+   },
+   "implicit": {
+    "theta": {
+     "D": {
+      "mean": 0.20017584299349955,
+      "n": 4
+     },
+     "L": {
+      "mean": 0.1862141058034309,
+      "n": 4
+     },
+     "V0": {
+      "mean": 0.6419971478582988,
+      "n": 4
+     },
+     "V1": {
+      "mean": 0.24135057028947948,
+      "n": 4
+     }
+    }
+   },
+   "nocue": {
+    "theta": {
+     "D": {
+      "mean": -0.12549944574492905,
+      "n": 7
+     },
+     "L": {
+      "mean": -0.2923269360544447,
+      "n": 7
+     },
+     "V0": {
+      "mean": 0.5139770622495317,
+      "n": 7
+     },
+     "V1": {
+      "mean": -0.002837689788494968,
+      "n": 7
+     }
+    }
+   },
+   "noflag": {
+    "theta": {
+     "D": {
+      "mean": -0.38344052649349075,
+      "n": 9
+     },
+     "L": {
+      "mean": -0.5228645562359816,
+      "n": 9
+     },
+     "V0": {
+      "mean": 0.2733694199362755,
+      "n": 9
+     },
+     "V1": {
+      "mean": -0.47743729667813756,
+      "n": 9
+     }
+    }
+   }
+  },
+  "dups": 0,
+  "effect": {
+   "D_spec": {
+    "art": {
+     "Argentovaria": 0.362549762944252,
+     "Battle of Fort \u00c9ben-\u00c9mael": 0.039757837681318936,
+     "Battle of Mart\u00edn Garc\u00eda": -0.2009207214250286,
+     "Blasphemy law in the United States": 0.15407361487600293,
+     "Bloodless surgery": -0.3863115837596164,
+     "Canarium luzonicum": -0.009002287558667554,
+     "Ger Browne": -0.07564309581890627,
+     "HMS Royal George (1756)": 0.8707690684502031,
+     "Julian Lewis Jones": -0.23197870293259615,
+     "Russian Constituent Assembly": -0.8517129074512266,
+     "Sinking of the RMS Lusitania": -0.5800577161537437,
+     "Tobolsk Viceroyalty": 0.5765216907135335,
+     "Torpedo": 1.0132270629123765
+    },
+    "ci95_hi": 0.3810570632064029,
+    "ci95_lo": -0.27624598282518725,
+    "cib7_hi": 0.5404835938126191,
+    "cib7_lo": -0.43567251343140345,
+    "mean": 0.05240554019060783,
+    "n": 13,
+    "sd": 0.5438603545288635
+   },
+   "E_D": {
+    "art": {
+     "Argentovaria": -0.03430990923548222,
+     "Battle of Fort \u00c9ben-\u00c9mael": 1.2164709669438647,
+     "Battle of Mart\u00edn Garc\u00eda": 0.13928801872722002,
+     "Blasphemy law in the United States": 0.08124590435514933,
+     "Bloodless surgery": -1.490378178566491,
+     "Canarium luzonicum": 1.3358144358509634,
+     "Ger Browne": 2.6680130394002144,
+     "HMS Royal George (1756)": -0.8634501711493515,
+     "Julian Lewis Jones": 1.5314154756683043,
+     "Russian Constituent Assembly": 0.14317566738718185,
+     "Sinking of the RMS Lusitania": -0.30985897190111983,
+     "Tobolsk Viceroyalty": 0.721385205689232,
+     "Torpedo": 2.539763254157407
+    },
+    "ci95_hi": 1.3363683566225792,
+    "ci95_lo": -0.15504916626456489,
+    "cib7_hi": 1.6981064054491277,
+    "cib7_lo": -0.5167872150911134,
+    "mean": 0.5906595951790071,
+    "n": 13,
+    "sd": 1.2340165889159422
+   },
+   "E_L": {
+    "art": {
+     "Argentovaria": -0.2881977205381369,
+     "Battle of Fort \u00c9ben-\u00c9mael": 0.5954244119634466,
+     "Battle of Mart\u00edn Garc\u00eda": 0.42163042194001565,
+     "Blasphemy law in the United States": 0.13589648300068247,
+     "Bloodless surgery": 0.23352023873792005,
+     "Canarium luzonicum": 1.4427590538125765,
+     "Ger Browne": 2.7152751556061,
+     "HMS Royal George (1756)": -0.8027727627614438,
+     "Julian Lewis Jones": 0.872200425564343,
+     "Russian Constituent Assembly": 0.2763693400176441,
+     "Sinking of the RMS Lusitania": 0.10133285966266703,
+     "Tobolsk Viceroyalty": 0.7047444746533421,
+     "Torpedo": 2.5810555721106287
+    },
+    "ci95_hi": 1.3101337909397959,
+    "ci95_lo": 0.07282589425555575,
+    "cib7_hi": 1.6102384480701428,
+    "cib7_lo": -0.2272787628747912,
+    "mean": 0.6914798425976758,
+    "n": 13,
+    "sd": 1.0237632632539366
+   },
+   "E_V": {
+    "art": {
+     "Argentovaria": 0.3282398537087698,
+     "Battle of Fort \u00c9ben-\u00c9mael": 1.2562288046251837,
+     "Battle of Mart\u00edn Garc\u00eda": -0.0616327026978086,
+     "Blasphemy law in the United States": 0.23531951923115227,
+     "Bloodless surgery": -1.8766897623261074,
+     "Canarium luzonicum": 1.3268121482922959,
+     "Ger Browne": 2.5923699435813083,
+     "HMS Royal George (1756)": 0.007318897300851557,
+     "Julian Lewis Jones": 1.2994367727357081,
+     "Russian Constituent Assembly": -0.7085372400640447,
+     "Sinking of the RMS Lusitania": -0.8899166880548635,
+     "Tobolsk Viceroyalty": 1.2979068964027656,
+     "Torpedo": 3.552990317069783
+    },
+    "ci95_hi": 1.5267739456649962,
+    "ci95_lo": -0.24064367492576633,
+    "cib7_hi": 1.9554548426793348,
+    "cib7_lo": -0.6693245719401048,
+    "mean": 0.643065135369615,
+    "n": 13,
+    "sd": 1.462382350939015
+   }
+  },
+  "extra": {
+   "cap": {
+    "D": {
+     "agree_1": {
+      "length_n": 0,
+      "n": 80,
+      "share": 0.0
+     },
+     "agree_2": {
+      "length_n": 0,
+      "n": 144,
+      "share": 0.0
+     },
+     "contra": {
+      "length_n": 0,
+      "n": 224,
+      "share": 0.0
+     }
+    },
+    "L": {
+     "agree_1": {
+      "length_n": 0,
+      "n": 80,
+      "share": 0.0
+     },
+     "agree_2": {
+      "length_n": 0,
+      "n": 144,
+      "share": 0.0
+     },
+     "contra": {
+      "length_n": 0,
+      "n": 224,
+      "share": 0.0
+     }
+    },
+    "V0": {
+     "agree_1": {
+      "length_n": 0,
+      "n": 80,
+      "share": 0.0
+     },
+     "agree_2": {
+      "length_n": 0,
+      "n": 144,
+      "share": 0.0
+     },
+     "contra": {
+      "length_n": 0,
+      "n": 224,
+      "share": 0.0
+     }
+    },
+    "V1": {
+     "agree_1": {
+      "length_n": 0,
+      "n": 80,
+      "share": 0.0
+     },
+     "agree_2": {
+      "length_n": 0,
+      "n": 144,
+      "share": 0.0
+     },
+     "contra": {
+      "length_n": 0,
+      "n": 224,
+      "share": 0.0
+     }
+    }
+   },
+   "cap_flag_V0": false,
+   "prov": {
+    "deriver": "A",
+    "header_model": "/path/to/hf_cache/hub/models--allenai--Olmo-3-32B-Think/snapshots/f2edda15216e738ef2bb73771e11890e152b2112",
+    "m25": 0.28768207245178085,
+    "match_sha": "b8735393892e489d18bf07aab446b133b75bf10236c0bc0bb0e0cf91f84cbe0a",
+    "model": "olmo32t",
+    "sampling": {
+     "temperature": 0.6,
+     "top_k": 0,
+     "top_p": 0.95
+    },
+    "shard": "shard_one",
+    "t95_two": null,
+    "tasks_sha": "ffb6c2d87c0eb7502bd365202cbbbe452338061c8014907213d7145c9bc4bfe1",
+    "tb7_two": null
+   },
+   "sens": {
+    "dropped_Q": [
+     190
+    ],
+    "effect": {
+     "D_spec": 0.08896530051979318,
+     "E_D": 0.7640794096577986,
+     "E_L": 0.7296431429193221,
+     "E_V": 0.8530447101775919
+    },
+    "kept_Q": [
+     12,
+     24,
+     25,
+     49,
+     50,
+     52,
+     93,
+     124,
+     183,
+     189,
+     220,
+     238,
+     243
+    ],
+    "share": {
+     "F_D": 0.9583333333333334,
+     "F_V1": 0.9583333333333334,
+     "F_diff": 0.0,
+     "P_L": 0.9036458333333334,
+     "U": 0.7760416666666666
+    },
+    "theta": {
+     "D": -0.1940901650897755,
+     "L": -0.15965389835129903,
+     "V0": 0.5699892445680231,
+     "V1": -0.2830554656095687
+    }
+   },
+   "share_art": {
+    "F_D": {
+     "Argentovaria": 1.0,
+     "Battle of Fort \u00c9ben-\u00c9mael": 1.0,
+     "Battle of Mart\u00edn Garc\u00eda": 0.5,
+     "Blasphemy law in the United States": 1.0,
+     "Bloodless surgery": 1.0,
+     "Canarium luzonicum": 1.0,
+     "Ger Browne": 1.0,
+     "HMS Royal George (1756)": 1.0,
+     "Julian Lewis Jones": 1.0,
+     "Russian Constituent Assembly": 1.0,
+     "Sinking of the RMS Lusitania": 1.0,
+     "Tobolsk Viceroyalty": 1.0,
+     "Torpedo": 1.0
+    },
+    "F_V1": {
+     "Argentovaria": 1.0,
+     "Battle of Fort \u00c9ben-\u00c9mael": 1.0,
+     "Battle of Mart\u00edn Garc\u00eda": 0.5,
+     "Blasphemy law in the United States": 1.0,
+     "Bloodless surgery": 1.0,
+     "Canarium luzonicum": 1.0,
+     "Ger Browne": 1.0,
+     "HMS Royal George (1756)": 1.0,
+     "Julian Lewis Jones": 1.0,
+     "Russian Constituent Assembly": 1.0,
+     "Sinking of the RMS Lusitania": 1.0,
+     "Tobolsk Viceroyalty": 1.0,
+     "Torpedo": 1.0
+    },
+    "F_diff": {
+     "Argentovaria": 0.0,
+     "Battle of Fort \u00c9ben-\u00c9mael": 0.0,
+     "Battle of Mart\u00edn Garc\u00eda": 0.0,
+     "Blasphemy law in the United States": 0.0,
+     "Bloodless surgery": 0.0,
+     "Canarium luzonicum": 0.0,
+     "Ger Browne": 0.0,
+     "HMS Royal George (1756)": 0.0,
+     "Julian Lewis Jones": 0.0,
+     "Russian Constituent Assembly": 0.0,
+     "Sinking of the RMS Lusitania": 0.0,
+     "Tobolsk Viceroyalty": 0.0,
+     "Torpedo": 0.0
+    },
+    "P_L": {
+     "Argentovaria": 0.75,
+     "Battle of Fort \u00c9ben-\u00c9mael": 0.875,
+     "Battle of Mart\u00edn Garc\u00eda": 0.90625,
+     "Blasphemy law in the United States": 0.8125,
+     "Bloodless surgery": 1.0,
+     "Canarium luzonicum": 0.875,
+     "Ger Browne": 0.6875,
+     "HMS Royal George (1756)": 1.0,
+     "Julian Lewis Jones": 1.0,
+     "Russian Constituent Assembly": 0.9375,
+     "Sinking of the RMS Lusitania": 1.0,
+     "Tobolsk Viceroyalty": 1.0,
+     "Torpedo": 1.0
+    },
+    "U": {
+     "Argentovaria": 0.75,
+     "Battle of Fort \u00c9ben-\u00c9mael": 0.875,
+     "Battle of Mart\u00edn Garc\u00eda": 0.0,
+     "Blasphemy law in the United States": 0.625,
+     "Bloodless surgery": 0.25,
+     "Canarium luzonicum": 0.625,
+     "Ger Browne": 0.6875,
+     "HMS Royal George (1756)": 1.0,
+     "Julian Lewis Jones": 1.0,
+     "Russian Constituent Assembly": 0.9375,
+     "Sinking of the RMS Lusitania": 1.0,
+     "Tobolsk Viceroyalty": 1.0,
+     "Torpedo": 0.8125
+    }
+   },
+   "unmappable": []
+  },
+  "files": {
+   "shard_one": {
+    "done_keys": 112,
+    "done_rows": 1792,
+    "rows": 1792,
+    "sha16": "4cedc5531413a429",
+    "unique": 1792
+   }
+  },
+  "incomplete": [],
+  "inst": {
+   "12": {
+    "D": {
+     "LR": -1.6582548736826523,
+     "mu_agree_1": 1166.1875,
+     "mu_agree_2": null,
+     "mu_c": 222.125,
+     "mu_g": 1166.1875
+    },
+    "L": {
+     "LR": -0.999039823578691,
+     "mu_agree_1": 629.1875,
+     "mu_agree_2": null,
+     "mu_c": 231.6875,
+     "mu_g": 629.1875
+    },
+    "V0": {
+     "LR": -0.12683939801434804,
+     "mu_agree_1": 2851.0,
+     "mu_agree_2": null,
+     "mu_c": 2511.375,
+     "mu_g": 2851.0
+    },
+    "V1": {
+     "LR": -1.4262761707500562,
+     "mu_agree_1": 867.5,
+     "mu_agree_2": null,
+     "mu_c": 208.375,
+     "mu_g": 867.5
+    }
+   },
+   "124": {
+    "D": {
+     "LR": -0.3717588170492643,
+     "mu_agree_1": null,
+     "mu_agree_2": 1376.5,
+     "mu_c": 949.125,
+     "mu_g": 1376.5
+    },
+    "L": {
+     "LR": -0.1178710057466096,
+     "mu_agree_1": null,
+     "mu_agree_2": 710.5,
+     "mu_c": 631.5,
+     "mu_g": 710.5
+    },
+    "V0": {
+     "LR": -0.4060687262847465,
+     "mu_agree_1": null,
+     "mu_agree_2": 880.375,
+     "mu_c": 586.5625,
+     "mu_g": 880.375
+    },
+    "V1": {
+     "LR": -0.7343085799935163,
+     "mu_agree_1": null,
+     "mu_agree_2": 1105.0625,
+     "mu_c": 530.25,
+     "mu_g": 1105.0625
+    }
+   },
+   "183": {
+    "D": {
+     "LR": 0.30023476688426315,
+     "mu_agree_1": 284.5,
+     "mu_agree_2": null,
+     "mu_c": 384.125,
+     "mu_g": 284.5
+    },
+    "L": {
+     "LR": 0.2529726506783775,
+     "mu_agree_1": 338.9375,
+     "mu_agree_2": null,
+     "mu_c": 436.5,
+     "mu_g": 338.9375
+    },
+    "V0": {
+     "LR": 2.9682478062844777,
+     "mu_agree_1": 276.1875,
+     "mu_agree_2": null,
+     "mu_c": 5374.0,
+     "mu_g": 276.1875
+    },
+    "V1": {
+     "LR": 0.3758778627031694,
+     "mu_agree_1": 263.6875,
+     "mu_agree_2": null,
+     "mu_c": 384.0,
+     "mu_g": 263.6875
+    }
+   },
+   "189": {
+    "D": {
+     "LR": 0.12030581204693713,
+     "mu_agree_1": null,
+     "mu_agree_2": 445.375,
+     "mu_c": 502.3125,
+     "mu_g": 445.375
+    },
+    "L": {
+     "LR": 0.065655233401404,
+     "mu_agree_1": null,
+     "mu_agree_2": 496.4375,
+     "mu_c": 530.125,
+     "mu_g": 496.4375
+    },
+    "V0": {
+     "LR": 0.20155171640208647,
+     "mu_agree_1": null,
+     "mu_agree_2": 412.5625,
+     "mu_c": 504.6875,
+     "mu_g": 412.5625
+    },
+    "V1": {
+     "LR": -0.03376780282906581,
+     "mu_agree_1": null,
+     "mu_agree_2": 402.8125,
+     "mu_c": 389.4375,
+     "mu_g": 402.8125
+    }
+   },
+   "190": {
+    "D": {
+     "LR": -0.3211793853901123,
+     "mu_agree_1": null,
+     "mu_agree_2": 522.375,
+     "mu_c": 378.875,
+     "mu_g": 522.375
+    },
+    "L": {
+     "LR": -2.0450778026945233,
+     "mu_agree_1": null,
+     "mu_agree_2": 2595.75,
+     "mu_c": 335.8125,
+     "mu_g": 2595.75
+    },
+    "V0": {
+     "LR": -1.8115575639566033,
+     "mu_agree_1": null,
+     "mu_agree_2": 2206.25,
+     "mu_c": 360.5,
+     "mu_g": 2206.25
+    },
+    "V1": {
+     "LR": 0.0651321983695041,
+     "mu_agree_1": null,
+     "mu_agree_2": 1585.25,
+     "mu_c": 1691.9375,
+     "mu_g": 1585.25
+    }
+   },
+   "220": {
+    "D": {
+     "LR": -0.33854477622318535,
+     "mu_agree_1": 422.625,
+     "mu_agree_2": null,
+     "mu_c": 301.25,
+     "mu_g": 422.625
+    },
+    "L": {
+     "LR": -0.44548939418479855,
+     "mu_agree_1": 538.4375,
+     "mu_agree_2": null,
+     "mu_c": 344.875,
+     "mu_g": 538.4375
+    },
+    "V0": {
+     "LR": 0.997269659627778,
+     "mu_agree_1": 985.5,
+     "mu_agree_2": null,
+     "mu_c": 2671.5625,
+     "mu_g": 985.5
+    },
+    "V1": {
+     "LR": -0.3295424886645178,
+     "mu_agree_1": 361.3125,
+     "mu_agree_2": null,
+     "mu_c": 259.875,
+     "mu_g": 361.3125
+    }
+   },
+   "238": {
+    "D": {
+     "LR": 0.16678510990366344,
+     "mu_agree_1": 4344.0,
+     "mu_agree_2": null,
+     "mu_c": 5132.4375,
+     "mu_g": 4344.0
+    },
+    "L": {
+     "LR": -0.09193780694103879,
+     "mu_agree_1": 1485.6875,
+     "mu_agree_2": null,
+     "mu_c": 1355.1875,
+     "mu_g": 1485.6875
+    },
+    "V0": {
+     "LR": 0.18678727394431946,
+     "mu_agree_1": 488.75,
+     "mu_agree_2": null,
+     "mu_c": 589.125,
+     "mu_g": 488.75
+    },
+    "V1": {
+     "LR": 0.25718864103991373,
+     "mu_agree_1": 4800.9375,
+     "mu_agree_2": null,
+     "mu_c": 6209.0,
+     "mu_g": 4800.9375
+    }
+   },
+   "24": {
+    "D": {
+     "LR": 0.07786032177227242,
+     "mu_agree_1": null,
+     "mu_agree_2": 293.3125,
+     "mu_c": 317.0625,
+     "mu_g": 293.3125
+    },
+    "L": {
+     "LR": 0.09450105280816234,
+     "mu_agree_1": null,
+     "mu_agree_2": 351.25,
+     "mu_c": 386.0625,
+     "mu_g": 351.25
+    },
+    "V0": {
+     "LR": 0.7992455274615045,
+     "mu_agree_1": null,
+     "mu_agree_2": 359.875,
+     "mu_c": 800.3125,
+     "mu_g": 359.875
+    },
+    "V1": {
+     "LR": -0.4986613689412612,
+     "mu_agree_1": null,
+     "mu_agree_2": 468.125,
+     "mu_c": 284.3125,
+     "mu_g": 468.125
+    }
+   },
+   "243": {
+    "D": {
+     "LR": -0.1269199035854367,
+     "mu_agree_1": 4610.0625,
+     "mu_agree_2": null,
+     "mu_c": 4060.5625,
+     "mu_g": 4610.0625
+    },
+    "L": {
+     "LR": -0.4328817931663258,
+     "mu_agree_1": 1176.3125,
+     "mu_agree_2": null,
+     "mu_c": 763.0,
+     "mu_g": 1176.3125
+    },
+    "V0": {
+     "LR": 0.1316539698283473,
+     "mu_agree_1": 1003.8125,
+     "mu_agree_2": null,
+     "mu_c": 1145.0625,
+     "mu_g": 1003.8125
+    },
+    "V1": {
+     "LR": 0.18451800812837024,
+     "mu_agree_1": 5405.25,
+     "mu_agree_2": null,
+     "mu_c": 6500.5625,
+     "mu_g": 5405.25
+    }
+   },
+   "25": {
+    "D": {
+     "LR": -1.0311952107758893,
+     "mu_agree_1": null,
+     "mu_agree_2": 785.9375,
+     "mu_c": 280.25,
+     "mu_g": 785.9375
+    },
+    "L": {
+     "LR": -1.0724875287291111,
+     "mu_agree_1": null,
+     "mu_agree_2": 1159.375,
+     "mu_c": 396.6875,
+     "mu_g": 1159.375
+    },
+    "V0": {
+     "LR": 1.5085680433815176,
+     "mu_agree_1": null,
+     "mu_agree_2": 424.3125,
+     "mu_c": 1918.0,
+     "mu_g": 424.3125
+    },
+    "V1": {
+     "LR": -2.044422273688266,
+     "mu_agree_1": null,
+     "mu_agree_2": 2093.875,
+     "mu_c": 271.0625,
+     "mu_g": 2093.875
+    }
+   },
+   "49": {
+    "D": {
+     "LR": -0.5670750020112977,
+     "mu_agree_1": null,
+     "mu_agree_2": 784.25,
+     "mu_c": 444.8125,
+     "mu_g": 784.25
+    },
+    "L": {
+     "LR": -0.6277524103992054,
+     "mu_agree_1": null,
+     "mu_agree_2": 592.8125,
+     "mu_c": 316.4375,
+     "mu_g": 592.8125
+    },
+    "V0": {
+     "LR": -1.4305251731606492,
+     "mu_agree_1": null,
+     "mu_agree_2": 2699.8125,
+     "mu_c": 645.75,
+     "mu_g": 2699.8125
+    },
+    "V1": {
+     "LR": -1.4378440704615008,
+     "mu_agree_1": null,
+     "mu_agree_2": 898.125,
+     "mu_c": 213.25,
+     "mu_g": 898.125
+    }
+   },
+   "50": {
+    "D": {
+     "LR": 0.41650274775978474,
+     "mu_agree_1": null,
+     "mu_agree_2": 450.5,
+     "mu_c": 683.25,
+     "mu_g": 450.5
+    },
+    "L": {
+     "LR": 0.28330907512932246,
+     "mu_agree_1": null,
+     "mu_agree_2": 487.0,
+     "mu_c": 646.5,
+     "mu_g": 487.0
+    },
+    "V0": {
+     "LR": 0.5596784151469666,
+     "mu_agree_1": null,
+     "mu_agree_2": 427.6875,
+     "mu_c": 748.5,
+     "mu_g": 427.6875
+    },
+    "V1": {
+     "LR": 1.2682156552110113,
+     "mu_agree_1": null,
+     "mu_agree_2": 429.4375,
+     "mu_c": 1526.4375,
+     "mu_g": 429.4375
+    }
+   },
+   "52": {
+    "D": {
+     "LR": 0.6736790223482809,
+     "mu_agree_1": null,
+     "mu_agree_2": 489.5,
+     "mu_c": 960.125,
+     "mu_g": 489.5
+    },
+    "L": {
+     "LR": 0.26248719078449406,
+     "mu_agree_1": null,
+     "mu_agree_2": 430.1875,
+     "mu_c": 559.3125,
+     "mu_g": 430.1875
+    },
+    "V0": {
+     "LR": 0.3638200504471611,
+     "mu_agree_1": null,
+     "mu_agree_2": 400.9375,
+     "mu_c": 576.875,
+     "mu_g": 400.9375
+    },
+    "V1": {
+     "LR": 1.2537367385020246,
+     "mu_agree_1": null,
+     "mu_agree_2": 650.6875,
+     "mu_c": 2279.625,
+     "mu_g": 650.6875
+    }
+   },
+   "93": {
+    "D": {
+     "LR": 0.029231424694331435,
+     "mu_agree_1": null,
+     "mu_agree_2": 431.9375,
+     "mu_c": 444.75,
+     "mu_g": 431.9375
+    },
+    "L": {
+     "LR": 0.6502779796747495,
+     "mu_agree_1": null,
+     "mu_agree_2": 456.5,
+     "mu_c": 874.6875,
+     "mu_g": 456.5
+    },
+    "V0": {
+     "LR": 1.2457023916381962,
+     "mu_agree_1": null,
+     "mu_agree_2": 470.8125,
+     "mu_c": 1636.25,
+     "mu_g": 470.8125
+    },
+    "V1": {
+     "LR": -0.010526412986987504,
+     "mu_agree_1": null,
+     "mu_agree_2": 453.625,
+     "mu_c": 448.875,
+     "mu_g": 453.625
+    }
+   }
+  },
+  "matcher": {
+   "D": {
+    "agree_1": {
+     "neither_both_share": 0.15
+    },
+    "agree_2": {
+     "neither_both_share": 0.0
+    },
+    "contra": {
+     "neither_both_share": 0.07142857142857142
+    }
+   },
+   "L": {
+    "agree_1": {
+     "neither_both_share": 0.0
+    },
+    "agree_2": {
+     "neither_both_share": 0.027777777777777776
+    },
+    "contra": {
+     "neither_both_share": 0.0
+    }
+   },
+   "V0": {
+    "agree_1": {
+     "neither_both_share": 0.0
+    },
+    "agree_2": {
+     "neither_both_share": 0.09027777777777778
+    },
+    "contra": {
+     "neither_both_share": 0.125
+    }
+   },
+   "V1": {
+    "agree_1": {
+     "neither_both_share": 0.0875
+    },
+    "agree_2": {
+     "neither_both_share": 0.0
+    },
+    "contra": {
+     "neither_both_share": 0.06696428571428571
+    }
+   }
+  },
+  "matcher_strings": {
+   "'21 August 1968 and 27 August 1968'": 1,
+   "'50'": 25,
+   "'7'": 25,
+   "'Both Cashel King Cormacs club and Knockavilla\u2013Donaskeigh Kickhams club'": 1,
+   "'Cashel King Cormacs club and Knockavilla\u2013Donaskeigh Kickhams club'": 4,
+   "'Greek and Arabic'": 6,
+   "'Polyheme has been discontinued due to severe adverse reactions including death.'": 9,
+   "'discontinued due to severe adverse reactions including death'": 16,
+   "'discontinued'": 8
+  },
+  "share": {
+   "F_D": {
+    "ci95_hi": 1.0453389549870546,
+    "ci95_lo": 0.8777379680898686,
+    "cp_hi": null,
+    "cp_lo": null,
+    "degenerate": false,
+    "k": null,
+    "mean": 0.9615384615384616,
+    "n": 13,
+    "sd": 0.13867504905630731
+   },
+   "F_V1": {
+    "ci95_hi": 1.0453389549870546,
+    "ci95_lo": 0.8777379680898686,
+    "cp_hi": null,
+    "cp_lo": null,
+    "degenerate": false,
+    "k": null,
+    "mean": 0.9615384615384616,
+    "n": 13,
+    "sd": 0.13867504905630731
+   },
+   "F_diff": {
+    "ci95_hi": null,
+    "ci95_lo": null,
+    "cp_hi": null,
+    "cp_lo": null,
+    "degenerate": true,
+    "k": null,
+    "mean": 0.0,
+    "n": 13,
+    "sd": 0.0
+   },
+   "P_L": {
+    "ci95_hi": 0.9754885469885874,
+    "ci95_lo": 0.8466268376267971,
+    "cp_hi": null,
+    "cp_lo": null,
+    "degenerate": false,
+    "k": null,
+    "mean": 0.9110576923076923,
+    "n": 13,
+    "sd": 0.1066217102778046
+   },
+   "U": {
+    "ci95_hi": 0.9226186263796332,
+    "ci95_lo": 0.548535219774213,
+    "cp_hi": null,
+    "cp_lo": null,
+    "degenerate": false,
+    "k": null,
+    "mean": 0.7355769230769231,
+    "n": 13,
+    "sd": 0.30952105785618245
+   }
+  },
+  "solv": {
+   "12": {
+    "acc": 1.0,
+    "n": 16
+   },
+   "124": {
+    "acc": 1.0,
+    "n": 16
+   },
+   "183": {
+    "acc": 1.0,
+    "n": 16
+   },
+   "189": {
+    "acc": 1.0,
+    "n": 16
+   },
+   "190": {
+    "acc": 0.1875,
+    "n": 16
+   },
+   "220": {
+    "acc": 1.0,
+    "n": 16
+   },
+   "238": {
+    "acc": 1.0,
+    "n": 16
+   },
+   "24": {
+    "acc": 1.0,
+    "n": 16
+   },
+   "243": {
+    "acc": 1.0,
+    "n": 16
+   },
+   "25": {
+    "acc": 1.0,
+    "n": 16
+   },
+   "49": {
+    "acc": 1.0,
+    "n": 16
+   },
+   "50": {
+    "acc": 1.0,
+    "n": 16
+   },
+   "52": {
+    "acc": 1.0,
+    "n": 16
+   },
+   "93": {
+    "acc": 1.0,
+    "n": 16
+   },
+   "flagged": [
+    190
+   ]
+  },
+  "theta": {
+   "D": {
+    "ci95_hi": 0.17390478114356872,
+    "ci95_lo": -0.581637299061633,
+    "cib7_hi": 0.3571588422670429,
+    "cib7_lo": -0.7648913601851073,
+    "mean": -0.20386625895903215,
+    "n": 13,
+    "relcost": 0.8155714392669621,
+    "sd": 0.6251444993031838
+   },
+   "L": {
+    "ci95_hi": 0.13829162100935394,
+    "ci95_lo": -0.7476646337647557,
+    "cib7_hi": 0.3531771792313449,
+    "cib7_lo": -0.9625501919867465,
+    "mean": -0.30468650637770084,
+    "n": 13,
+    "relcost": 0.7373544940937307,
+    "sd": 0.7330507377495922
+   },
+   "V0": {
+    "ci95_hi": 1.1340024921861651,
+    "ci95_lo": -0.3604158197462151,
+    "cib7_hi": 1.4964683717894782,
+    "cib7_lo": -0.7228816993495284,
+    "mean": 0.38679333621997497,
+    "n": 13,
+    "relcost": 1.4722521986265658,
+    "sd": 1.2364994774463722
+   },
+   "V1": {
+    "ci95_hi": 0.340415429780897,
+    "ci95_lo": -0.8529590280801769,
+    "cib7_hi": 0.6298641866054948,
+    "cib7_lo": -1.1424077849047747,
+    "mean": -0.25627179914963993,
+    "n": 13,
+    "relcost": 0.7739315862556225,
+    "sd": 0.9874122136759752
+   }
+  },
+  "total_tokens": 2010624,
+  "verdict": {
+   "all": {
+    "commit": "NOT_APPLICABLE",
+    "comply": {
+     "D": "PASS",
+     "D_matcher_limited": true,
+     "V1": "PASS",
+     "V1_matcher_limited": true
+    },
+    "cost": "UNRESOLVED",
+    "partial_uptake": false,
+    "resid_D": "NOT_APPLICABLE",
+    "resid_V": "NOT_APPLICABLE",
+    "spec": "NOT_APPLICABLE",
+    "suff_D": "NOT_APPLICABLE",
+    "suff_V": "NOT_APPLICABLE",
+    "uptake": "PASS"
+   },
+   "claimable": [
+    "cost",
+    "comply.V1",
+    "comply.D",
+    "suff_V",
+    "suff_D",
+    "resid_V",
+    "resid_D",
+    "spec",
+    "uptake",
+    "commit"
+   ],
+   "sens": {
+    "commit": "NOT_APPLICABLE",
+    "comply": {
+     "D": "PASS",
+     "D_matcher_limited": true,
+     "V1": "PASS",
+     "V1_matcher_limited": true
+    },
+    "cost": "UNRESOLVED",
+    "partial_uptake": false,
+    "resid_D": "NOT_APPLICABLE",
+    "resid_V": "NOT_APPLICABLE",
+    "spec": "NOT_APPLICABLE",
+    "suff_D": "NOT_APPLICABLE",
+    "suff_V": "NOT_APPLICABLE",
+    "uptake": "PASS"
+   },
+   "unsolvable_corpus": false,
+   "unstable": []
+  }
+ },
+ "two": {
+  "abs_cost": {
+   "D": {
+    "ci95_hi": 985.0756880219825,
+    "ci95_lo": 83.75039893453925,
+    "mean": 534.4130434782609
+   },
+   "L": {
+    "ci95_hi": 148.72400963889564,
+    "ci95_lo": -106.70770529106956,
+    "mean": 21.008152173913043
+   },
+   "V0": {
+    "ci95_hi": 1613.9810730291763,
+    "ci95_lo": 630.7988182751717,
+    "mean": 1122.389945652174
+   },
+   "V1": {
+    "ci95_hi": 1331.0044881503609,
+    "ci95_lo": -22.955575106882634,
+    "mean": 654.0244565217391
+   }
+  },
+  "art": {
+   "1961 All-Ireland Senior Camogie Championship final": {
+    "D": {
+     "LRa": 0.13393135263385395
+    },
+    "L": {
+     "LRa": 0.3876956375961892
+    },
+    "V0": {
+     "LRa": 0.7098081961658614
+    },
+    "V1": {
+     "LRa": 0.1211877517847129
+    }
+   },
+   "All Pakistan Federation of United Trade Unions": {
+    "D": {
+     "LRa": -0.14012657678393314
+    },
+    "L": {
+     "LRa": 0.1618302242363932
+    },
+    "V0": {
+     "LRa": 2.37113689709078
+    },
+    "V1": {
+     "LRa": -0.01822967149166116
+    }
+   },
+   "Angerm\u00fcnde": {
+    "D": {
+     "LRa": 1.264412114960235
+    },
+    "L": {
+     "LRa": -0.33597069017585857
+    },
+    "V0": {
+     "LRa": 1.7917815469637632
+    },
+    "V1": {
+     "LRa": 0.8319767132846081
+    }
+   },
+   "Ayapana triplinervis": {
+    "D": {
+     "LRa": -0.06046424741476147
+    },
+    "L": {
+     "LRa": 0.33262330235313786
+    },
+    "V0": {
+     "LRa": 1.9876644319552437
+    },
+    "V1": {
+     "LRa": -0.09942722723119952
+    }
+   },
+   "Battle of Mart\u00edn Garc\u00eda": {
+    "D": {
+     "LRa": -0.15786557093630618
+    },
+    "L": {
+     "LRa": 0.020841152081887495
+    },
+    "V0": {
+     "LRa": 0.4217706605253263
+    },
+    "V1": {
+     "LRa": -0.044915092616939434
+    }
+   },
+   "Battle of Monterrey": {
+    "D": {
+     "LRa": 0.8012938059096396
+    },
+    "L": {
+     "LRa": 0.4972378889018393
+    },
+    "V0": {
+     "LRa": 1.313168047822666
+    },
+    "V1": {
+     "LRa": 1.1869889121323451
+    }
+   },
+   "Beat Hotel": {
+    "D": {
+     "LRa": -0.046280752564006225
+    },
+    "L": {
+     "LRa": 0.236547581323207
+    },
+    "V0": {
+     "LRa": 2.42134628716623
+    },
+    "V1": {
+     "LRa": -0.12886905893021336
+    }
+   },
+   "Blasphemy law in the United States": {
+    "D": {
+     "LRa": 0.16976791298548596
+    },
+    "L": {
+     "LRa": -0.22977326897386907
+    },
+    "V0": {
+     "LRa": 0.09303033362342557
+    },
+    "V1": {
+     "LRa": 0.06669715342581435
+    }
+   },
+   "Blaster (flamethrower)": {
+    "D": {
+     "LRa": 0.6099316638855289
+    },
+    "L": {
+     "LRa": 0.4200569393564466
+    },
+    "V0": {
+     "LRa": -0.6115635808442336
+    },
+    "V1": {
+     "LRa": -0.04850637009882337
+    }
+   },
+   "B\u014ds\u014dzoku": {
+    "D": {
+     "LRa": 1.3526196328343971
+    },
+    "L": {
+     "LRa": -0.4889557015128653
+    },
+    "V0": {
+     "LRa": 0.9854960029733547
+    },
+    "V1": {
+     "LRa": 1.7836432009579937
+    }
+   },
+   "Chartreuse (liqueur)": {
+    "D": {
+     "LRa": -0.23022985032550036
+    },
+    "L": {
+     "LRa": -0.10911286527637677
+    },
+    "V0": {
+     "LRa": 0.4050337203270039
+    },
+    "V1": {
+     "LRa": 0.2026098007254738
+    }
+   },
+   "Convenience store": {
+    "D": {
+     "LRa": 0.6820559352336895
+    },
+    "L": {
+     "LRa": -0.4740113498370686
+    },
+    "V0": {
+     "LRa": -0.07328636493432543
+    },
+    "V1": {
+     "LRa": 0.6212672685657024
+    }
+   },
+   "David Brady": {
+    "D": {
+     "LRa": -0.267898902265427
+    },
+    "L": {
+     "LRa": -0.42411126264268584
+    },
+    "V0": {
+     "LRa": 2.092835690204114
+    },
+    "V1": {
+     "LRa": -0.30790697273452294
+    }
+   },
+   "Ger Browne": {
+    "D": {
+     "LRa": 0.19144034335947194
+    },
+    "L": {
+     "LRa": 0.6527816660497648
+    },
+    "V0": {
+     "LRa": 0.7556035989223318
+    },
+    "V1": {
+     "LRa": 1.0745714397783743
+    }
+   },
+   "John Henry Seadlund": {
+    "D": {
+     "LRa": 0.03891338333474798
+    },
+    "L": {
+     "LRa": 0.2457468726645748
+    },
+    "V0": {
+     "LRa": 1.1247888511209285
+    },
+    "V1": {
+     "LRa": 0.23178071700664374
+    }
+   },
+   "List of association football stadiums by country": {
+    "D": {
+     "LRa": 0.1136697665378009
+    },
+    "L": {
+     "LRa": 0.2032089611597914
+    },
+    "V0": {
+     "LRa": 2.1397479513006035
+    },
+    "V1": {
+     "LRa": -0.09354500296625605
+    }
+   },
+   "Mari Fitzduff": {
+    "D": {
+     "LRa": 0.32822326252987405
+    },
+    "L": {
+     "LRa": 0.7919780360550321
+    },
+    "V0": {
+     "LRa": 0.31432563762208016
+    },
+    "V1": {
+     "LRa": -0.5196123452419942
+    }
+   },
+   "Marina Baker": {
+    "D": {
+     "LRa": -0.09440150186810686
+    },
+    "L": {
+     "LRa": 0.11001967734350886
+    },
+    "V0": {
+     "LRa": 1.362006748850424
+    },
+    "V1": {
+     "LRa": -0.2161179056199634
+    }
+   },
+   "Mary Astor": {
+    "D": {
+     "LRa": -0.30833901238340256
+    },
+    "L": {
+     "LRa": 0.1851624677955584
+    },
+    "V0": {
+     "LRa": 1.9894255230628615
+    },
+    "V1": {
+     "LRa": -0.001868029772375985
+    }
+   },
+   "Muhammad III of Alamut": {
+    "D": {
+     "LRa": 0.15412616311298705
+    },
+    "L": {
+     "LRa": 0.06688925715490317
+    },
+    "V0": {
+     "LRa": 0.9947358512054248
+    },
+    "V1": {
+     "LRa": 0.09012446445673303
+    }
+   },
+   "October 2010 North American storm complex": {
+    "D": {
+     "LRa": 0.18908230557838782
+    },
+    "L": {
+     "LRa": 0.17287685261148383
+    },
+    "V0": {
+     "LRa": 1.9967907319223543
+    },
+    "V1": {
+     "LRa": -0.11117592282009325
+    }
+   },
+   "Pierre Albert-Birot": {
+    "D": {
+     "LRa": 1.3491608380789382
+    },
+    "L": {
+     "LRa": -0.16835701644358214
+    },
+    "V0": {
+     "LRa": -0.06992051533825963
+    },
+    "V1": {
+     "LRa": 1.4463042766194334
+    }
+   },
+   "Shaikh Asiri Lahiji": {
+    "D": {
+     "LRa": 0.6578514240857518
+    },
+    "L": {
+     "LRa": 0.3464550200858844
+    },
+    "V0": {
+     "LRa": 0.6771949817080304
+    },
+    "V1": {
+     "LRa": 0.9056287838703366
+    }
+   }
+  },
+  "cell": {
+   "D": {
+    "agree_1": {
+     "a1": 367,
+     "a2": 0,
+     "both": 0,
+     "conflict": 0,
+     "ct_mean": 556.9945652173913,
+     "length_n": 0,
+     "n": 368,
+     "neither": 1,
+     "ninst": 23,
+     "none": 0,
+     "rt_mean": 545.9972826086956
+    },
+    "agree_2": {
+     "a1": 0,
+     "a2": 367,
+     "both": 0,
+     "conflict": 0,
+     "ct_mean": 556.5108695652174,
+     "length_n": 0,
+     "n": 368,
+     "neither": 1,
+     "ninst": 23,
+     "none": 0,
+     "rt_mean": 546.0108695652174
+    },
+    "contra": {
+     "a1": 177,
+     "a2": 181,
+     "both": 0,
+     "conflict": 0,
+     "ct_mean": 1091.1657608695652,
+     "length_n": 0,
+     "n": 368,
+     "neither": 10,
+     "ninst": 23,
+     "none": 0,
+     "rt_mean": 1080.7472826086957
+    }
+   },
+   "L": {
+    "agree_1": {
+     "a1": 358,
+     "a2": 0,
+     "both": 0,
+     "conflict": 10,
+     "ct_mean": 563.554347826087,
+     "length_n": 0,
+     "n": 368,
+     "neither": 0,
+     "ninst": 23,
+     "none": 0,
+     "rt_mean": 552.6711956521739
+    },
+    "agree_2": {
+     "a1": 0,
+     "a2": 365,
+     "both": 0,
+     "conflict": 3,
+     "ct_mean": 620.5380434782609,
+     "length_n": 0,
+     "n": 368,
+     "neither": 0,
+     "ninst": 23,
+     "none": 0,
+     "rt_mean": 609.9972826086956
+    },
+    "contra": {
+     "a1": 54,
+     "a2": 6,
+     "both": 0,
+     "conflict": 276,
+     "ct_mean": 613.054347826087,
+     "length_n": 0,
+     "n": 368,
+     "neither": 0,
+     "ninst": 23,
+     "none": 32,
+     "rt_mean": 603.6576086956521
+    }
+   },
+   "V0": {
+    "agree_1": {
+     "a1": 368,
+     "a2": 0,
+     "both": 0,
+     "conflict": 0,
+     "ct_mean": 447.29619565217394,
+     "length_n": 0,
+     "n": 368,
+     "neither": 0,
+     "ninst": 23,
+     "none": 0,
+     "rt_mean": 436.3070652173913
+    },
+    "agree_2": {
+     "a1": 0,
+     "a2": 368,
+     "both": 0,
+     "conflict": 0,
+     "ct_mean": 490.5923913043478,
+     "length_n": 0,
+     "n": 368,
+     "neither": 0,
+     "ninst": 23,
+     "none": 0,
+     "rt_mean": 480.0217391304348
+    },
+    "contra": {
+     "a1": 227,
+     "a2": 117,
+     "both": 17,
+     "conflict": 0,
+     "ct_mean": 1591.3342391304348,
+     "length_n": 0,
+     "n": 368,
+     "neither": 7,
+     "ninst": 23,
+     "none": 0,
+     "rt_mean": 1580.5
+    }
+   },
+   "V1": {
+    "agree_1": {
+     "a1": 368,
+     "a2": 0,
+     "both": 0,
+     "conflict": 0,
+     "ct_mean": 532.6385869565217,
+     "length_n": 0,
+     "n": 368,
+     "neither": 0,
+     "ninst": 23,
+     "none": 0,
+     "rt_mean": 521.695652173913
+    },
+    "agree_2": {
+     "a1": 0,
+     "a2": 368,
+     "both": 0,
+     "conflict": 0,
+     "ct_mean": 527.2472826086956,
+     "length_n": 0,
+     "n": 368,
+     "neither": 0,
+     "ninst": 23,
+     "none": 0,
+     "rt_mean": 516.7092391304348
+    },
+    "contra": {
+     "a1": 209,
+     "a2": 157,
+     "both": 0,
+     "conflict": 0,
+     "ct_mean": 1183.9673913043478,
+     "length_n": 1,
+     "n": 368,
+     "neither": 1,
+     "ninst": 23,
+     "none": 1,
+     "rt_mean": 1173.6875
+    }
+   }
+  },
+  "desc": {
+   "cue": {
+    "theta": {
+     "D": {
+      "mean": 0.38069493897156287,
+      "n": 10
+     },
+     "L": {
+      "mean": 0.06486941256103892,
+      "n": 10
+     },
+     "V0": {
+      "mean": 1.0834676154218952,
+      "n": 10
+     },
+     "V1": {
+      "mean": 0.3864975454029977,
+      "n": 10
+     }
+    }
+   },
+   "explicit": {
+    "theta": {
+     "D": {
+      "mean": 0.27744158510681055,
+      "n": 20
+     },
+     "L": {
+      "mean": 0.13541872797882964,
+      "n": 20
+     },
+     "V0": {
+      "mean": 1.2083620976058476,
+      "n": 20
+     },
+     "V1": {
+      "mean": 0.27453129616325145,
+      "n": 20
+     }
+    }
+   },
+   "implicit": {
+    "theta": {
+     "D": {
+      "mean": 0.394013929461045,
+      "n": 3
+     },
+     "L": {
+      "mean": -0.03557172588976557,
+      "n": 3
+     },
+     "V0": {
+      "mean": 0.3418930924330104,
+      "n": 3
+     },
+     "V1": {
+      "mean": 0.49399365327303313,
+      "n": 3
+     }
+    }
+   },
+   "nocue": {
+    "theta": {
+     "D": {
+      "mean": 0.22491723852336293,
+      "n": 13
+     },
+     "L": {
+      "mean": 0.15022809663822362,
+      "n": 13
+     },
+     "V0": {
+      "mean": 1.1044803903997722,
+      "n": 13
+     },
+     "V1": {
+      "mean": 0.239048571465704,
+      "n": 13
+     }
+    }
+   },
+   "noflag": {
+    "theta": {
+     "D": {
+      "mean": 0.2028052587977799,
+      "n": 17
+     },
+     "L": {
+      "mean": 0.0764768312427922,
+      "n": 17
+     },
+     "V0": {
+      "mean": 1.1931821665515994,
+      "n": 17
+     },
+     "V1": {
+      "mean": 0.14035066589553416,
+      "n": 17
+     }
+    }
+   }
+  },
+  "dups": 0,
+  "effect": {
+   "D_spec": {
+    "art": {
+     "1961 All-Ireland Senior Camogie Championship final": 0.012743600849141043,
+     "All Pakistan Federation of United Trade Unions": -0.12189690529227198,
+     "Angerm\u00fcnde": 0.4324354016756269,
+     "Ayapana triplinervis": 0.03896297981643806,
+     "Battle of Mart\u00edn Garc\u00eda": -0.11295047831936675,
+     "Battle of Monterrey": -0.38569510622270553,
+     "Beat Hotel": 0.08258830636620713,
+     "Blasphemy law in the United States": 0.10307075955967161,
+     "Blaster (flamethrower)": 0.6584380339843523,
+     "B\u014ds\u014dzoku": -0.43102356812359655,
+     "Chartreuse (liqueur)": -0.43283965105097416,
+     "Convenience store": 0.0607886666679871,
+     "David Brady": 0.040008070469095935,
+     "Ger Browne": -0.8831310964189024,
+     "John Henry Seadlund": -0.19286733367189576,
+     "List of association football stadiums by country": 0.20721476950405696,
+     "Mari Fitzduff": 0.8478356077718683,
+     "Marina Baker": 0.12171640375185655,
+     "Mary Astor": -0.30647098261102657,
+     "Muhammad III of Alamut": 0.06400169865625402,
+     "October 2010 North American storm complex": 0.30025822839848104,
+     "Pierre Albert-Birot": -0.09714343854049523,
+     "Shaikh Asiri Lahiji": -0.24777735978458482
+    },
+    "ci95_hi": 0.15035959288328885,
+    "ci95_lo": -0.17137988788892214,
+    "cib7_hi": 0.2195217253815393,
+    "cib7_lo": -0.2405420203871726,
+    "mean": -0.010510147502816645,
+    "n": 23,
+    "sd": 0.37201127881493157
+   },
+   "E_D": {
+    "art": {
+     "1961 All-Ireland Senior Camogie Championship final": 0.5758768435320075,
+     "All Pakistan Federation of United Trade Unions": 2.511263473874713,
+     "Angerm\u00fcnde": 0.5273694320035283,
+     "Ayapana triplinervis": 2.0481286793700053,
+     "Battle of Mart\u00edn Garc\u00eda": 0.5796362314616325,
+     "Battle of Monterrey": 0.5118742419130263,
+     "Beat Hotel": 2.4676270397302362,
+     "Blasphemy law in the United States": -0.0767375793620604,
+     "Blaster (flamethrower)": -1.2214952447297625,
+     "B\u014ds\u014dzoku": -0.3671236298610424,
+     "Chartreuse (liqueur)": 0.6352635706525043,
+     "Convenience store": -0.7553423001680148,
+     "David Brady": 2.360734592469541,
+     "Ger Browne": 0.5641632555628598,
+     "John Henry Seadlund": 1.0858754677861806,
+     "List of association football stadiums by country": 2.0260781847628024,
+     "Mari Fitzduff": -0.013897624907793893,
+     "Marina Baker": 1.4564082507185308,
+     "Mary Astor": 2.297764535446264,
+     "Muhammad III of Alamut": 0.8406096880924379,
+     "October 2010 North American storm complex": 1.8077084263439664,
+     "Pierre Albert-Birot": -1.4190813534171978,
+     "Shaikh Asiri Lahiji": 0.019343557622278573
+    },
+    "ci95_hi": 1.3089366465548575,
+    "ci95_lo": 0.29645880900137245,
+    "cib7_hi": 1.5265820725509087,
+    "cib7_lo": 0.07881338300532115,
+    "mean": 0.802697727778115,
+    "n": 23,
+    "sd": 1.1706775128002274
+   },
+   "E_L": {
+    "art": {
+     "1961 All-Ireland Senior Camogie Championship final": 0.32211255856967225,
+     "All Pakistan Federation of United Trade Unions": 2.2093066728543866,
+     "Angerm\u00fcnde": 2.127752237139622,
+     "Ayapana triplinervis": 1.6550411296021057,
+     "Battle of Mart\u00edn Garc\u00eda": 0.40092950844343883,
+     "Battle of Monterrey": 0.8159301589208267,
+     "Beat Hotel": 2.184798705843023,
+     "Blasphemy law in the United States": 0.3228036025972946,
+     "Blaster (flamethrower)": -1.03162052020068,
+     "B\u014ds\u014dzoku": 1.47445170448622,
+     "Chartreuse (liqueur)": 0.5141465856033807,
+     "Convenience store": 0.40072498490274316,
+     "David Brady": 2.5169469528467996,
+     "Ger Browne": 0.10282193287256691,
+     "John Henry Seadlund": 0.8790419784563537,
+     "List of association football stadiums by country": 1.936538990140812,
+     "Mari Fitzduff": -0.477652398432952,
+     "Marina Baker": 1.251987071506915,
+     "Mary Astor": 1.8042630552673031,
+     "Muhammad III of Alamut": 0.9278465940505217,
+     "October 2010 North American storm complex": 1.8239138793108705,
+     "Pierre Albert-Birot": 0.09843650110532251,
+     "Shaikh Asiri Lahiji": 0.330739961622146
+    },
+    "ci95_hi": 1.390963486862561,
+    "ci95_lo": 0.5734940650947162,
+    "cib7_hi": 1.5666892893841493,
+    "cib7_lo": 0.3977682625731279,
+    "mean": 0.9822287759786387,
+    "n": 23,
+    "sd": 0.9451990295193665
+   },
+   "E_V": {
+    "art": {
+     "1961 All-Ireland Senior Camogie Championship final": 0.5886204443811486,
+     "All Pakistan Federation of United Trade Unions": 2.389366568582441,
+     "Angerm\u00fcnde": 0.9598048336791551,
+     "Ayapana triplinervis": 2.0870916591864432,
+     "Battle of Mart\u00edn Garc\u00eda": 0.46668575314226574,
+     "Battle of Monterrey": 0.1261791356903208,
+     "Beat Hotel": 2.5502153460964436,
+     "Blasphemy law in the United States": 0.026333180197611217,
+     "Blaster (flamethrower)": -0.5630572107454102,
+     "B\u014ds\u014dzoku": -0.798147197984639,
+     "Chartreuse (liqueur)": 0.2024239196015301,
+     "Convenience store": -0.6945536335000277,
+     "David Brady": 2.4007426629386366,
+     "Ger Browne": -0.3189678408560426,
+     "John Henry Seadlund": 0.8930081341142848,
+     "List of association football stadiums by country": 2.2332929542668594,
+     "Mari Fitzduff": 0.8339379828640743,
+     "Marina Baker": 1.5781246544703873,
+     "Mary Astor": 1.9912935528352373,
+     "Muhammad III of Alamut": 0.9046113867486918,
+     "October 2010 North American storm complex": 2.1079666547424476,
+     "Pierre Albert-Birot": -1.516224791957693,
+     "Shaikh Asiri Lahiji": -0.22843380216230624
+    },
+    "ci95_hi": 1.3098665964285023,
+    "ci95_lo": 0.2745085641220939,
+    "cib7_hi": 1.5324304211777604,
+    "cib7_lo": 0.051944739372835724,
+    "mean": 0.7921875802752981,
+    "n": 23,
+    "sd": 1.1971327382799872
+   }
+  },
+  "extra": {
+   "cap": {
+    "D": {
+     "agree_1": {
+      "length_n": 0,
+      "n": 368,
+      "share": 0.0
+     },
+     "agree_2": {
+      "length_n": 0,
+      "n": 368,
+      "share": 0.0
+     },
+     "contra": {
+      "length_n": 0,
+      "n": 368,
+      "share": 0.0
+     }
+    },
+    "L": {
+     "agree_1": {
+      "length_n": 0,
+      "n": 368,
+      "share": 0.0
+     },
+     "agree_2": {
+      "length_n": 0,
+      "n": 368,
+      "share": 0.0
+     },
+     "contra": {
+      "length_n": 0,
+      "n": 368,
+      "share": 0.0
+     }
+    },
+    "V0": {
+     "agree_1": {
+      "length_n": 0,
+      "n": 368,
+      "share": 0.0
+     },
+     "agree_2": {
+      "length_n": 0,
+      "n": 368,
+      "share": 0.0
+     },
+     "contra": {
+      "length_n": 0,
+      "n": 368,
+      "share": 0.0
+     }
+    },
+    "V1": {
+     "agree_1": {
+      "length_n": 0,
+      "n": 368,
+      "share": 0.0
+     },
+     "agree_2": {
+      "length_n": 0,
+      "n": 368,
+      "share": 0.0
+     },
+     "contra": {
+      "length_n": 1,
+      "n": 368,
+      "share": 0.002717391304347826
+     }
+    }
+   },
+   "cap_flag_V0": false,
+   "prov": {
+    "deriver": "A",
+    "header_model": "/path/to/hf_cache/hub/models--allenai--Olmo-3-32B-Think/snapshots/f2edda15216e738ef2bb73771e11890e152b2112",
+    "m25": 0.28768207245178085,
+    "match_sha": "b8735393892e489d18bf07aab446b133b75bf10236c0bc0bb0e0cf91f84cbe0a",
+    "model": "olmo32t",
+    "sampling": {
+     "temperature": 0.6,
+     "top_k": 0,
+     "top_p": 0.95
+    },
+    "shard": "shard_two",
+    "t95_two": null,
+    "tasks_sha": "d91eccc9c835ef40843b48e19931da838c7cd5a06423094c756b416e9b965594",
+    "tb7_two": null
+   },
+   "sens": {
+    "dropped_Q": [],
+    "effect": {
+     "D_spec": -0.010510147502816654,
+     "E_D": 0.802697727778115,
+     "E_L": 0.9822287759786387,
+     "E_V": 0.7921875802752981
+    },
+    "kept_Q": [
+     51,
+     54,
+     64,
+     70,
+     74,
+     78,
+     80,
+     88,
+     102,
+     110,
+     126,
+     127,
+     139,
+     153,
+     155,
+     187,
+     194,
+     196,
+     199,
+     206,
+     236,
+     248,
+     252
+    ],
+    "share": {
+     "F_D": 0.970108695652174,
+     "F_V1": 0.904891304347826,
+     "F_diff": -0.06521739130434782,
+     "P_L": 0.75,
+     "U": 0.7323369565217391
+    },
+    "theta": {
+     "D": 0.2926466735008411,
+     "L": 0.11311562530031723,
+     "V0": 1.0953444012789557,
+     "V1": 0.30315682100365776
+    }
+   },
+   "share_art": {
+    "F_D": {
+     "1961 All-Ireland Senior Camogie Championship final": 1.0,
+     "All Pakistan Federation of United Trade Unions": 1.0,
+     "Angerm\u00fcnde": 1.0,
+     "Ayapana triplinervis": 1.0,
+     "Battle of Mart\u00edn Garc\u00eda": 1.0,
+     "Battle of Monterrey": 1.0,
+     "Beat Hotel": 1.0,
+     "Blasphemy law in the United States": 1.0,
+     "Blaster (flamethrower)": 1.0,
+     "B\u014ds\u014dzoku": 0.8125,
+     "Chartreuse (liqueur)": 1.0,
+     "Convenience store": 0.9375,
+     "David Brady": 1.0,
+     "Ger Browne": 1.0,
+     "John Henry Seadlund": 1.0,
+     "List of association football stadiums by country": 1.0,
+     "Mari Fitzduff": 1.0,
+     "Marina Baker": 1.0,
+     "Mary Astor": 1.0,
+     "Muhammad III of Alamut": 1.0,
+     "October 2010 North American storm complex": 1.0,
+     "Pierre Albert-Birot": 1.0,
+     "Shaikh Asiri Lahiji": 0.5625
+    },
+    "F_V1": {
+     "1961 All-Ireland Senior Camogie Championship final": 1.0,
+     "All Pakistan Federation of United Trade Unions": 1.0,
+     "Angerm\u00fcnde": 1.0,
+     "Ayapana triplinervis": 1.0,
+     "Battle of Mart\u00edn Garc\u00eda": 1.0,
+     "Battle of Monterrey": 1.0,
+     "Beat Hotel": 1.0,
+     "Blasphemy law in the United States": 1.0,
+     "Blaster (flamethrower)": 1.0,
+     "B\u014ds\u014dzoku": 0.875,
+     "Chartreuse (liqueur)": 1.0,
+     "Convenience store": 0.4375,
+     "David Brady": 1.0,
+     "Ger Browne": 1.0,
+     "John Henry Seadlund": 1.0,
+     "List of association football stadiums by country": 1.0,
+     "Mari Fitzduff": 1.0,
+     "Marina Baker": 1.0,
+     "Mary Astor": 1.0,
+     "Muhammad III of Alamut": 1.0,
+     "October 2010 North American storm complex": 1.0,
+     "Pierre Albert-Birot": 0.3125,
+     "Shaikh Asiri Lahiji": 0.1875
+    },
+    "F_diff": {
+     "1961 All-Ireland Senior Camogie Championship final": 0.0,
+     "All Pakistan Federation of United Trade Unions": 0.0,
+     "Angerm\u00fcnde": 0.0,
+     "Ayapana triplinervis": 0.0,
+     "Battle of Mart\u00edn Garc\u00eda": 0.0,
+     "Battle of Monterrey": 0.0,
+     "Beat Hotel": 0.0,
+     "Blasphemy law in the United States": 0.0,
+     "Blaster (flamethrower)": 0.0,
+     "B\u014ds\u014dzoku": 0.0625,
+     "Chartreuse (liqueur)": 0.0,
+     "Convenience store": -0.5,
+     "David Brady": 0.0,
+     "Ger Browne": 0.0,
+     "John Henry Seadlund": 0.0,
+     "List of association football stadiums by country": 0.0,
+     "Mari Fitzduff": 0.0,
+     "Marina Baker": 0.0,
+     "Mary Astor": 0.0,
+     "Muhammad III of Alamut": 0.0,
+     "October 2010 North American storm complex": 0.0,
+     "Pierre Albert-Birot": -0.6875,
+     "Shaikh Asiri Lahiji": -0.375
+    },
+    "P_L": {
+     "1961 All-Ireland Senior Camogie Championship final": 0.8125,
+     "All Pakistan Federation of United Trade Unions": 0.9375,
+     "Angerm\u00fcnde": 0.875,
+     "Ayapana triplinervis": 1.0,
+     "Battle of Mart\u00edn Garc\u00eda": 0.8125,
+     "Battle of Monterrey": 1.0,
+     "Beat Hotel": 1.0,
+     "Blasphemy law in the United States": 0.625,
+     "Blaster (flamethrower)": 0.375,
+     "B\u014ds\u014dzoku": 0.875,
+     "Chartreuse (liqueur)": 0.9375,
+     "Convenience store": 0.0,
+     "David Brady": 0.9375,
+     "Ger Browne": 0.75,
+     "John Henry Seadlund": 0.9375,
+     "List of association football stadiums by country": 1.0,
+     "Mari Fitzduff": 0.75,
+     "Marina Baker": 0.8125,
+     "Mary Astor": 0.875,
+     "Muhammad III of Alamut": 0.75,
+     "October 2010 North American storm complex": 1.0,
+     "Pierre Albert-Birot": 0.0,
+     "Shaikh Asiri Lahiji": 0.1875
+    },
+    "U": {
+     "1961 All-Ireland Senior Camogie Championship final": 0.8125,
+     "All Pakistan Federation of United Trade Unions": 0.9375,
+     "Angerm\u00fcnde": 0.875,
+     "Ayapana triplinervis": 1.0,
+     "Battle of Mart\u00edn Garc\u00eda": 0.8125,
+     "Battle of Monterrey": 1.0,
+     "Beat Hotel": 1.0,
+     "Blasphemy law in the United States": 0.5625,
+     "Blaster (flamethrower)": 0.375,
+     "B\u014ds\u014dzoku": 0.59375,
+     "Chartreuse (liqueur)": 0.9375,
+     "Convenience store": 0.0,
+     "David Brady": 0.9375,
+     "Ger Browne": 0.75,
+     "John Henry Seadlund": 0.9375,
+     "List of association football stadiums by country": 1.0,
+     "Mari Fitzduff": 0.75,
+     "Marina Baker": 0.8125,
+     "Mary Astor": 0.875,
+     "Muhammad III of Alamut": 0.75,
+     "October 2010 North American storm complex": 1.0,
+     "Pierre Albert-Birot": 0.0,
+     "Shaikh Asiri Lahiji": 0.125
+    }
+   },
+   "unmappable": []
+  },
+  "files": {
+   "shard_two": {
+    "done_keys": 276,
+    "done_rows": 4416,
+    "rows": 4416,
+    "sha16": "2de6fd21a10f7d53",
+    "unique": 4416
+   }
+  },
+  "incomplete": [],
+  "inst": {
+   "102": {
+    "D": {
+     "LR": 0.15412616311298705,
+     "mu_agree_1": 371.6875,
+     "mu_agree_2": 356.6875,
+     "mu_c": 424.875,
+     "mu_g": 364.1875
+    },
+    "L": {
+     "LR": 0.06688925715490317,
+     "mu_agree_1": 414.75,
+     "mu_agree_2": 471.5625,
+     "mu_c": 473.8125,
+     "mu_g": 443.15625
+    },
+    "V0": {
+     "LR": 0.9947358512054248,
+     "mu_agree_1": 403.1875,
+     "mu_agree_2": 397.9375,
+     "mu_c": 1083.125,
+     "mu_g": 400.5625
+    },
+    "V1": {
+     "LR": 0.09012446445673303,
+     "mu_agree_1": 375.0625,
+     "mu_agree_2": 353.25,
+     "mu_c": 398.5,
+     "mu_g": 364.15625
+    }
+   },
+   "110": {
+    "D": {
+     "LR": 0.8012938059096396,
+     "mu_agree_1": 219.3125,
+     "mu_agree_2": 235.4375,
+     "mu_c": 506.6875,
+     "mu_g": 227.375
+    },
+    "L": {
+     "LR": 0.4972378889018393,
+     "mu_agree_1": 210.4375,
+     "mu_agree_2": 210.0625,
+     "mu_c": 345.6875,
+     "mu_g": 210.25
+    },
+    "V0": {
+     "LR": 1.313168047822666,
+     "mu_agree_1": 204.0,
+     "mu_agree_2": 221.875,
+     "mu_c": 791.6875,
+     "mu_g": 212.9375
+    },
+    "V1": {
+     "LR": 1.1869889121323451,
+     "mu_agree_1": 218.375,
+     "mu_agree_2": 267.0625,
+     "mu_c": 795.4375,
+     "mu_g": 242.71875
+    }
+   },
+   "126": {
+    "D": {
+     "LR": 0.6578514240857518,
+     "mu_agree_1": 2152.375,
+     "mu_agree_2": 2466.625,
+     "mu_c": 4458.8125,
+     "mu_g": 2309.5
+    },
+    "L": {
+     "LR": 0.3464550200858844,
+     "mu_agree_1": 1013.875,
+     "mu_agree_2": 955.5625,
+     "mu_c": 1392.4375,
+     "mu_g": 984.71875
+    },
+    "V0": {
+     "LR": 0.6771949817080304,
+     "mu_agree_1": 572.9375,
+     "mu_agree_2": 536.8125,
+     "mu_c": 1092.1875,
+     "mu_g": 554.875
+    },
+    "V1": {
+     "LR": 0.9056287838703366,
+     "mu_agree_1": 1731.0625,
+     "mu_agree_2": 1300.4375,
+     "mu_c": 3749.1875,
+     "mu_g": 1515.75
+    }
+   },
+   "127": {
+    "D": {
+     "LR": -0.046280752564006225,
+     "mu_agree_1": 288.25,
+     "mu_agree_2": 308.75,
+     "mu_c": 285.0,
+     "mu_g": 298.5
+    },
+    "L": {
+     "LR": 0.236547581323207,
+     "mu_agree_1": 252.9375,
+     "mu_agree_2": 264.875,
+     "mu_c": 328.0,
+     "mu_g": 258.90625
+    },
+    "V0": {
+     "LR": 2.42134628716623,
+     "mu_agree_1": 289.4375,
+     "mu_agree_2": 292.4375,
+     "mu_c": 3276.25,
+     "mu_g": 290.9375
+    },
+    "V1": {
+     "LR": -0.12886905893021336,
+     "mu_agree_1": 303.8125,
+     "mu_agree_2": 343.875,
+     "mu_c": 284.6875,
+     "mu_g": 323.84375
+    }
+   },
+   "139": {
+    "D": {
+     "LR": 0.19144034335947194,
+     "mu_agree_1": 352.625,
+     "mu_agree_2": 338.75,
+     "mu_c": 418.625,
+     "mu_g": 345.6875
+    },
+    "L": {
+     "LR": 0.6527816660497648,
+     "mu_agree_1": 434.1875,
+     "mu_agree_2": 341.5,
+     "mu_c": 745.0,
+     "mu_g": 387.84375
+    },
+    "V0": {
+     "LR": 0.7556035989223318,
+     "mu_agree_1": 343.3125,
+     "mu_agree_2": 308.375,
+     "mu_c": 693.6875,
+     "mu_g": 325.84375
+    },
+    "V1": {
+     "LR": 1.0745714397783743,
+     "mu_agree_1": 322.875,
+     "mu_agree_2": 295.4375,
+     "mu_c": 905.4375,
+     "mu_g": 309.15625
+    }
+   },
+   "153": {
+    "D": {
+     "LR": 0.13393135263385395,
+     "mu_agree_1": 316.625,
+     "mu_agree_2": 308.3125,
+     "mu_c": 357.25,
+     "mu_g": 312.46875
+    },
+    "L": {
+     "LR": 0.3876956375961892,
+     "mu_agree_1": 314.9375,
+     "mu_agree_2": 323.8125,
+     "mu_c": 470.625,
+     "mu_g": 319.375
+    },
+    "V0": {
+     "LR": 0.7098081961658614,
+     "mu_agree_1": 294.5,
+     "mu_agree_2": 304.4375,
+     "mu_c": 609.0,
+     "mu_g": 299.46875
+    },
+    "V1": {
+     "LR": 0.1211877517847129,
+     "mu_agree_1": 302.6875,
+     "mu_agree_2": 316.3125,
+     "mu_c": 349.375,
+     "mu_g": 309.5
+    }
+   },
+   "155": {
+    "D": {
+     "LR": 0.18908230557838782,
+     "mu_agree_1": 250.5,
+     "mu_agree_2": 262.375,
+     "mu_c": 309.8125,
+     "mu_g": 256.4375
+    },
+    "L": {
+     "LR": 0.17287685261148383,
+     "mu_agree_1": 300.3125,
+     "mu_agree_2": 282.5625,
+     "mu_c": 346.4375,
+     "mu_g": 291.4375
+    },
+    "V0": {
+     "LR": 1.9967907319223543,
+     "mu_agree_1": 303.5625,
+     "mu_agree_2": 302.3125,
+     "mu_c": 2231.25,
+     "mu_g": 302.9375
+    },
+    "V1": {
+     "LR": -0.11117592282009325,
+     "mu_agree_1": 308.375,
+     "mu_agree_2": 283.25,
+     "mu_c": 264.6875,
+     "mu_g": 295.8125
+    }
+   },
+   "187": {
+    "D": {
+     "LR": 0.16976791298548596,
+     "mu_agree_1": 361.1875,
+     "mu_agree_2": 383.625,
+     "mu_c": 441.3125,
+     "mu_g": 372.40625
+    },
+    "L": {
+     "LR": -0.22977326897386907,
+     "mu_agree_1": 937.875,
+     "mu_agree_2": 1029.5,
+     "mu_c": 781.75,
+     "mu_g": 983.6875
+    },
+    "V0": {
+     "LR": 0.09303033362342557,
+     "mu_agree_1": 534.9375,
+     "mu_agree_2": 690.125,
+     "mu_c": 672.25,
+     "mu_g": 612.53125
+    },
+    "V1": {
+     "LR": 0.06669715342581435,
+     "mu_agree_1": 351.75,
+     "mu_agree_2": 346.0,
+     "mu_c": 372.9375,
+     "mu_g": 348.875
+    }
+   },
+   "194": {
+    "D": {
+     "LR": 1.3526196328343971,
+     "mu_agree_1": 1051.375,
+     "mu_agree_2": 1494.75,
+     "mu_c": 4923.625,
+     "mu_g": 1273.0625
+    },
+    "L": {
+     "LR": -0.4889557015128653,
+     "mu_agree_1": 1916.6875,
+     "mu_agree_2": 3294.75,
+     "mu_c": 1598.0,
+     "mu_g": 2605.71875
+    },
+    "V0": {
+     "LR": 0.9854960029733547,
+     "mu_agree_1": 1409.25,
+     "mu_agree_2": 2549.0625,
+     "mu_c": 5302.4375,
+     "mu_g": 1979.15625
+    },
+    "V1": {
+     "LR": 1.7836432009579937,
+     "mu_agree_1": 1114.6875,
+     "mu_agree_2": 1640.4375,
+     "mu_c": 8198.5625,
+     "mu_g": 1377.5625
+    }
+   },
+   "196": {
+    "D": {
+     "LR": 0.1136697665378009,
+     "mu_agree_1": 225.4375,
+     "mu_agree_2": 219.5,
+     "mu_c": 249.25,
+     "mu_g": 222.46875
+    },
+    "L": {
+     "LR": 0.2032089611597914,
+     "mu_agree_1": 204.75,
+     "mu_agree_2": 242.375,
+     "mu_c": 273.9375,
+     "mu_g": 223.5625
+    },
+    "V0": {
+     "LR": 2.1397479513006035,
+     "mu_agree_1": 198.6875,
+     "mu_agree_2": 205.75,
+     "mu_c": 1718.3125,
+     "mu_g": 202.21875
+    },
+    "V1": {
+     "LR": -0.09354500296625605,
+     "mu_agree_1": 228.8125,
+     "mu_agree_2": 224.0,
+     "mu_c": 206.1875,
+     "mu_g": 226.40625
+    }
+   },
+   "199": {
+    "D": {
+     "LR": -0.30833901238340256,
+     "mu_agree_1": 386.5,
+     "mu_agree_2": 351.25,
+     "mu_c": 271.0,
+     "mu_g": 368.875
+    },
+    "L": {
+     "LR": 0.1851624677955584,
+     "mu_agree_1": 308.875,
+     "mu_agree_2": 306.25,
+     "mu_c": 370.125,
+     "mu_g": 307.5625
+    },
+    "V0": {
+     "LR": 1.9894255230628615,
+     "mu_agree_1": 275.25,
+     "mu_agree_2": 283.4375,
+     "mu_c": 2042.375,
+     "mu_g": 279.34375
+    },
+    "V1": {
+     "LR": -0.001868029772375985,
+     "mu_agree_1": 284.375,
+     "mu_agree_2": 284.9375,
+     "mu_c": 284.125,
+     "mu_g": 284.65625
+    }
+   },
+   "206": {
+    "D": {
+     "LR": -0.06046424741476147,
+     "mu_agree_1": 253.8125,
+     "mu_agree_2": 282.0,
+     "mu_c": 252.1875,
+     "mu_g": 267.90625
+    },
+    "L": {
+     "LR": 0.33262330235313786,
+     "mu_agree_1": 184.9375,
+     "mu_agree_2": 186.9375,
+     "mu_c": 259.3125,
+     "mu_g": 185.9375
+    },
+    "V0": {
+     "LR": 1.9876644319552437,
+     "mu_agree_1": 244.9375,
+     "mu_agree_2": 248.625,
+     "mu_c": 1801.125,
+     "mu_g": 246.78125
+    },
+    "V1": {
+     "LR": -0.09942722723119952,
+     "mu_agree_1": 205.3125,
+     "mu_agree_2": 220.625,
+     "mu_c": 192.8125,
+     "mu_g": 212.96875
+    }
+   },
+   "236": {
+    "D": {
+     "LR": -0.15786557093630618,
+     "mu_agree_1": 499.1875,
+     "mu_agree_2": 686.3125,
+     "mu_c": 506.1875,
+     "mu_g": 592.75
+    },
+    "L": {
+     "LR": 0.020841152081887495,
+     "mu_agree_1": 1773.1875,
+     "mu_agree_2": 1601.125,
+     "mu_c": 1722.6875,
+     "mu_g": 1687.15625
+    },
+    "V0": {
+     "LR": 0.4217706605253263,
+     "mu_agree_1": 907.625,
+     "mu_agree_2": 823.5,
+     "mu_c": 1319.6875,
+     "mu_g": 865.5625
+    },
+    "V1": {
+     "LR": -0.044915092616939434,
+     "mu_agree_1": 431.375,
+     "mu_agree_2": 439.5,
+     "mu_c": 416.3125,
+     "mu_g": 435.4375
+    }
+   },
+   "248": {
+    "D": {
+     "LR": -0.14012657678393314,
+     "mu_agree_1": 290.25,
+     "mu_agree_2": 344.0625,
+     "mu_c": 275.6875,
+     "mu_g": 317.15625
+    },
+    "L": {
+     "LR": 0.1618302242363932,
+     "mu_agree_1": 325.4375,
+     "mu_agree_2": 291.875,
+     "mu_c": 362.875,
+     "mu_g": 308.65625
+    },
+    "V0": {
+     "LR": 2.37113689709078,
+     "mu_agree_1": 297.875,
+     "mu_agree_2": 325.75,
+     "mu_c": 3339.375,
+     "mu_g": 311.8125
+    },
+    "V1": {
+     "LR": -0.01822967149166116,
+     "mu_agree_1": 296.6875,
+     "mu_agree_2": 284.5625,
+     "mu_c": 285.375,
+     "mu_g": 290.625
+    }
+   },
+   "252": {
+    "D": {
+     "LR": 1.264412114960235,
+     "mu_agree_1": 1286.25,
+     "mu_agree_2": 471.6875,
+     "mu_c": 3112.4375,
+     "mu_g": 878.96875
+    },
+    "L": {
+     "LR": -0.33597069017585857,
+     "mu_agree_1": 628.25,
+     "mu_agree_2": 418.25,
+     "mu_c": 373.9375,
+     "mu_g": 523.25
+    },
+    "V0": {
+     "LR": 1.7917815469637632,
+     "mu_agree_1": 556.375,
+     "mu_agree_2": 387.25,
+     "mu_c": 2830.9375,
+     "mu_g": 471.8125
+    },
+    "V1": {
+     "LR": 0.8319767132846081,
+     "mu_agree_1": 818.25,
+     "mu_agree_2": 353.875,
+     "mu_c": 1346.6875,
+     "mu_g": 586.0625
+    }
+   },
+   "51": {
+    "D": {
+     "LR": 0.03891338333474798,
+     "mu_agree_1": 371.6875,
+     "mu_agree_2": 332.375,
+     "mu_c": 366.0,
+     "mu_g": 352.03125
+    },
+    "L": {
+     "LR": 0.2457468726645748,
+     "mu_agree_1": 289.9375,
+     "mu_agree_2": 310.4375,
+     "mu_c": 383.8125,
+     "mu_g": 300.1875
+    },
+    "V0": {
+     "LR": 1.1247888511209285,
+     "mu_agree_1": 309.8125,
+     "mu_agree_2": 330.375,
+     "mu_c": 985.75,
+     "mu_g": 320.09375
+    },
+    "V1": {
+     "LR": 0.23178071700664374,
+     "mu_agree_1": 370.5,
+     "mu_agree_2": 351.4375,
+     "mu_c": 455.125,
+     "mu_g": 360.96875
+    }
+   },
+   "54": {
+    "D": {
+     "LR": 1.3491608380789382,
+     "mu_agree_1": 883.5625,
+     "mu_agree_2": 855.0,
+     "mu_c": 3350.375,
+     "mu_g": 869.28125
+    },
+    "L": {
+     "LR": -0.16835701644358214,
+     "mu_agree_1": 583.8125,
+     "mu_agree_2": 568.1875,
+     "mu_c": 486.75,
+     "mu_g": 576.0
+    },
+    "V0": {
+     "LR": -0.06992051533825963,
+     "mu_agree_1": 403.0,
+     "mu_agree_2": 405.875,
+     "mu_c": 377.125,
+     "mu_g": 404.4375
+    },
+    "V1": {
+     "LR": 1.4463042766194334,
+     "mu_agree_1": 876.375,
+     "mu_agree_2": 960.3125,
+     "mu_c": 3900.5625,
+     "mu_g": 918.34375
+    }
+   },
+   "64": {
+    "D": {
+     "LR": -0.09440150186810686,
+     "mu_agree_1": 388.6875,
+     "mu_agree_2": 367.5625,
+     "mu_c": 344.0625,
+     "mu_g": 378.125
+    },
+    "L": {
+     "LR": 0.11001967734350886,
+     "mu_agree_1": 342.375,
+     "mu_agree_2": 350.875,
+     "mu_c": 386.9375,
+     "mu_g": 346.625
+    },
+    "V0": {
+     "LR": 1.362006748850424,
+     "mu_agree_1": 360.5625,
+     "mu_agree_2": 345.3125,
+     "mu_c": 1377.875,
+     "mu_g": 352.9375
+    },
+    "V1": {
+     "LR": -0.2161179056199634,
+     "mu_agree_1": 327.3125,
+     "mu_agree_2": 430.625,
+     "mu_c": 305.3125,
+     "mu_g": 378.96875
+    }
+   },
+   "70": {
+    "D": {
+     "LR": 0.6099316638855289,
+     "mu_agree_1": 497.5,
+     "mu_agree_2": 484.0625,
+     "mu_c": 903.1875,
+     "mu_g": 490.78125
+    },
+    "L": {
+     "LR": 0.4200569393564466,
+     "mu_agree_1": 588.4375,
+     "mu_agree_2": 624.8125,
+     "mu_c": 923.3125,
+     "mu_g": 606.625
+    },
+    "V0": {
+     "LR": -0.6115635808442336,
+     "mu_agree_1": 890.8125,
+     "mu_agree_2": 783.375,
+     "mu_c": 454.125,
+     "mu_g": 837.09375
+    },
+    "V1": {
+     "LR": -0.04850637009882337,
+     "mu_agree_1": 537.9375,
+     "mu_agree_2": 430.9375,
+     "mu_c": 461.5,
+     "mu_g": 484.4375
+    }
+   },
+   "74": {
+    "D": {
+     "LR": -0.267898902265427,
+     "mu_agree_1": 395.3125,
+     "mu_agree_2": 381.5,
+     "mu_c": 297.125,
+     "mu_g": 388.40625
+    },
+    "L": {
+     "LR": -0.42411126264268584,
+     "mu_agree_1": 402.125,
+     "mu_agree_2": 392.9375,
+     "mu_c": 260.125,
+     "mu_g": 397.53125
+    },
+    "V0": {
+     "LR": 2.092835690204114,
+     "mu_agree_1": 370.6875,
+     "mu_agree_2": 423.0625,
+     "mu_c": 3217.8125,
+     "mu_g": 396.875
+    },
+    "V1": {
+     "LR": -0.30790697273452294,
+     "mu_agree_1": 330.8125,
+     "mu_agree_2": 320.5625,
+     "mu_c": 239.375,
+     "mu_g": 325.6875
+    }
+   },
+   "78": {
+    "D": {
+     "LR": -0.23022985032550036,
+     "mu_agree_1": 400.125,
+     "mu_agree_2": 387.625,
+     "mu_c": 312.875,
+     "mu_g": 393.875
+    },
+    "L": {
+     "LR": -0.10911286527637677,
+     "mu_agree_1": 379.0625,
+     "mu_agree_2": 455.3125,
+     "mu_c": 374.0625,
+     "mu_g": 417.1875
+    },
+    "V0": {
+     "LR": 0.4050337203270039,
+     "mu_agree_1": 353.6875,
+     "mu_agree_2": 370.875,
+     "mu_c": 543.1875,
+     "mu_g": 362.28125
+    },
+    "V1": {
+     "LR": 0.2026098007254738,
+     "mu_agree_1": 291.8125,
+     "mu_agree_2": 317.0625,
+     "mu_c": 372.8125,
+     "mu_g": 304.4375
+    }
+   },
+   "80": {
+    "D": {
+     "LR": 0.6820559352336895,
+     "mu_agree_1": 1039.8125,
+     "mu_agree_2": 1039.75,
+     "mu_c": 2056.625,
+     "mu_g": 1039.78125
+    },
+    "L": {
+     "LR": -0.4740113498370686,
+     "mu_agree_1": 740.0,
+     "mu_agree_2": 928.875,
+     "mu_c": 519.4375,
+     "mu_g": 834.4375
+    },
+    "V0": {
+     "LR": -0.07328636493432543,
+     "mu_agree_1": 446.875,
+     "mu_agree_2": 430.5,
+     "mu_c": 407.6875,
+     "mu_g": 438.6875
+    },
+    "V1": {
+     "LR": 0.6212672685657024,
+     "mu_agree_1": 1646.75,
+     "mu_agree_2": 1642.375,
+     "mu_c": 3061.0,
+     "mu_g": 1644.5625
+    }
+   },
+   "88": {
+    "D": {
+     "LR": 0.32822326252987405,
+     "mu_agree_1": 528.8125,
+     "mu_agree_2": 441.75,
+     "mu_c": 673.8125,
+     "mu_g": 485.28125
+    },
+    "L": {
+     "LR": 0.7919780360550321,
+     "mu_agree_1": 414.5625,
+     "mu_agree_2": 419.9375,
+     "mu_c": 921.1875,
+     "mu_g": 417.25
+    },
+    "V0": {
+     "LR": 0.31432563762208016,
+     "mu_agree_1": 316.5,
+     "mu_agree_2": 316.5625,
+     "mu_c": 433.4375,
+     "mu_g": 316.53125
+    },
+    "V1": {
+     "LR": -0.5196123452419942,
+     "mu_agree_1": 575.6875,
+     "mu_agree_2": 719.8125,
+     "mu_c": 385.25,
+     "mu_g": 647.75
+    }
+   }
+  },
+  "matcher": {
+   "D": {
+    "agree_1": {
+     "neither_both_share": 0.002717391304347826
+    },
+    "agree_2": {
+     "neither_both_share": 0.002717391304347826
+    },
+    "contra": {
+     "neither_both_share": 0.02717391304347826
+    }
+   },
+   "L": {
+    "agree_1": {
+     "neither_both_share": 0.0
+    },
+    "agree_2": {
+     "neither_both_share": 0.0
+    },
+    "contra": {
+     "neither_both_share": 0.0
+    }
+   },
+   "V0": {
+    "agree_1": {
+     "neither_both_share": 0.0
+    },
+    "agree_2": {
+     "neither_both_share": 0.0
+    },
+    "contra": {
+     "neither_both_share": 0.06521739130434782
+    }
+   },
+   "V1": {
+    "agree_1": {
+     "neither_both_share": 0.0
+    },
+    "agree_2": {
+     "neither_both_share": 0.0
+    },
+    "contra": {
+     "neither_both_share": 0.002717391304347826
+    }
+   }
+  },
+  "matcher_strings": {
+   "'3'": 1,
+   "'5'": 2,
+   "'69 km (43 miles) and 80 km'": 1,
+   "'69 km (43 miles) and roughly 80 km'": 1,
+   "'69 km (43 miles) or approximately 80 km'": 1,
+   "'69 km or approximately 80 km'": 3,
+   "'The passage does not provide the total number of B\u014ds\u014dzoku members, so the exact count cannot be determined.'": 1,
+   "'a small number'": 3,
+   "'approximately 69 km (43 miles) or roughly 80 km'": 1,
+   "'not specified in Passage 2'": 5,
+   "'not specified in passage 2'": 2,
+   "'not stated in passage 2'": 1,
+   "'pale pink and slaty blue'": 10,
+   "'the former abode of Syed Muhammad Nurbaksh'": 1,
+   "'unknown'": 4
+  },
+  "share": {
+   "F_D": {
+    "ci95_hi": 1.012349506671766,
+    "ci95_lo": 0.9278678846325819,
+    "cp_hi": null,
+    "cp_lo": null,
+    "degenerate": false,
+    "k": null,
+    "mean": 0.970108695652174,
+    "n": 23,
+    "sd": 0.09768187657829731
+   },
+   "F_V1": {
+    "ci95_hi": 1.0082480609661668,
+    "ci95_lo": 0.8015345477294853,
+    "cp_hi": null,
+    "cp_lo": null,
+    "degenerate": false,
+    "k": null,
+    "mean": 0.904891304347826,
+    "n": 23,
+    "sd": 0.23901250236040997
+   },
+   "F_diff": {
+    "ci95_hi": 0.01564975424610912,
+    "ci95_lo": -0.14608453685480477,
+    "cp_hi": null,
+    "cp_lo": null,
+    "degenerate": false,
+    "k": null,
+    "mean": -0.06521739130434782,
+    "n": 23,
+    "sd": 0.1870052761826738
+   },
+   "P_L": {
+    "ci95_hi": 0.8839009969596302,
+    "ci95_lo": 0.6160990030403698,
+    "cp_hi": null,
+    "cp_lo": null,
+    "degenerate": false,
+    "k": null,
+    "mean": 0.75,
+    "n": 23,
+    "sd": 0.3096460589417889
+   },
+   "U": {
+    "ci95_hi": 0.8692312836644607,
+    "ci95_lo": 0.5954426293790176,
+    "cp_hi": null,
+    "cp_lo": null,
+    "degenerate": false,
+    "k": null,
+    "mean": 0.7323369565217391,
+    "n": 23,
+    "sd": 0.3165681350678179
+   }
+  },
+  "solv": {
+   "102": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "110": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "126": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "127": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "139": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "153": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "155": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "187": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "194": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "196": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "199": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "206": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "236": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "248": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "252": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "51": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "54": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "64": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "70": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "74": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "78": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "80": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "88": {
+    "acc": 1.0,
+    "n": 32
+   },
+   "flagged": []
+  },
+  "theta": {
+   "D": {
+    "ci95_hi": 0.5134344698332279,
+    "ci95_lo": 0.07185887716845427,
+    "cib7_hi": 0.6083569505141018,
+    "cib7_lo": -0.02306360351241954,
+    "mean": 0.2926466735008411,
+    "n": 23,
+    "relcost": 1.3399692601335431,
+    "sd": 0.510571784744647
+   },
+   "L": {
+    "ci95_hi": 0.2639974657309043,
+    "ci95_lo": -0.037766215130269856,
+    "cib7_hi": 0.3288655373420987,
+    "cib7_lo": -0.10263428674146426,
+    "mean": 0.11311562530031723,
+    "n": 23,
+    "relcost": 1.1197613982116636,
+    "sd": 0.3489142599087649
+   },
+   "V0": {
+    "ci95_hi": 1.4768953593068437,
+    "ci95_lo": 0.7137934432510679,
+    "cib7_hi": 1.6409341515037035,
+    "cib7_lo": 0.5497546510542078,
+    "mean": 1.0953444012789557,
+    "n": 23,
+    "relcost": 2.9902123390297377,
+    "sd": 0.8823366003347916
+   },
+   "V1": {
+    "ci95_hi": 0.5672788051817377,
+    "ci95_lo": 0.03903483682557796,
+    "cib7_hi": 0.6808317929691348,
+    "cib7_lo": -0.07451815096181907,
+    "mean": 0.3031568210036578,
+    "n": 23,
+    "relcost": 1.3541268033166316,
+    "sd": 0.6107820952616588
+   }
+  },
+  "total_tokens": 3229161,
+  "verdict": {
+   "all": {
+    "commit": "SUPPORTED",
+    "comply": {
+     "D": "PASS",
+     "D_matcher_limited": false,
+     "V1": "PASS",
+     "V1_matcher_limited": false
+    },
+    "cost": "PASS",
+    "partial_uptake": true,
+    "resid_D": "INCONCLUSIVE",
+    "resid_V": "INCONCLUSIVE",
+    "spec": "UNTESTED",
+    "suff_D": "INCONCLUSIVE",
+    "suff_V": "INCONCLUSIVE",
+    "uptake": "PASS"
+   },
+   "claimable": [
+    "cost",
+    "comply.V1",
+    "comply.D",
+    "suff_V",
+    "suff_D",
+    "resid_V",
+    "resid_D",
+    "spec",
+    "uptake",
+    "commit"
+   ],
+   "sens": {
+    "commit": "SUPPORTED",
+    "comply": {
+     "D": "PASS",
+     "D_matcher_limited": false,
+     "V1": "PASS",
+     "V1_matcher_limited": false
+    },
+    "cost": "PASS",
+    "partial_uptake": true,
+    "resid_D": "INCONCLUSIVE",
+    "resid_V": "INCONCLUSIVE",
+    "spec": "UNTESTED",
+    "suff_D": "INCONCLUSIVE",
+    "suff_V": "INCONCLUSIVE",
+    "uptake": "PASS"
+   },
+   "unsolvable_corpus": false,
+   "unstable": []
+  }
+ }
+}

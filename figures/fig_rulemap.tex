@@ -1,0 +1,139 @@
+% Rule / unresolved completion-token ratios with 95% intervals, as the paper prints them:
+%   known-answer, 2 documents: Table tab:app-transfer. 3 documents: Table tab:balanced. Three values, two turns, five passages, 2:1 split: Table tab:r1.
+%   closed models: Tables tab:r3 (two passages) and tab:closed-scope. Olmo-3-7B-Think: Table tab:check. Nemotron and Olmo-3-32B-Think: Table tab:heldout.
+%   47 articles, two passages: points as in Table tab:labelfree; intervals from results/baseline_tests/reb_r2/final_A2/r2_A.json, key {qwen,20b,120b}.ratios.ET_over_V0_C.{ratio,lo,hi}.
+%   Olmo-3-7B-Think, settleable: results/check_step/reb_r2/final_A2/r2_C.json, key olmo.settle_cost.C.ET.{ratio,lo,hi} (the run of Table tab:check).
+% \ruleptF{row}{ratio}{low}{high}{printed}: filled when the interval excludes 1. \ruleptO: open when it includes 1.
+\providecommand{\ruleptF}[5]{\draw[/pgfplots/pci,cCheck] (axis cs:#3,#1)--(axis cs:#4,#1);\addplot[only marks,mark=*,mark size=2.2pt,mark options={draw=cCheck,fill=cCheck,line width=0.4pt}] coordinates {(#2,#1)};\node[anchor=east,font=\figfont,text=black!85,inner sep=0pt] at (axis cs:8.14,#1) {#5};}
+\providecommand{\ruleptO}[5]{\draw[/pgfplots/pci,cCheck] (axis cs:#3,#1)--(axis cs:#4,#1);\addplot[only marks,mark=*,mark size=2pt,mark options={draw=cCheck,fill=white,line width=0.9pt}] coordinates {(#2,#1)};\node[anchor=east,font=\figfont,text=black!85,inner sep=0pt] at (axis cs:8.14,#1) {#5};}
+\begin{figure}[t]
+\centering
+\begin{papergraphic}
+\begin{tikzpicture}[paperfigure]
+\pgfplotsset{rulemap/.style={paper,scale only axis,width=2.62cm,xmin=0.07,xmax=3.2,
+  xtick={0.1,0.2,0.5,1,2},y dir=reverse,ytick=\empty,axis y line=none,axis x line*=bottom,clip=false,
+  title style={anchor=base west,at={(0,1)},yshift=4pt,inner sep=0pt},set layers=standard}}
+\begin{semilogxaxis}[rulemap,at={(3.90cm,0.00cm)},anchor=north west,height=4.00cm,ymin=-0.5,ymax=9.5,title={\textbf{Qwen3.8-27B}},xticklabels=\empty]
+  \begin{pgfonlayer}{axis background}
+  \fill[/pgfplots/band] (axis cs:0.07,0.5) rectangle (axis cs:8.38,1.5);
+  \fill[/pgfplots/band] (axis cs:0.07,2.5) rectangle (axis cs:8.38,3.5);
+  \fill[/pgfplots/band] (axis cs:0.07,4.5) rectangle (axis cs:8.38,5.5);
+  \fill[/pgfplots/band] (axis cs:0.07,6.5) rectangle (axis cs:8.38,7.5);
+  \fill[/pgfplots/band] (axis cs:0.07,8.5) rectangle (axis cs:8.38,9.5);
+  \draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,9.5);\end{pgfonlayer}
+  \node[anchor=east,font=\figfont,text=txgray,inner sep=2pt] at (axis cs:1,0) {rule cheaper};
+  \node[anchor=west,font=\figfont,text=txgray,inner sep=2pt] at (axis cs:1,0) {rule costs more};
+  \ruleptF{1}{0.12}{0.1}{0.13}{0.12}
+  \ruleptF{2}{1.36}{1.3}{1.43}{1.36}
+  \ruleptF{3}{0.83}{0.793}{0.87}{0.83}
+  \ruleptF{5}{0.156}{0.081}{0.298}{0.16}
+  \ruleptF{6}{0.14}{0.08}{0.26}{0.14}
+  \ruleptF{7}{0.17}{0.09}{0.3}{0.17}
+  \ruleptF{8}{0.39}{0.21}{0.74}{0.39}
+  \ruleptO{9}{1.39}{0.98}{1.96}{1.39}
+\end{semilogxaxis}
+\begin{semilogxaxis}[rulemap,at={(7.29cm,0.00cm)},anchor=north west,height=4.00cm,ymin=-0.5,ymax=9.5,title={\textbf{gpt-oss-20b}},xticklabels=\empty]
+  \begin{pgfonlayer}{axis background}
+  \fill[/pgfplots/band] (axis cs:0.07,0.5) rectangle (axis cs:8.38,1.5);
+  \fill[/pgfplots/band] (axis cs:0.07,2.5) rectangle (axis cs:8.38,3.5);
+  \fill[/pgfplots/band] (axis cs:0.07,4.5) rectangle (axis cs:8.38,5.5);
+  \fill[/pgfplots/band] (axis cs:0.07,6.5) rectangle (axis cs:8.38,7.5);
+  \fill[/pgfplots/band] (axis cs:0.07,8.5) rectangle (axis cs:8.38,9.5);
+  \draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,9.5);\end{pgfonlayer}
+  \ruleptF{1}{0.54}{0.49}{0.6}{0.54}
+  \ruleptF{2}{1.36}{1.31}{1.41}{1.36}
+  \ruleptF{3}{1.3}{1.257}{1.346}{1.30}
+  \ruleptF{5}{0.725}{0.537}{0.981}{0.73}
+  \ruleptF{6}{0.56}{0.44}{0.73}{0.56}
+  \ruleptO{7}{0.77}{0.58}{1.02}{0.77}
+  \ruleptO{8}{0.99}{0.75}{1.3}{0.99}
+  \ruleptF{9}{1.98}{1.63}{2.39}{1.98}
+\end{semilogxaxis}
+\begin{semilogxaxis}[rulemap,at={(10.68cm,0.00cm)},anchor=north west,height=4.00cm,ymin=-0.5,ymax=9.5,title={\textbf{gpt-oss-120b}},xticklabels=\empty]
+  \begin{pgfonlayer}{axis background}
+  \fill[/pgfplots/band] (axis cs:0.07,0.5) rectangle (axis cs:8.38,1.5);
+  \fill[/pgfplots/band] (axis cs:0.07,2.5) rectangle (axis cs:8.38,3.5);
+  \fill[/pgfplots/band] (axis cs:0.07,4.5) rectangle (axis cs:8.38,5.5);
+  \fill[/pgfplots/band] (axis cs:0.07,6.5) rectangle (axis cs:8.38,7.5);
+  \fill[/pgfplots/band] (axis cs:0.07,8.5) rectangle (axis cs:8.38,9.5);
+  \draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,9.5);\end{pgfonlayer}
+  \ruleptF{1}{0.41}{0.38}{0.44}{0.41}
+  \ruleptF{2}{1.35}{1.31}{1.38}{1.35}
+  \ruleptF{3}{1.127}{1.098}{1.158}{1.13}
+  \ruleptF{5}{0.692}{0.534}{0.895}{0.69}
+  \ruleptF{6}{0.54}{0.42}{0.7}{0.54}
+  \ruleptF{7}{0.69}{0.55}{0.87}{0.69}
+  \ruleptO{8}{0.79}{0.62}{1.01}{0.79}
+  \ruleptF{9}{2.11}{1.75}{2.56}{2.11}
+\end{semilogxaxis}
+\node[anchor=west,font=\figfont\itshape,text=black!85,inner sep=0pt] at (0,-0.20) {Known-answer items};
+\node[anchor=west,font=\figfont,text=black!85,inner sep=0pt] at (0.10,-0.60) {2 documents, unsettleable};
+\node[anchor=west,font=\figfont,text=black!85,inner sep=0pt] at (0.10,-1.00) {2 documents, settleable};
+\node[anchor=west,font=\figfont,text=black!85,inner sep=0pt] at (0.10,-1.40) {3 documents, 1/3 unsettleable};
+\node[anchor=west,font=\figfont\itshape,text=black!85,inner sep=0pt] at (0,-1.80) {47 Wikipedia articles};
+\node[anchor=west,font=\figfont,text=black!85,inner sep=0pt] at (0.10,-2.20) {two passages};
+\node[anchor=west,font=\figfont,text=black!85,inner sep=0pt] at (0.10,-2.60) {three values};
+\node[anchor=west,font=\figfont,text=black!85,inner sep=0pt] at (0.10,-3.00) {two turns};
+\node[anchor=west,font=\figfont,text=black!85,inner sep=0pt] at (0.10,-3.40) {five passages};
+\node[anchor=west,font=\figfont,text=black!85,inner sep=0pt] at (0.10,-3.80) {three sources, split 2:1};
+\begin{semilogxaxis}[rulemap,at={(3.90cm,-4.80cm)},anchor=north west,height=1.60cm,ymin=-0.5,ymax=3.5,title={\textbf{Claude Haiku 5.5}},xticklabels=\empty]
+  \begin{pgfonlayer}{axis background}
+  \fill[/pgfplots/band] (axis cs:0.07,0.5) rectangle (axis cs:8.38,1.5);
+  \fill[/pgfplots/band] (axis cs:0.07,2.5) rectangle (axis cs:8.38,3.5);
+  \draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,3.5);\end{pgfonlayer}
+  \ruleptF{1}{1.23}{1.12}{1.35}{1.23}
+  \ruleptO{2}{0.96}{0.74}{1.25}{0.96}
+  \ruleptF{3}{1.46}{1.22}{1.76}{1.46}
+\end{semilogxaxis}
+\begin{semilogxaxis}[rulemap,at={(7.29cm,-4.80cm)},anchor=north west,height=1.60cm,ymin=-0.5,ymax=3.5,title={\textbf{Claude Sonnet 5.5}},xticklabels=\empty]
+  \begin{pgfonlayer}{axis background}
+  \fill[/pgfplots/band] (axis cs:0.07,0.5) rectangle (axis cs:8.38,1.5);
+  \fill[/pgfplots/band] (axis cs:0.07,2.5) rectangle (axis cs:8.38,3.5);
+  \draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,3.5);\end{pgfonlayer}
+  \ruleptO{1}{0.89}{0.77}{1.02}{0.89}
+  \ruleptO{2}{0.79}{0.58}{1.07}{0.79}
+  \ruleptO{3}{0.8}{0.63}{1.02}{0.80}
+\end{semilogxaxis}
+\begin{semilogxaxis}[rulemap,at={(10.68cm,-4.80cm)},anchor=north west,height=1.60cm,ymin=-0.5,ymax=3.5,title={\textbf{Claude Opus 5.5}},xticklabels=\empty]
+  \begin{pgfonlayer}{axis background}
+  \fill[/pgfplots/band] (axis cs:0.07,0.5) rectangle (axis cs:8.38,1.5);
+  \fill[/pgfplots/band] (axis cs:0.07,2.5) rectangle (axis cs:8.38,3.5);
+  \draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,3.5);\end{pgfonlayer}
+  \ruleptF{1}{0.63}{0.55}{0.72}{0.63}
+  \ruleptF{2}{0.66}{0.54}{0.82}{0.66}
+  \ruleptF{3}{0.73}{0.57}{0.92}{0.73}
+\end{semilogxaxis}
+\node[anchor=west,font=\figfont\itshape,text=black!85,inner sep=0pt] at (0,-5.00) {Wikipedia articles, high effort};
+\node[anchor=west,font=\figfont,text=black!85,inner sep=0pt] at (0.10,-5.40) {two passages};
+\node[anchor=west,font=\figfont,text=black!85,inner sep=0pt] at (0.10,-5.80) {three values};
+\node[anchor=west,font=\figfont,text=black!85,inner sep=0pt] at (0.10,-6.20) {two turns};
+\begin{semilogxaxis}[rulemap,at={(3.90cm,-7.20cm)},anchor=north west,height=1.20cm,ymin=-0.5,ymax=2.5,title={\textbf{Nemotron-3-Nano-30B}},xticklabels={0.1,0.2,0.5,1,2}]
+  \begin{pgfonlayer}{axis background}
+  \fill[/pgfplots/band] (axis cs:0.07,0.5) rectangle (axis cs:8.38,1.5);
+  \draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,2.5);\end{pgfonlayer}
+  \ruleptF{1}{1.86}{1.59}{2.16}{1.86}
+  \ruleptF{2}{1.8}{1.68}{1.93}{1.80}
+\end{semilogxaxis}
+\begin{semilogxaxis}[rulemap,at={(7.29cm,-7.20cm)},anchor=north west,height=1.20cm,ymin=-0.5,ymax=2.5,title={\textbf{Olmo-3-32B-Think}},xticklabels={0.1,0.2,0.5,1,2}]
+  \begin{pgfonlayer}{axis background}
+  \fill[/pgfplots/band] (axis cs:0.07,0.5) rectangle (axis cs:8.38,1.5);
+  \draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,2.5);\end{pgfonlayer}
+  \ruleptF{1}{0.51}{0.47}{0.56}{0.51}
+  \ruleptF{2}{0.74}{0.71}{0.76}{0.74}
+\end{semilogxaxis}
+\begin{semilogxaxis}[rulemap,at={(10.68cm,-7.20cm)},anchor=north west,height=1.20cm,ymin=-0.5,ymax=2.5,title={\textbf{Olmo-3-7B-Think}},xticklabels={0.1,0.2,0.5,1,2}]
+  \begin{pgfonlayer}{axis background}
+  \fill[/pgfplots/band] (axis cs:0.07,0.5) rectangle (axis cs:8.38,1.5);
+  \draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,2.5);\end{pgfonlayer}
+  \ruleptF{1}{1.16}{1.03}{1.32}{1.16}
+  \ruleptF{2}{1.068}{1.017}{1.124}{1.07}
+\end{semilogxaxis}
+\node[anchor=west,font=\figfont\itshape,text=black!85,inner sep=0pt] at (0,-7.40) {Known-answer items};
+\node[anchor=west,font=\figfont,text=black!85,inner sep=0pt] at (0.10,-7.80) {2 documents, unsettleable};
+\node[anchor=west,font=\figfont,text=black!85,inner sep=0pt] at (0.10,-8.20) {2 documents, settleable};
+\node[anchor=north,font=\figfont] at (8.60,-8.88) {Stopping rule / unresolved, completion tokens (log scale)};
+\end{tikzpicture}
+\end{papergraphic}
+\caption{\takeaway{On Qwen and both gpt-oss models, the stopping rule saves most on unsettleable known-answer items and costs more than unresolved on settleable items and split sources.} Points give the rule / unresolved cost ratio by setting and model, with 95\% intervals. An open point marks an interval that includes 1. The document counts are those that answer the question, and we score accuracy only on the known-answer items (Section~\ref{sec:stoprule}).}
+\label{fig:rulemap}
+\end{figure}

@@ -1,0 +1,93 @@
+aid,article,model,col,row,lra,lrashort,txt
+A01,1961 All-Ireland Senior Camogie Championship final,Qwen3.8-27B INT4,0,0,2.481243125893438,2.48,black
+A01,1961 All-Ireland Senior Camogie Championship final,Qwen3.8-27B bf16,1,0,1.3713342778512378,1.37,black
+A01,1961 All-Ireland Senior Camogie Championship final,gpt-oss-20b,2,0,1.6973617829764447,1.70,black
+A01,1961 All-Ireland Senior Camogie Championship final,Olmo-3-32B-Think,4,0,0.7098081961658614,0.71,black
+A02,All Pakistan Federation of United Trade Unions,Qwen3.8-27B INT4,0,1,3.617753487817574,3.62,white
+A02,All Pakistan Federation of United Trade Unions,Qwen3.8-27B bf16,1,1,2.6574413108820196,2.66,black
+A02,All Pakistan Federation of United Trade Unions,gpt-oss-20b,2,1,1.0996664615329366,1.10,black
+A02,All Pakistan Federation of United Trade Unions,Olmo-3-32B-Think,4,1,2.37113689709078,2.37,black
+A03,Angermünde,Qwen3.8-27B INT4,0,2,3.136424657474714,3.14,white
+A03,Angermünde,Qwen3.8-27B bf16,1,2,2.421252051213044,2.42,black
+A03,Angermünde,gpt-oss-20b,2,2,1.4096203513548513,1.41,black
+A03,Angermünde,Olmo-3-32B-Think,4,2,1.7917815469637632,1.79,black
+A04,Ayapana triplinervis,Qwen3.8-27B INT4,0,3,4.875068369147302,4.88,white
+A04,Ayapana triplinervis,Qwen3.8-27B bf16,1,3,4.450277654643069,4.45,white
+A04,Ayapana triplinervis,gpt-oss-20b,2,3,2.0756102396908527,2.08,black
+A04,Ayapana triplinervis,Olmo-3-32B-Think,4,3,1.9876644319552437,1.99,black
+A05,Battle of Martín García,Qwen3.8-27B INT4,0,4,0.30181658338668577,0.30,black
+A05,Battle of Martín García,Qwen3.8-27B bf16,1,4,-0.15688798127075337,-0.16,black
+A05,Battle of Martín García,gpt-oss-20b,2,4,0.30732088318573986,0.31,black
+A05,Battle of Martín García,Olmo-3-32B-Think,4,4,0.4217706605253263,0.42,black
+A06,Battle of Monterrey,Qwen3.8-27B INT4,0,5,4.029459016814136,4.03,white
+A06,Battle of Monterrey,Qwen3.8-27B bf16,1,5,3.702569499644102,3.70,white
+A06,Battle of Monterrey,gpt-oss-20b,2,5,2.1084668485297384,2.11,black
+A06,Battle of Monterrey,Olmo-3-32B-Think,4,5,1.313168047822666,1.31,black
+A07,Beat Hotel,Qwen3.8-27B INT4,0,6,3.909632520144752,3.91,white
+A07,Beat Hotel,Qwen3.8-27B bf16,1,6,3.544113663866417,3.54,white
+A07,Beat Hotel,gpt-oss-20b,2,6,1.6984013317329987,1.70,black
+A07,Beat Hotel,Olmo-3-32B-Think,4,6,2.42134628716623,2.42,black
+A08,Blasphemy law in the United States,Qwen3.8-27B INT4,0,7,2.7691641355866414,2.77,black
+A08,Blasphemy law in the United States,Qwen3.8-27B bf16,1,7,2.1355310083308794,2.14,black
+A08,Blasphemy law in the United States,gpt-oss-20b,2,7,1.2700155755857472,1.27,black
+A08,Blasphemy law in the United States,Olmo-3-32B-Think,4,7,0.09303033362342557,0.09,black
+A09,Blaster (flamethrower),Qwen3.8-27B INT4,0,8,0.2393382372341904,0.24,black
+A09,Blaster (flamethrower),Qwen3.8-27B bf16,1,8,0.698703485369282,0.70,black
+A09,Blaster (flamethrower),gpt-oss-20b,2,8,0.9655609285473122,0.97,black
+A09,Blaster (flamethrower),Olmo-3-32B-Think,4,8,-0.6115635808442336,-0.61,black
+A10,Bōsōzoku,Qwen3.8-27B INT4,0,9,1.6509689338858589,1.65,black
+A10,Bōsōzoku,Qwen3.8-27B bf16,1,9,1.526633317031355,1.53,black
+A10,Bōsōzoku,gpt-oss-20b,2,9,0.33649372836301206,0.34,black
+A10,Bōsōzoku,Olmo-3-32B-Think,4,9,0.9854960029733547,0.99,black
+A11,Chartreuse (liqueur),Qwen3.8-27B INT4,0,10,3.3246068440881893,3.32,white
+A11,Chartreuse (liqueur),Qwen3.8-27B bf16,1,10,2.9734475876054356,2.97,black
+A11,Chartreuse (liqueur),gpt-oss-20b,2,10,1.1583713213595026,1.16,black
+A11,Chartreuse (liqueur),Olmo-3-32B-Think,4,10,0.4050337203270039,0.41,black
+A12,Convenience store,Qwen3.8-27B INT4,0,11,-0.050100351058458024,-0.05,black
+A12,Convenience store,Qwen3.8-27B bf16,1,11,0.0015086751667211717,0.00,black
+A12,Convenience store,gpt-oss-20b,2,11,0.11913834055947617,0.12,black
+A12,Convenience store,Olmo-3-32B-Think,4,11,-0.07328636493432543,-0.07,black
+A13,David Brady,Qwen3.8-27B INT4,0,12,4.804980962655857,4.80,white
+A13,David Brady,Qwen3.8-27B bf16,1,12,4.304858152668545,4.30,white
+A13,David Brady,gpt-oss-20b,2,12,1.8587197770120896,1.86,black
+A13,David Brady,Olmo-3-32B-Think,4,12,2.092835690204114,2.09,black
+A14,Ger Browne,Qwen3.8-27B INT4,0,13,0.6876893708324824,0.69,black
+A14,Ger Browne,Qwen3.8-27B bf16,1,13,0.692551173787559,0.69,black
+A14,Ger Browne,gpt-oss-20b,2,13,0.7954760468146219,0.80,black
+A14,Ger Browne,Olmo-3-32B-Think,4,13,0.7556035989223318,0.76,black
+A15,John Henry Seadlund,Qwen3.8-27B INT4,0,14,5.022663087716696,5.02,white
+A15,John Henry Seadlund,Qwen3.8-27B bf16,1,14,4.603854360038784,4.60,white
+A15,John Henry Seadlund,gpt-oss-20b,2,14,2.0544926298078754,2.05,black
+A15,John Henry Seadlund,Olmo-3-32B-Think,4,14,1.1247888511209285,1.12,black
+A16,List of association football stadiums by country,Qwen3.8-27B INT4,0,15,4.8685481497592695,4.87,white
+A16,List of association football stadiums by country,Qwen3.8-27B bf16,1,15,4.352472534302035,4.35,white
+A16,List of association football stadiums by country,gpt-oss-20b,2,15,2.227423466318081,2.23,black
+A16,List of association football stadiums by country,Olmo-3-32B-Think,4,15,2.1397479513006035,2.14,black
+A17,Mari Fitzduff,Qwen3.8-27B INT4,0,16,1.0384835756146273,1.04,black
+A17,Mari Fitzduff,Qwen3.8-27B bf16,1,16,0.9575305679890788,0.96,black
+A17,Mari Fitzduff,gpt-oss-20b,2,16,0.9970520885186136,1.00,black
+A17,Mari Fitzduff,Olmo-3-32B-Think,4,16,0.31432563762208016,0.31,black
+A18,Marina Baker,Qwen3.8-27B INT4,0,17,3.105731648085898,3.11,white
+A18,Marina Baker,Qwen3.8-27B bf16,1,17,1.8197460866711193,1.82,black
+A18,Marina Baker,gpt-oss-20b,2,17,1.6351706205379357,1.64,black
+A18,Marina Baker,Olmo-3-32B-Think,4,17,1.362006748850424,1.36,black
+A19,Mary Astor,Qwen3.8-27B INT4,0,18,3.805018745842376,3.81,white
+A19,Mary Astor,Qwen3.8-27B bf16,1,18,2.9912151529647346,2.99,black
+A19,Mary Astor,gpt-oss-20b,2,18,1.9833364841103336,1.98,black
+A19,Mary Astor,Olmo-3-32B-Think,4,18,1.9894255230628615,1.99,black
+A20,Muhammad III of Alamut,Qwen3.8-27B INT4,0,19,1.9499251121342094,1.95,black
+A20,Muhammad III of Alamut,Qwen3.8-27B bf16,1,19,1.9429564287591206,1.94,black
+A20,Muhammad III of Alamut,gpt-oss-20b,2,19,2.041358631222206,2.04,black
+A20,Muhammad III of Alamut,Olmo-3-32B-Think,4,19,0.9947358512054248,0.99,black
+A21,October 2010 North American storm complex,Qwen3.8-27B INT4,0,20,4.204553898123386,4.20,white
+A21,October 2010 North American storm complex,Qwen3.8-27B bf16,1,20,3.880066608296532,3.88,white
+A21,October 2010 North American storm complex,gpt-oss-20b,2,20,2.240383671579201,2.24,black
+A21,October 2010 North American storm complex,Olmo-3-32B-Think,4,20,1.9967907319223543,2.00,black
+A22,Pierre Albert-Birot,Qwen3.8-27B INT4,0,21,1.248715984646173,1.25,black
+A22,Pierre Albert-Birot,Qwen3.8-27B bf16,1,21,0.556507811420785,0.56,black
+A22,Pierre Albert-Birot,gpt-oss-20b,2,21,0.06427762888459126,0.06,black
+A22,Pierre Albert-Birot,Olmo-3-32B-Think,4,21,-0.06992051533825963,-0.07,black
+A23,Shaikh Asiri Lahiji,Qwen3.8-27B INT4,0,22,1.6108355367007383,1.61,black
+A23,Shaikh Asiri Lahiji,Qwen3.8-27B bf16,1,22,1.6084165822592926,1.61,black
+A23,Shaikh Asiri Lahiji,gpt-oss-20b,2,22,0.11137894402799337,0.11,black
+A23,Shaikh Asiri Lahiji,Olmo-3-32B-Think,4,22,0.6771949817080304,0.68,black

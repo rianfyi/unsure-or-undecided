@@ -1,0 +1,46 @@
+\definecolor{CA}{HTML}{0072B2}\definecolor{CB}{HTML}{56B4E9}\definecolor{CC}{HTML}{E69F00}\definecolor{CD}{HTML}{009E73}\definecolor{CE}{HTML}{D55E00}\definecolor{CF}{HTML}{CC79A7}
+\pgfplotsset{keep2/.style n args={4}{x filter/.code={\edef\ta{\thisrow{#1}}\edef\tb{#2}\edef\tc{\thisrow{#3}}\edef\td{#4}\ifx\ta\tb\ifx\tc\td\else\def\pgfmathresult{nan}\fi\else\def\pgfmathresult{nan}\fi}}}
+\begin{figure}[t]
+\centering
+\small
+\begin{minipage}{0.48\linewidth}\centering\footnotesize (a) constructed\\[-2pt]
+\begin{tikzpicture}
+\begin{axis}[width=\linewidth,height=2.0in,xmode=log,log ticks with fixed point,
+xmin=0.5,xmax=350,xtick={1,2,5,10,20,50,100},xticklabels={1,2,5,10,20,50,100},
+ymin=-0.6,ymax=2.6,ytick={0,1,2},yticklabels={completion,reasoning,answer},
+axis line style={line width=0.6pt},tick style={line width=0.6pt},
+label style={font=\small},tick label style={font=\footnotesize},
+xlabel={cost multiplier}]
+\draw[densely dashed,line width=0.6pt] ({axis cs:1,-0.6}) -- ({axis cs:1,2.6});
+\addplot+[only marks,mark=*,mark size=2.4pt,color=CA,error bars/.cd,x dir=both,x explicit] table[col sep=comma,x=multiplier,y=spos,x error plus expr={\thisrow{hi}-\thisrow{multiplier}},x error minus expr={\thisrow{multiplier}-\thisrow{lo}},keep2={corpus}{constructed}{model}{Qwen3.8-27B INT4}]{figs/data/reasoning_split.csv};
+\addplot+[only marks,mark=square*,mark size=2.4pt,color=CB,mark options={draw=black},error bars/.cd,x dir=both,x explicit] table[col sep=comma,x=multiplier,y=spos,x error plus expr={\thisrow{hi}-\thisrow{multiplier}},x error minus expr={\thisrow{multiplier}-\thisrow{lo}},keep2={corpus}{constructed}{model}{Qwen3.8-27B bf16}]{figs/data/reasoning_split.csv};
+\addplot+[only marks,mark=triangle*,mark size=2.6pt,color=CC,mark options={draw=black},error bars/.cd,x dir=both,x explicit] table[col sep=comma,x=multiplier,y=spos,x error plus expr={\thisrow{hi}-\thisrow{multiplier}},x error minus expr={\thisrow{multiplier}-\thisrow{lo}},keep2={corpus}{constructed}{model}{gpt-oss-20b}]{figs/data/reasoning_split.csv};
+\addplot+[only marks,mark=diamond*,mark size=2.4pt,color=CD,error bars/.cd,x dir=both,x explicit] table[col sep=comma,x=multiplier,y=spos,x error plus expr={\thisrow{hi}-\thisrow{multiplier}},x error minus expr={\thisrow{multiplier}-\thisrow{lo}},keep2={corpus}{constructed}{model}{Nemotron-3-Nano-30B}]{figs/data/reasoning_split.csv};
+\addplot+[only marks,mark=pentagon*,mark size=2.4pt,color=CE,error bars/.cd,x dir=both,x explicit] table[col sep=comma,x=multiplier,y=spos,x error plus expr={\thisrow{hi}-\thisrow{multiplier}},x error minus expr={\thisrow{multiplier}-\thisrow{lo}},keep2={corpus}{constructed}{model}{Olmo-3-32B-Think}]{figs/data/reasoning_split.csv};
+\addplot+[only marks,mark=o,mark size=2.6pt,color=CF,mark options={draw=black,line width=0.8pt},error bars/.cd,x dir=both,x explicit] table[col sep=comma,x=multiplier,y=spos,x error plus expr={\thisrow{hi}-\thisrow{multiplier}},x error minus expr={\thisrow{multiplier}-\thisrow{lo}},keep2={corpus}{constructed}{model}{K2-Horizon-7B}]{figs/data/reasoning_split.csv};
+\addplot+[only marks,mark=none,point meta=explicit symbolic,nodes near coords,every node near coord/.append style={anchor=west,font=\footnotesize,xshift=3pt}] table[col sep=comma,x=multiplier,y=spos,meta=ge,keep2={corpus}{constructed}{model}{K2-Horizon-7B}]{figs/data/reasoning_split.csv};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}{0.48\linewidth}\centering\footnotesize (b) Wikipedia\\[-2pt]
+\begin{tikzpicture}
+\begin{axis}[width=\linewidth,height=2.0in,xmode=log,log ticks with fixed point,
+xmin=0.5,xmax=40,xtick={1,2,5,10,20},xticklabels={1,2,5,10,20},
+ymin=-0.6,ymax=2.6,ytick={0,1,2},yticklabels={completion,reasoning,answer},
+axis line style={line width=0.6pt},tick style={line width=0.6pt},
+label style={font=\small},tick label style={font=\footnotesize},
+xlabel={cost multiplier}]
+\draw[densely dashed,line width=0.6pt] ({axis cs:1,-0.6}) -- ({axis cs:1,2.6});
+\addplot+[only marks,mark=*,mark size=2.4pt,color=CA,error bars/.cd,x dir=both,x explicit] table[col sep=comma,x=multiplier,y=spos,x error plus expr={\thisrow{hi}-\thisrow{multiplier}},x error minus expr={\thisrow{multiplier}-\thisrow{lo}},keep2={corpus}{wikipedia}{model}{Qwen3.8-27B INT4}]{figs/data/reasoning_split.csv};
+\addplot+[only marks,mark=square*,mark size=2.4pt,color=CB,mark options={draw=black},error bars/.cd,x dir=both,x explicit] table[col sep=comma,x=multiplier,y=spos,x error plus expr={\thisrow{hi}-\thisrow{multiplier}},x error minus expr={\thisrow{multiplier}-\thisrow{lo}},keep2={corpus}{wikipedia}{model}{Qwen3.8-27B bf16}]{figs/data/reasoning_split.csv};
+\addplot+[only marks,mark=triangle*,mark size=2.6pt,color=CC,mark options={draw=black},error bars/.cd,x dir=both,x explicit] table[col sep=comma,x=multiplier,y=spos,x error plus expr={\thisrow{hi}-\thisrow{multiplier}},x error minus expr={\thisrow{multiplier}-\thisrow{lo}},keep2={corpus}{wikipedia}{model}{gpt-oss-20b}]{figs/data/reasoning_split.csv};
+\addplot+[only marks,mark=diamond*,mark size=2.4pt,color=CD,error bars/.cd,x dir=both,x explicit] table[col sep=comma,x=multiplier,y=spos,x error plus expr={\thisrow{hi}-\thisrow{multiplier}},x error minus expr={\thisrow{multiplier}-\thisrow{lo}},keep2={corpus}{wikipedia}{model}{Nemotron-3-Nano-30B}]{figs/data/reasoning_split.csv};
+\addplot+[only marks,mark=pentagon*,mark size=2.4pt,color=CE,error bars/.cd,x dir=both,x explicit] table[col sep=comma,x=multiplier,y=spos,x error plus expr={\thisrow{hi}-\thisrow{multiplier}},x error minus expr={\thisrow{multiplier}-\thisrow{lo}},keep2={corpus}{wikipedia}{model}{Olmo-3-32B-Think}]{figs/data/reasoning_split.csv};
+\addplot+[only marks,mark=o,mark size=2.6pt,color=CF,mark options={draw=black,line width=0.8pt},error bars/.cd,x dir=both,x explicit] table[col sep=comma,x=multiplier,y=spos,x error plus expr={\thisrow{hi}-\thisrow{multiplier}},x error minus expr={\thisrow{multiplier}-\thisrow{lo}},keep2={corpus}{wikipedia}{model}{K2-Horizon-7B}]{figs/data/reasoning_split.csv};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+{\footnotesize \textcolor{CA}{Qwen3.8-27B INT4} \textcolor{CB}{Qwen bf16} \textcolor{CC}{gpt-oss-20b} \textcolor{CD}{Nemotron} \textcolor{CE}{Olmo-3-32B-Think} \textcolor{CF}{K2} (hollow; $\ge$ = censored). Post hoc, descriptive.}
+\caption{The extra completion-token cost is concentrated in the recorded reasoning segment. Unresolved multiplier on completion, reasoning and answer tokens alone (same derivations re-run unchanged on each segment). Reasoning matches or slightly exceeds completion while answer sits near $1\times$. Dashed $1\times$.}
+\label{fig:reasoning-split}
+\end{figure}

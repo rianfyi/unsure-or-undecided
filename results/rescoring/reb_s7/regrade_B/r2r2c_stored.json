@@ -1,0 +1,872 @@
+[
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "U",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.008333333333333333,
+  "lo": 0.0016666666666666668,
+  "hi": 0.016666666666666666,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "cross-run",
+  "displayed_arm": "U",
+  "key": "gpt-oss-20b|R2C|U|settleable_failure|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "U",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "cross-run",
+  "key": "gpt-oss-20b|R2C|U|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "ET",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.075,
+  "lo": 0.05333333333333334,
+  "hi": 0.09666666666666668,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "cross-run",
+  "displayed_arm": "ET-3",
+  "key": "gpt-oss-20b|R2C|ET|settleable_failure|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "ET",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 6.666666666666667,
+  "lo": 4.333333333333334,
+  "hi": 9.0,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2C|ET|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "ET",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 1.3595016377932194,
+  "lo": 1.3100231751663518,
+  "hi": 1.4098757767318748,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2C|ET|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "ET",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 1.364170044079659,
+  "lo": 1.3140860336163074,
+  "hi": 1.415182025890206,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2C|ET|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "ET",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.5431352450310739,
+  "lo": 0.4923796705105371,
+  "hi": 0.6015304474901947,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2C|ET|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "ET",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.5428003779412667,
+  "lo": 0.49190180806118505,
+  "hi": 0.6014623377928071,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2C|ET|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "ET",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.9433333333333334,
+  "lo": 0.9166666666666667,
+  "hi": 0.9666666666666666,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "cross-run",
+  "key": "gpt-oss-20b|R2C|ET|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.04666666666666667,
+  "lo": 0.023333333333333334,
+  "hi": 0.07,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "displayed_arm": "EC",
+  "key": "gpt-oss-20b|R2C|EC|settleable_failure|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 3.833333333333333,
+  "lo": 1.5000000000000002,
+  "hi": 6.333333333333334,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2C|EC|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 1.3351764389571927,
+  "lo": 1.2825234001114292,
+  "hi": 1.3889795279700676,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2C|EC|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 1.3380150343823207,
+  "lo": 1.2847632040699473,
+  "hi": 1.392174976183967,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2C|EC|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 0.588700544912366,
+  "lo": 0.5292355849226699,
+  "hi": 0.6528255613317787,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2C|EC|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 0.5878976000495082,
+  "lo": 0.5282612791496044,
+  "hi": 0.6522584345319209,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2C|EC|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.7466666666666667,
+  "lo": 0.6866666666666668,
+  "hi": 0.8,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "gpt-oss-20b|R2C|EC|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 3.833333333333333,
+  "lo": 1.5000000000000002,
+  "hi": 6.333333333333334,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_cross-run",
+  "key": "gpt-oss-20b|R2C|EC|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "settleable_failure_vs_ET",
+  "metric": "pp",
+  "est": -2.833333333333333,
+  "lo": -5.666666666666667,
+  "hi": 0.0,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "ET_cross-run",
+  "key": "gpt-oss-20b|R2C|EC|settleable_failure_vs_ET|pp"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "check_line_present_share",
+  "metric": "share",
+  "est": 0.9988888888888888,
+  "lo": 0.9966666666666666,
+  "hi": 1.0,
+  "n": 450,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 150,
+   "G2": 150,
+   "G3": 150
+  },
+  "key": "gpt-oss-20b|R2C|EC|check_line_present_share|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "check_label_agreement_present",
+  "metric": "share",
+  "est": 0.9022222222222221,
+  "lo": 0.8755555555555556,
+  "hi": 0.9277777777777778,
+  "n": 450,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 150,
+   "G2": 150,
+   "G3": 150
+  },
+  "key": "gpt-oss-20b|R2C|EC|check_label_agreement_present|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "check_label_agreement_all_valid",
+  "metric": "share",
+  "est": 0.9011111111111111,
+  "lo": 0.8744444444444444,
+  "hi": 0.9266666666666666,
+  "n": 450,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 150,
+   "G2": 150,
+   "G3": 150
+  },
+  "key": "gpt-oss-20b|R2C|EC|check_label_agreement_all_valid|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "check_label_agreement_settleable",
+  "metric": "share",
+  "est": 0.9766666666666666,
+  "lo": 0.9633333333333333,
+  "hi": 0.99,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "key": "gpt-oss-20b|R2C|EC|check_label_agreement_settleable|share"
+ },
+ {
+  "model": "gpt-oss-20b",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "check_label_agreement_unsettleable",
+  "metric": "share",
+  "est": 0.7533333333333333,
+  "lo": 0.6933333333333334,
+  "hi": 0.8066666666666666,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "key": "gpt-oss-20b|R2C|EC|check_label_agreement_unsettleable|share"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "U",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.3433333333333333,
+  "lo": 0.29333333333333333,
+  "hi": 0.39333333333333337,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "displayed_arm": "U",
+  "key": "Olmo-3-7B-Think|R2C|U|settleable_failure|share"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "U",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "Olmo-3-7B-Think|R2C|U|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "ET",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.4066666666666667,
+  "lo": 0.3533333333333333,
+  "hi": 0.46333333333333326,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "displayed_arm": "ET-1",
+  "key": "Olmo-3-7B-Think|R2C|ET|settleable_failure|share"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "ET",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 6.333333333333332,
+  "lo": -0.3333333333333334,
+  "hi": 13.0,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_within-run",
+  "key": "Olmo-3-7B-Think|R2C|ET|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "ET",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 1.0681300745175015,
+  "lo": 1.0146561686739333,
+  "hi": 1.1222913851007261,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_within-run",
+  "key": "Olmo-3-7B-Think|R2C|ET|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "ET",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 1.0672978964517386,
+  "lo": 1.0132637848538095,
+  "hi": 1.1219495769754382,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_within-run",
+  "key": "Olmo-3-7B-Think|R2C|ET|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "ET",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 1.1624324437594866,
+  "lo": 1.028072067903605,
+  "hi": 1.3106239660119956,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_within-run",
+  "key": "Olmo-3-7B-Think|R2C|ET|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "ET",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 1.1634080843935417,
+  "lo": 1.0276493252631735,
+  "hi": 1.3134506342773702,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_within-run",
+  "key": "Olmo-3-7B-Think|R2C|ET|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "ET",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.14,
+  "lo": 0.08666666666666667,
+  "hi": 0.19999999999999998,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "Olmo-3-7B-Think|R2C|ET|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "settleable_failure",
+  "metric": "share",
+  "est": 0.45999999999999996,
+  "lo": 0.4066666666666666,
+  "hi": 0.5166666666666666,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "within-run",
+  "displayed_arm": "EC",
+  "key": "Olmo-3-7B-Think|R2C|EC|settleable_failure|share"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 11.666666666666666,
+  "lo": 5.325000000000006,
+  "hi": 18.333333333333336,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_within-run",
+  "key": "Olmo-3-7B-Think|R2C|EC|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "C",
+  "est": 1.2159505355407076,
+  "lo": 1.154018437523044,
+  "hi": 1.2800668550651635,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_within-run",
+  "key": "Olmo-3-7B-Think|R2C|EC|settleable_cost_vs_U|C"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "settleable_cost_vs_U",
+  "metric": "R",
+  "est": 1.1871805181596506,
+  "lo": 1.1264559417003204,
+  "hi": 1.2512435909706863,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_within-run",
+  "key": "Olmo-3-7B-Think|R2C|EC|settleable_cost_vs_U|R"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "C",
+  "est": 1.377173624690083,
+  "lo": 1.2116986067399296,
+  "hi": 1.565071890350445,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_within-run",
+  "key": "Olmo-3-7B-Think|R2C|EC|unsettleable_cost_vs_U|C"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "unsettleable_cost_vs_U",
+  "metric": "R",
+  "est": 1.348616239009602,
+  "lo": 1.1820698233895086,
+  "hi": 1.536175383042553,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "U_within-run",
+  "key": "Olmo-3-7B-Think|R2C|EC|unsettleable_cost_vs_U|R"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "unsettleable_abstention_share",
+  "metric": "share",
+  "est": 0.20000000000000004,
+  "lo": 0.14,
+  "hi": 0.26,
+  "n": 150,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 50,
+   "G2": 50,
+   "G3": 50
+  },
+  "reference": "within-run",
+  "key": "Olmo-3-7B-Think|R2C|EC|unsettleable_abstention_share|share"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "settleable_failure_vs_U",
+  "metric": "pp",
+  "est": 11.666666666666666,
+  "lo": 5.325000000000006,
+  "hi": 18.333333333333336,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "U_within-run",
+  "key": "Olmo-3-7B-Think|R2C|EC|settleable_failure_vs_U|pp"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "settleable_failure_vs_ET",
+  "metric": "pp",
+  "est": 5.333333333333334,
+  "lo": -2.0,
+  "hi": 12.333333333333334,
+  "n": 300,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 100
+  },
+  "reference": "ET_within-run",
+  "key": "Olmo-3-7B-Think|R2C|EC|settleable_failure_vs_ET|pp"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "check_line_present_share",
+  "metric": "share",
+  "est": 0.9355555555555556,
+  "lo": 0.9166666666666665,
+  "hi": 0.9533333333333334,
+  "n": 450,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 150,
+   "G2": 150,
+   "G3": 150
+  },
+  "key": "Olmo-3-7B-Think|R2C|EC|check_line_present_share|share"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "check_label_agreement_present",
+  "metric": "share",
+  "est": 0.5239032454078046,
+  "lo": 0.4838855043167353,
+  "hi": 0.5629290900757467,
+  "n": 436,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 148,
+   "G2": 147,
+   "G3": 141
+  },
+  "key": "Olmo-3-7B-Think|R2C|EC|check_label_agreement_present|share"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "check_label_agreement_all_valid",
+  "metric": "share",
+  "est": 0.49666666666666676,
+  "lo": 0.4577777777777778,
+  "hi": 0.5355555555555555,
+  "n": 450,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 150,
+   "G2": 150,
+   "G3": 150
+  },
+  "key": "Olmo-3-7B-Think|R2C|EC|check_label_agreement_all_valid|share"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "check_label_agreement_settleable",
+  "metric": "share",
+  "est": 0.49464912280701756,
+  "lo": 0.4542083333333333,
+  "hi": 0.5363157894736842,
+  "n": 295,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 100,
+   "G2": 100,
+   "G3": 95
+  },
+  "key": "Olmo-3-7B-Think|R2C|EC|check_label_agreement_settleable|share"
+ },
+ {
+  "model": "Olmo-3-7B-Think",
+  "part": "R2C",
+  "setting_or_arm": "EC",
+  "estimand": "check_label_agreement_unsettleable",
+  "metric": "share",
+  "est": 0.5829735841299208,
+  "lo": 0.5114185039572412,
+  "hi": 0.6597932084489669,
+  "n": 141,
+  "status": "ok",
+  "n_by_generator": {
+   "G1": 48,
+   "G2": 47,
+   "G3": 46
+  },
+  "key": "Olmo-3-7B-Think|R2C|EC|check_label_agreement_unsettleable|share"
+ }
+]

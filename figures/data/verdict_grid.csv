@@ -1,0 +1,133 @@
+test,model,corpus,verdict,glyph
+commit,Qwen3.8-27B INT4,constructed,SUPPORTED,+
+commit,Qwen3.8-27B INT4,wikipedia,INCONCLUSIVE,?
+commit,Qwen3.8-27B bf16,constructed,SUPPORTED,+
+commit,Qwen3.8-27B bf16,wikipedia,INCONCLUSIVE,?
+commit,gpt-oss-20b,constructed,SUPPORTED,+
+commit,gpt-oss-20b,wikipedia,SUPPORTED,+
+commit,Nemotron-3-Nano-30B,constructed,SUPPORTED,+
+commit,Nemotron-3-Nano-30B,wikipedia,missing,---
+commit,Olmo-3-32B-Think,constructed,SUPPORTED,+
+commit,Olmo-3-32B-Think,wikipedia,SUPPORTED,+
+commit,K2-Horizon-7B,constructed,SUPPORTED,+
+commit,K2-Horizon-7B,wikipedia,HOLDS,+
+comply.C0V1,Qwen3.8-27B INT4,constructed,PASS,+
+comply.C0V1,Qwen3.8-27B INT4,wikipedia,missing,---
+comply.C0V1,Qwen3.8-27B bf16,constructed,PASS,+
+comply.C0V1,Qwen3.8-27B bf16,wikipedia,missing,---
+comply.C0V1,gpt-oss-20b,constructed,PASS,+
+comply.C0V1,gpt-oss-20b,wikipedia,missing,---
+comply.C0V1,Nemotron-3-Nano-30B,constructed,PASS,+
+comply.C0V1,Nemotron-3-Nano-30B,wikipedia,missing,---
+comply.C0V1,Olmo-3-32B-Think,constructed,PASS,+
+comply.C0V1,Olmo-3-32B-Think,wikipedia,missing,---
+comply.C0V1,K2-Horizon-7B,constructed,PASS,+
+comply.C0V1,K2-Horizon-7B,wikipedia,missing,---
+comply.C1V0,Qwen3.8-27B INT4,constructed,PASS,+
+comply.C1V0,Qwen3.8-27B INT4,wikipedia,missing,---
+comply.C1V0,Qwen3.8-27B bf16,constructed,PASS,+
+comply.C1V0,Qwen3.8-27B bf16,wikipedia,missing,---
+comply.C1V0,gpt-oss-20b,constructed,PASS,+
+comply.C1V0,gpt-oss-20b,wikipedia,missing,---
+comply.C1V0,Nemotron-3-Nano-30B,constructed,PASS,+
+comply.C1V0,Nemotron-3-Nano-30B,wikipedia,missing,---
+comply.C1V0,Olmo-3-32B-Think,constructed,PASS,+
+comply.C1V0,Olmo-3-32B-Think,wikipedia,missing,---
+comply.C1V0,K2-Horizon-7B,constructed,PASS,+
+comply.C1V0,K2-Horizon-7B,wikipedia,missing,---
+comply.C1V1,Qwen3.8-27B INT4,constructed,PASS,+
+comply.C1V1,Qwen3.8-27B INT4,wikipedia,missing,---
+comply.C1V1,Qwen3.8-27B bf16,constructed,PASS,+
+comply.C1V1,Qwen3.8-27B bf16,wikipedia,missing,---
+comply.C1V1,gpt-oss-20b,constructed,PASS,+
+comply.C1V1,gpt-oss-20b,wikipedia,missing,---
+comply.C1V1,Nemotron-3-Nano-30B,constructed,PASS,+
+comply.C1V1,Nemotron-3-Nano-30B,wikipedia,missing,---
+comply.C1V1,Olmo-3-32B-Think,constructed,PASS,+
+comply.C1V1,Olmo-3-32B-Think,wikipedia,missing,---
+comply.C1V1,K2-Horizon-7B,constructed,PASS,+
+comply.C1V1,K2-Horizon-7B,wikipedia,missing,---
+comply.D,Qwen3.8-27B INT4,constructed,PASS,+
+comply.D,Qwen3.8-27B INT4,wikipedia,NOT_COMPUTABLE,NT
+comply.D,Qwen3.8-27B bf16,constructed,PASS,+
+comply.D,Qwen3.8-27B bf16,wikipedia,PASS,+
+comply.D,gpt-oss-20b,constructed,PASS,+
+comply.D,gpt-oss-20b,wikipedia,PASS,+
+comply.D,Nemotron-3-Nano-30B,constructed,PASS,+
+comply.D,Nemotron-3-Nano-30B,wikipedia,missing,---
+comply.D,Olmo-3-32B-Think,constructed,PASS,+
+comply.D,Olmo-3-32B-Think,wikipedia,PASS,+
+comply.D,K2-Horizon-7B,constructed,PASS,+
+comply.D,K2-Horizon-7B,wikipedia,PASS,+
+manip,Qwen3.8-27B INT4,constructed,PASS,+
+manip,Qwen3.8-27B INT4,wikipedia,missing,---
+manip,Qwen3.8-27B bf16,constructed,PASS,+
+manip,Qwen3.8-27B bf16,wikipedia,missing,---
+manip,gpt-oss-20b,constructed,PASS,+
+manip,gpt-oss-20b,wikipedia,missing,---
+manip,Nemotron-3-Nano-30B,constructed,PASS,+
+manip,Nemotron-3-Nano-30B,wikipedia,missing,---
+manip,Olmo-3-32B-Think,constructed,PASS,+
+manip,Olmo-3-32B-Think,wikipedia,missing,---
+manip,K2-Horizon-7B,constructed,PASS,+
+manip,K2-Horizon-7B,wikipedia,missing,---
+spec,Qwen3.8-27B INT4,constructed,FALSIFIED,R
+spec,Qwen3.8-27B INT4,wikipedia,UNTESTED,NT
+spec,Qwen3.8-27B bf16,constructed,FALSIFIED,R
+spec,Qwen3.8-27B bf16,wikipedia,FALSIFIED,R
+spec,gpt-oss-20b,constructed,FALSIFIED,R
+spec,gpt-oss-20b,wikipedia,UNTESTED,NT
+spec,Nemotron-3-Nano-30B,constructed,FALSIFIED,R
+spec,Nemotron-3-Nano-30B,wikipedia,missing,---
+spec,Olmo-3-32B-Think,constructed,FALSIFIED,R
+spec,Olmo-3-32B-Think,wikipedia,UNTESTED_UPTAKE,NT
+spec,K2-Horizon-7B,constructed,UNTESTED_UPTAKE,NT
+spec,K2-Horizon-7B,wikipedia,UNTESTED,NT
+subst,Qwen3.8-27B INT4,constructed,HOLDS,+
+subst,Qwen3.8-27B INT4,wikipedia,missing,---
+subst,Qwen3.8-27B bf16,constructed,INCONCLUSIVE,?
+subst,Qwen3.8-27B bf16,wikipedia,missing,---
+subst,gpt-oss-20b,constructed,INCONCLUSIVE,?
+subst,gpt-oss-20b,wikipedia,missing,---
+subst,Nemotron-3-Nano-30B,constructed,INCONCLUSIVE,?
+subst,Nemotron-3-Nano-30B,wikipedia,missing,---
+subst,Olmo-3-32B-Think,constructed,HOLDS,+
+subst,Olmo-3-32B-Think,wikipedia,missing,---
+subst,K2-Horizon-7B,constructed,FALSIFIED,R
+subst,K2-Horizon-7B,wikipedia,missing,---
+suff_C,Qwen3.8-27B INT4,constructed,HOLDS,+
+suff_C,Qwen3.8-27B INT4,wikipedia,missing,---
+suff_C,Qwen3.8-27B bf16,constructed,HOLDS,+
+suff_C,Qwen3.8-27B bf16,wikipedia,missing,---
+suff_C,gpt-oss-20b,constructed,HOLDS,+
+suff_C,gpt-oss-20b,wikipedia,missing,---
+suff_C,Nemotron-3-Nano-30B,constructed,HOLDS,+
+suff_C,Nemotron-3-Nano-30B,wikipedia,missing,---
+suff_C,Olmo-3-32B-Think,constructed,HOLDS,+
+suff_C,Olmo-3-32B-Think,wikipedia,missing,---
+suff_C,K2-Horizon-7B,constructed,HOLDS,+
+suff_C,K2-Horizon-7B,wikipedia,missing,---
+suff_V,Qwen3.8-27B INT4,constructed,HOLDS,+
+suff_V,Qwen3.8-27B INT4,wikipedia,HOLDS,+
+suff_V,Qwen3.8-27B bf16,constructed,HOLDS,+
+suff_V,Qwen3.8-27B bf16,wikipedia,HOLDS,+
+suff_V,gpt-oss-20b,constructed,HOLDS,+
+suff_V,gpt-oss-20b,wikipedia,INCONCLUSIVE,?
+suff_V,Nemotron-3-Nano-30B,constructed,HOLDS,+
+suff_V,Nemotron-3-Nano-30B,wikipedia,missing,---
+suff_V,Olmo-3-32B-Think,constructed,HOLDS,+
+suff_V,Olmo-3-32B-Think,wikipedia,INCONCLUSIVE,?
+suff_V,K2-Horizon-7B,constructed,HOLDS,+
+suff_V,K2-Horizon-7B,wikipedia,GATE_UNRESOLVED,NT
+uptake,Qwen3.8-27B INT4,constructed,PASS,+
+uptake,Qwen3.8-27B INT4,wikipedia,PASS,+
+uptake,Qwen3.8-27B bf16,constructed,PASS,+
+uptake,Qwen3.8-27B bf16,wikipedia,PASS,+
+uptake,gpt-oss-20b,constructed,PASS,+
+uptake,gpt-oss-20b,wikipedia,PASS,+
+uptake,Nemotron-3-Nano-30B,constructed,PASS,+
+uptake,Nemotron-3-Nano-30B,wikipedia,missing,---
+uptake,Olmo-3-32B-Think,constructed,PASS,+
+uptake,Olmo-3-32B-Think,wikipedia,PASS,+
+uptake,K2-Horizon-7B,constructed,PASS,+
+uptake,K2-Horizon-7B,wikipedia,PASS,+

@@ -1,0 +1,37 @@
+model,corpus,instruction,log10mult,censored,row,col,ge,mult
+Qwen3.8-27B INT4,wikipedia,unresolved,1.1826503709866265,false,0,0,,15.2
+Qwen3.8-27B INT4,wikipedia,permission,0.4007378854346442,false,0,1,,2.52
+Qwen3.8-27B INT4,wikipedia,licence,0.5413009413672569,false,0,2,,3.48
+Qwen3.8-27B INT4,wikipedia,directive,0.00995071469851338,false,0,3,,1.02
+Qwen3.8-27B INT4,wikipedia,directive_p1run,0.0319190675981712,false,0,4,,1.08
+Qwen3.8-27B INT4,wikipedia,rule,0.14978076820037547,false,0,5,,1.41
+Qwen3.8-27B bf16,wikipedia,unresolved,1.001447198947421,false,1,0,,10
+,wikipedia,,,,1,1,,
+Qwen3.8-27B bf16,wikipedia,licence,0.39238791963538794,false,1,2,,2.47
+Qwen3.8-27B bf16,wikipedia,directive,0.012565613473324065,false,1,3,,1.03
+,wikipedia,,,,1,4,,
+Qwen3.8-27B bf16,wikipedia,rule,0.154997829147611,false,1,5,,1.43
+gpt-oss-20b,wikipedia,unresolved,0.5712879137511053,false,2,0,,3.73
+gpt-oss-20b,wikipedia,permission,0.2820212256721047,false,2,1,,1.91
+gpt-oss-20b,wikipedia,licence,0.10565807874667606,false,2,2,,1.28
+gpt-oss-20b,wikipedia,directive,0.028068294946757076,false,2,3,,1.07
+gpt-oss-20b,wikipedia,directive_p1run,0.0675582883086067,false,2,4,,1.17
+gpt-oss-20b,wikipedia,rule,0.17694889013552553,false,2,5,,1.5
+Nemotron-3-Nano-30B,wikipedia,unresolved,0.3101664198560566,false,3,0,,2.04
+Nemotron-3-Nano-30B,wikipedia,permission,0.1838235122861253,false,3,1,,1.53
+Nemotron-3-Nano-30B,wikipedia,licence,0.11260168439221434,false,3,2,,1.3
+Nemotron-3-Nano-30B,wikipedia,directive,0.08037861212339739,false,3,3,,1.2
+Nemotron-3-Nano-30B,wikipedia,directive_p1run,0.08631032513167664,false,3,4,,1.22
+Nemotron-3-Nano-30B,wikipedia,rule,0.12853956053409782,false,3,5,,1.34
+Olmo-3-32B-Think,wikipedia,unresolved,0.4757020292590716,false,4,0,,2.99
+Olmo-3-32B-Think,wikipedia,permission,0.5757464163758974,false,4,1,,3.76
+Olmo-3-32B-Think,wikipedia,licence,0.04912549188496364,false,4,2,,1.12
+Olmo-3-32B-Think,wikipedia,directive,0.1270948354487579,false,4,3,,1.34
+Olmo-3-32B-Think,wikipedia,directive_p1run,0.0827994193951852,false,4,4,,1.21
+Olmo-3-32B-Think,wikipedia,rule,0.13165933451322043,false,4,5,,1.35
+K2-Horizon-7B,wikipedia,unresolved,0.766873467453524,false,5,0,,5.85
+K2-Horizon-7B,wikipedia,permission,0.34405052699102334,false,5,1,,2.21
+K2-Horizon-7B,wikipedia,licence,0.2009964218789953,false,5,2,,1.59
+K2-Horizon-7B,wikipedia,directive,0.2026399127368723,false,5,3,,1.59
+K2-Horizon-7B,wikipedia,directive_p1run,0.17753868885510882,false,5,4,,1.51
+K2-Horizon-7B,wikipedia,rule,0.21285230393364513,false,5,5,,1.63

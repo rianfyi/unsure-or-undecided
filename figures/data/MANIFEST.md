@@ -1,0 +1,18 @@
+# figs/data MANIFEST (file, sha16, leaf/field, filter, transform)
+- ladder.csv <- analysis/v17/arms.csv sha16 9887618f400880cb; fields model,corpus,instruction,theta,ci95_lo,ci95_hi,multiplier,lower_bound_flag,n_units; filter all 80 rows; transform exp(ci) for lo/hi.
+- reasoning_split.csv <- analysis/mech/w417_summary.json sha16 4d943be1ce910c19 (+arms.csv censor join); leaves arbc theta.C0V0.multiplier(.mult fallback)/ci95, arbn two.theta.V0.relcost(two.all fallback)/ci95, per orig/rsn/ans; 36 rows; transform exp(ci).
+- stoprule.csv <- desc_qwen 9f77704738a38d45 + desc_gptoss20b_hf2 114d60322e814047 + desc_olmo7t 88760e6d95e306fc; leaves N.<arm>.cost_ratio_vs_U.{point,lo95,hi95}, E.<arm>.world_failure.{point,lo95,hi95}; arms U,ET-1,ET-2,DA-1,LC; transform acc=1-failure (reverse lo/hi).
+- teaser_survival.csv <- W415 row files via compute_survival.py teaser (sha-verified: arbc qwen be9d53f6/44987965/1c895619/bb761ff4; arbn qwen b4e615dd/963adf98); anchor only, 8 curves x60 pts; S(t)=share rt>=t; 2000 doc-bootstraps seed417; caps constructed 32768 / wikipedia 22474 shared per panel.
+- survival_grid.csv <- same via compute_survival.py grid; 6 models x2 corpora x{unresolved,directive,permission} x60 (bf16 permission absent); per-panel shared caps; K2-c capped 0.4355 noted.
+- p2_forest.csv <- reconciled P2 absent: header-only slot (0 rows); mapping fix N5-Q=CR-Q/DA, N6-Q=P1/PD-Q-1 applied on fill; synthetic test only under figs/test/.
+- heat_model_instr.csv <- arms.csv 9887618f400880cb; fields model,corpus,instruction,multiplier,lower_bound_flag; transform log10(mult); 80 cells; blank=absent, hatch=censored.
+- heat_article.csv <- w220 qwen 3f1384fd7a6e31da, bf16 288a05d1fc80ad62, gptoss 7c2b118ee8f3e077, olmo 6d3bdc6d2771f76e, k2 cb7608922128e1d4 (no two.art: blank); nemo keys_A_r.json MISSING (blank, no substitute); leaf two.art[title].V0.LRa; 23 titles x6 cols.
+- verdict_grid.csv (+verdict_wide.csv pivot: test x 12 model|corpus) <- w417 4d943be1ce910c19; leaves arbc verdict.PRIMARY.<test>, arbn two.verdict.all.<test> exact match; glyph +=PASS/HOLDS, R=FALSIFIED, F=FAIL, ?=INCONCLUSIVE, NT=NOT_COMPUTABLE/UNTESTED/GATE_UNRESOLVED, ---=missing.
+- heat_article_titles.csv (aid->title key for the appendix table); heat color limits symmetric +-5.1 about zero (data max 5.02).
+- mult_B1.csv (v19e NEW) <- analysis/v17/arms.csv; unresolved rows only (12 reads); fields model,corpus,multiplier,lo,hi (exp of ci95),censored,ypos; script analysis/v19e/item1_B1.py.
+- heat_constructed.csv / heat_wikipedia.csv (v19e NEW) <- heat_model_instr.csv + arms.csv multipliers (script analysis/v19e/fix_heat15.py); added mult (3 s.f., + if censored); 2 blank cells per corpus (bf16 permission, directive-P1 absent); sorted mesh order.
+- heat_article.csv (v19e) columns added lrashort (2dp) + txt (black/white at |lra|>=3); script analysis/v19e/fix_fig12.py; in-PDF short titles are <=30ch ASCII folds of the aid titles.
+- forest_*_C/R.csv: N6-W rows are permission-div-command (log-Delta positive = permission costlier), N8-W assertion-div-permission, N9-W assertion-div-command; N8 signs flipped from v18.7 by script analysis/v19e/item2_forest.py to match Table 5 (verified exp against Table 5 values).
+- fig_teaser_knownanswer.png <- analysis/v18_7/fig1.png (W379/desc known-answer panel, carried as-is).
+- figs/test/synth_p2.csv <- synthetic_p2_test.json sha16 145016bcaee38821 (TEST ONLY; 16 rows); figs/test/test_p2_forest.* proves the forest code path.
+- teaser_survival_display.tex <- export_teaser_display.py from teaser_survival.csv (display only: PCHIP in log t on a 400-point log grid plus the original thresholds; estimates and bootstrap bounds unchanged).

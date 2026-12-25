@@ -1,0 +1,208 @@
+{
+ "fam": {
+  "Qwen": {
+   "model": "qwen",
+   "verdict": "CONTRADICTED",
+   "triggers": "N8W",
+   "counted": true
+  },
+  "gpt-oss": {
+   "model": "gptoss20b",
+   "verdict": "NOT SUPPORTED",
+   "triggers": "",
+   "counted": true
+  },
+  "Olmo": {
+   "model": "olmo7t",
+   "verdict": "NOT SUPPORTED",
+   "triggers": "",
+   "counted": true
+  },
+  "120b": {
+   "model": "gptoss120b",
+   "verdict": "NOT SUPPORTED",
+   "triggers": "",
+   "counted": false
+  }
+ },
+ "stmt": {
+  "k": 0,
+  "m": 3,
+  "strong": false,
+  "contradicted": [
+   "Qwen"
+  ],
+  "flr": 0.05
+ },
+ "count": {
+  "prosp": {
+   "N5Q": {
+    "k": 1,
+    "m": 3,
+    "models": [
+     "gptoss20b",
+     "olmo7t",
+     "qwen"
+    ],
+    "holders": [
+     "qwen"
+    ]
+   },
+   "N6W": {
+    "k": 0,
+    "m": 3,
+    "models": [
+     "gptoss20b",
+     "olmo7t",
+     "qwen"
+    ],
+    "holders": []
+   },
+   "N6Q": {
+    "k": 1,
+    "m": 3,
+    "models": [
+     "gptoss20b",
+     "olmo7t",
+     "qwen"
+    ],
+    "holders": [
+     "qwen"
+    ]
+   },
+   "N8W": {
+    "k": 0,
+    "m": 3,
+    "models": [
+     "gptoss20b",
+     "olmo7t",
+     "qwen"
+    ],
+    "holders": []
+   },
+   "N9W": {
+    "k": 0,
+    "m": 3,
+    "models": [
+     "gptoss20b",
+     "olmo7t",
+     "qwen"
+    ],
+    "holders": []
+   }
+  },
+  "repl": {
+   "N1": {
+    "k": 3,
+    "m": 3,
+    "models": [
+     "gptoss20b",
+     "olmo7t",
+     "qwen"
+    ],
+    "holders": [
+     "gptoss20b",
+     "olmo7t",
+     "qwen"
+    ]
+   },
+   "N2": {
+    "k": 3,
+    "m": 3,
+    "models": [
+     "gptoss20b",
+     "olmo7t",
+     "qwen"
+    ],
+    "holders": [
+     "gptoss20b",
+     "olmo7t",
+     "qwen"
+    ]
+   },
+   "N3": {
+    "k": 2,
+    "m": 3,
+    "models": [
+     "gptoss20b",
+     "olmo7t",
+     "qwen"
+    ],
+    "holders": [
+     "gptoss20b",
+     "qwen"
+    ]
+   },
+   "N4": {
+    "k": 2,
+    "m": 3,
+    "models": [
+     "gptoss20b",
+     "olmo7t",
+     "qwen"
+    ],
+    "holders": [
+     "olmo7t",
+     "qwen"
+    ]
+   }
+  }
+ },
+ "count.nopremium": [],
+ "head": {
+  "i": false,
+  "ii": false,
+  "iii": false,
+  "title": "What Removes the Reasoning Cost of Conflicting Sources?",
+  "fired": [
+   "gptoss120b:F2b",
+   "gptoss120b:F8a",
+   "gptoss120b:F8b",
+   "gptoss120b:F9a",
+   "gptoss120b:F9b",
+   "gptoss20b:F8a",
+   "gptoss20b:F8b",
+   "gptoss20b:F9a",
+   "gptoss20b:F9b",
+   "qwen:F8a",
+   "qwen:F8b",
+   "qwen:F9a",
+   "qwen:F9b"
+  ],
+  "failed_prosp": [
+   "gptoss20b:N5Q",
+   "gptoss20b:N5Q_N",
+   "gptoss20b:N6Q",
+   "gptoss20b:N6W",
+   "gptoss20b:N8W",
+   "gptoss20b:N9W",
+   "olmo7t:N5Q",
+   "olmo7t:N5Q_N",
+   "olmo7t:N6Q",
+   "olmo7t:N6W",
+   "olmo7t:N8W",
+   "olmo7t:N9W",
+   "qwen:N6W",
+   "qwen:N8W",
+   "qwen:N9W"
+  ],
+  "ii_detail": {
+   "qwen": {
+    "reject": false,
+    "p": 1.0
+   },
+   "gptoss20b": {
+    "reject": false,
+    "p": 1.0
+   },
+   "olmo7t": {
+    "reject": false,
+    "p": 1.0
+   }
+  }
+ },
+ "S.panel": {
+  "qualified_safe": false,
+  "sentences": ""
+ }
+}

@@ -1,0 +1,73 @@
+{
+  "Table 1": {
+    "label": "tab:experiments",
+    "files": [
+      "code/derivations.json",
+      "tasks/generality_tests/reb_r1/tasks/r1_20b_S3D.jsonl",
+      "tasks/held_out_test/reb_s8/xfam/tasks/splits.json"
+    ]
+  },
+  "Table 2": {
+    "label": "tab:legs",
+    "files": [
+      "results/rescoring/reb_s7/regrade_B/transfer_B.json",
+      "results/study3_derived/keys_A_gptoss20b.json"
+    ]
+  },
+  "Figure 1": {
+    "label": "fig:teaser",
+    "files": [
+      "figures/fig_teaser_survival.tex",
+      "figures/data/teaser_survival.csv"
+    ]
+  },
+  "Figure 2": {
+    "label": "fig:reasoning-split",
+    "files": [
+      "figures/fig_reasoning_split.tex",
+      "figures/data/reasoning_split.csv",
+      "results/w417_summary.json"
+    ]
+  },
+  "Figure 3": {
+    "label": "fig:heat-model-instr",
+    "files": [
+      "figures/fig_heat_model_instr.tex",
+      "figures/data/heat_model_instr.csv",
+      "figures/data/heat_constructed.csv",
+      "figures/data/heat_wikipedia.csv"
+    ]
+  },
+  "Figure 4": {
+    "label": "fig:p2forest",
+    "files": [
+      "figures/fig_p2_forest.tex",
+      "figures/data/forest_gptoss20b_C.csv",
+      "results/study3_derived/keys_A_gptoss20b.json"
+    ]
+  },
+  "Figure 5": {
+    "label": "fig:premium",
+    "files": [
+      "figures/fig_premium.tex",
+      "results/crossed_test/reb_s6/xf/derive_A/xf_A.csv",
+      "results/crossed_test/reb_s6/xf/derive_A/article_levels_A.csv"
+    ]
+  },
+  "Figure 6": {
+    "label": "fig:stoprule",
+    "files": [
+      "figures/fig_stoprule.tex",
+      "figures/data/stoprule.csv",
+      "results/rescoring/reb_s7/regrade_B/study2_x3.json"
+    ]
+  },
+  "Figure 7": {
+    "label": "fig:decision-curve",
+    "files": [
+      "figures/fig_decision_curve.tex",
+      "figures/data/decision_curve.csv",
+      "results/rescoring/reb_s7/regrade_B/transfer_B.json"
+    ]
+  }
+}

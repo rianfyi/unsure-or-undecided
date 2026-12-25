@@ -1,0 +1,2670 @@
+[
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_120b.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_120b.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_120b_S3.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_120b_S3.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_120b_S3D.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_120b_S3D.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_120b_S3_v2.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_120b_S3_v2.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_120b_S5.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_120b_S5.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_120b_S5_v2.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_120b_S5_v2.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_120b_ST.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_120b_ST.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_20b.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_20b.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_20b_S3.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_20b_S3.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_20b_S3D.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_20b_S3D.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_20b_S3_v2.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_20b_S3_v2.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_20b_S5.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_20b_S5.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_20b_S5_v2.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_20b_S5_v2.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_20b_ST.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_20b_ST.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_anchor.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_anchor.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_anchor_S3.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_anchor_S3.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_anchor_S3D.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_anchor_S3D.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_anchor_S3_v2.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_anchor_S3_v2.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_anchor_S5.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_anchor_S5.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_anchor_S5_v2.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_anchor_S5_v2.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_anchor_ST.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_anchor_ST.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_smoke.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_smoke.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_smoke_S3D.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_smoke_S3D.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks/r1_smoke_S5S3_v2.jsonl",
+  "stage_path": "analysis/reb_r1/tasks/r1_smoke_S5S3_v2.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks_v2/r1_120b_S3.jsonl",
+  "stage_path": "analysis/reb_r1/tasks_v2/r1_120b_S3.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks_v2/r1_120b_S5.jsonl",
+  "stage_path": "analysis/reb_r1/tasks_v2/r1_120b_S5.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks_v2/r1_120b_ST.jsonl",
+  "stage_path": "analysis/reb_r1/tasks_v2/r1_120b_ST.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks_v2/r1_20b_S3.jsonl",
+  "stage_path": "analysis/reb_r1/tasks_v2/r1_20b_S3.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks_v2/r1_20b_S5.jsonl",
+  "stage_path": "analysis/reb_r1/tasks_v2/r1_20b_S5.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks_v2/r1_20b_ST.jsonl",
+  "stage_path": "analysis/reb_r1/tasks_v2/r1_20b_ST.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks_v2/r1_anchor_S3.jsonl",
+  "stage_path": "analysis/reb_r1/tasks_v2/r1_anchor_S3.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks_v2/r1_anchor_S5.jsonl",
+  "stage_path": "analysis/reb_r1/tasks_v2/r1_anchor_S5.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_r1/tasks_v2/r1_anchor_ST.jsonl",
+  "stage_path": "analysis/reb_r1/tasks_v2/r1_anchor_ST.jsonl"
+ },
+ {
+  "path": "code/generality_tests/reb_r1/build_r1.py",
+  "stage_path": "analysis/reb_r1/build_r1.py"
+ },
+ {
+  "path": "code/generality_tests/reb_r1/build_r1d.py",
+  "stage_path": "analysis/reb_r1/build_r1d.py"
+ },
+ {
+  "path": "code/generality_tests/reb_r1/derive_r1.py",
+  "stage_path": "analysis/reb_r1/derive_r1.py"
+ },
+ {
+  "path": "code/generality_tests/reb_r1/derive_r1d.py",
+  "stage_path": "analysis/reb_r1/derive_r1d.py"
+ },
+ {
+  "path": "code/generality_tests/reb_r1/grade_r1d.py",
+  "stage_path": "analysis/reb_r1/grade_r1d.py"
+ },
+ {
+  "path": "results/generality_tests/reb_r1/r1_A.json",
+  "stage_path": "analysis/reb_r1/r1_A.json"
+ },
+ {
+  "path": "results/generality_tests/reb_r1/r1_A_v2_120b.json",
+  "stage_path": "analysis/reb_r1/r1_A_v2_120b.json"
+ },
+ {
+  "path": "results/generality_tests/reb_r1/r1_A_v2_20b120b.json",
+  "stage_path": "analysis/reb_r1/r1_A_v2_20b120b.json"
+ },
+ {
+  "path": "results/generality_tests/reb_r1/r1_A_v2_all.json",
+  "stage_path": "analysis/reb_r1/r1_A_v2_all.json"
+ },
+ {
+  "path": "results/generality_tests/reb_r1/r1d_A.json",
+  "stage_path": "analysis/reb_r1/r1d_A.json"
+ },
+ {
+  "path": "results/generality_tests/reb_r1/r1d_A_120b.json",
+  "stage_path": "analysis/reb_r1/r1d_A_120b.json"
+ },
+ {
+  "path": "results/generality_tests/reb_r1/r1_A_estimates.csv",
+  "stage_path": "analysis/reb_r1/r1_A_estimates.csv"
+ },
+ {
+  "path": "results/generality_tests/reb_r1/r1_A_v2_120b_estimates.csv",
+  "stage_path": "analysis/reb_r1/r1_A_v2_120b_estimates.csv"
+ },
+ {
+  "path": "results/generality_tests/reb_r1/r1_A_v2_20b120b_estimates.csv",
+  "stage_path": "analysis/reb_r1/r1_A_v2_20b120b_estimates.csv"
+ },
+ {
+  "path": "results/generality_tests/reb_r1/r1_A_v2_all_estimates.csv",
+  "stage_path": "analysis/reb_r1/r1_A_v2_all_estimates.csv"
+ },
+ {
+  "path": "results/generality_tests/reb_r1/r1d_A_120b_estimates.csv",
+  "stage_path": "analysis/reb_r1/r1d_A_120b_estimates.csv"
+ },
+ {
+  "path": "results/generality_tests/reb_r1/r1d_A_estimates.csv",
+  "stage_path": "analysis/reb_r1/r1d_A_estimates.csv"
+ },
+ {
+  "path": "results/generality_tests/reb_r1/r1d_a3.tsv",
+  "stage_path": "analysis/reb_r1/r1d_a3.tsv"
+ },
+ {
+  "path": "code/generality_tests/reb_r1r2_B/derive_B.py",
+  "stage_path": "analysis/reb_r1r2_B/derive_B.py"
+ },
+ {
+  "path": "code/generality_tests/reb_r1r2_B/derive_B_final.py",
+  "stage_path": "analysis/reb_r1r2_B/derive_B_final.py"
+ },
+ {
+  "path": "code/generality_tests/reb_r1r2_B/derive_B_r1d.py",
+  "stage_path": "analysis/reb_r1r2_B/derive_B_r1d.py"
+ },
+ {
+  "path": "code/generality_tests/reb_r1r2_B/derive_B_r1d_120b.py",
+  "stage_path": "analysis/reb_r1r2_B/derive_B_r1d_120b.py"
+ },
+ {
+  "path": "results/generality_tests/reb_r1r2_B/r1_B.json",
+  "stage_path": "analysis/reb_r1r2_B/r1_B.json"
+ },
+ {
+  "path": "results/generality_tests/reb_r1r2_B/r1_B_v2.json",
+  "stage_path": "analysis/reb_r1r2_B/r1_B_v2.json"
+ },
+ {
+  "path": "results/generality_tests/reb_r1r2_B/r1d_B.json",
+  "stage_path": "analysis/reb_r1r2_B/r1d_B.json"
+ },
+ {
+  "path": "results/generality_tests/reb_r1r2_B/r1d_B_120b.json",
+  "stage_path": "analysis/reb_r1r2_B/r1d_B_120b.json"
+ },
+ {
+  "path": "results/generality_tests/reb_r1r2_B/r1d_B_120b_estimates.csv",
+  "stage_path": "analysis/reb_r1r2_B/r1d_B_120b_estimates.csv"
+ },
+ {
+  "path": "results/generality_tests/reb_r1r2_B/r1d_B_estimates.csv",
+  "stage_path": "analysis/reb_r1r2_B/r1d_B_estimates.csv"
+ },
+ {
+  "path": "results/generality_tests/reb_r1r2_B/estimates_B.csv",
+  "stage_path": "analysis/reb_r1r2_B/estimates_B.csv"
+ },
+ {
+  "path": "results/generality_tests/reb_r1r2_B/estimates_B_final.csv",
+  "stage_path": "analysis/reb_r1r2_B/estimates_B_final.csv"
+ },
+ {
+  "path": "code/generality_tests/reb_s8/open/build_s552.py",
+  "stage_path": "analysis/reb_s8/open/build_s552.py"
+ },
+ {
+  "path": "code/generality_tests/reb_s8/open/s552_twoturn_runner.py",
+  "stage_path": "analysis/reb_s8/open/s552_twoturn_runner.py"
+ },
+ {
+  "path": "tasks/generality_tests/reb_s8/open/tasks/s552_smoke.jsonl",
+  "stage_path": "analysis/reb_s8/open/tasks/s552_smoke.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_s8/open/tasks/s552_t1.jsonl",
+  "stage_path": "analysis/reb_s8/open/tasks/s552_t1.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_s8/open/deriv_A/fixed_tasks_120b.jsonl",
+  "stage_path": "analysis/reb_s8/open/deriv_A/fixed_tasks_120b.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_s8/open/deriv_A/fixed_tasks_20b.jsonl",
+  "stage_path": "analysis/reb_s8/open/deriv_A/fixed_tasks_20b.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_s8/open/deriv_A/fixed_tasks_anchor.jsonl",
+  "stage_path": "analysis/reb_s8/open/deriv_A/fixed_tasks_anchor.jsonl"
+ },
+ {
+  "path": "tasks/generality_tests/reb_s8/open/deriv_A/open_tasks.jsonl",
+  "stage_path": "analysis/reb_s8/open/deriv_A/open_tasks.jsonl"
+ },
+ {
+  "path": "code/generality_tests/reb_s8/open/deriv_A/derive_A.py",
+  "stage_path": "analysis/reb_s8/open/deriv_A/derive_A.py"
+ },
+ {
+  "path": "results/generality_tests/reb_s8/open/deriv_A/estimates_A.csv",
+  "stage_path": "analysis/reb_s8/open/deriv_A/estimates_A.csv"
+ },
+ {
+  "path": "code/generality_tests/reb_s8/open/deriv_B/derive_B.py",
+  "stage_path": "analysis/reb_s8/open/deriv_B/derive_B.py"
+ },
+ {
+  "path": "results/generality_tests/reb_s8/open/deriv_B/estimates_B.csv",
+  "stage_path": "analysis/reb_s8/open/deriv_B/estimates_B.csv"
+ },
+ {
+  "path": "code/generality_tests/reb_s5/impl_A/derive_s5_A.py",
+  "stage_path": "analysis/reb_s5/impl_A/derive_s5_A.py"
+ },
+ {
+  "path": "code/generality_tests/reb_s5/impl_A/q3_module.py",
+  "stage_path": "analysis/reb_s5/impl_A/q3_module.py"
+ },
+ {
+  "path": "code/generality_tests/reb_s5/impl_A/q5_module.py",
+  "stage_path": "analysis/reb_s5/impl_A/q5_module.py"
+ },
+ {
+  "path": "code/generality_tests/reb_s5/impl_A/validate_s5_A.py",
+  "stage_path": "analysis/reb_s5/impl_A/validate_s5_A.py"
+ },
+ {
+  "path": "code/generality_tests/reb_s5/impl_A/write_report.py",
+  "stage_path": "analysis/reb_s5/impl_A/write_report.py"
+ },
+ {
+  "path": "results/generality_tests/reb_s5/impl_A/s5_A.json",
+  "stage_path": "analysis/reb_s5/impl_A/s5_A.json"
+ },
+ {
+  "path": "results/generality_tests/reb_s5/impl_A/s5_A.csv",
+  "stage_path": "analysis/reb_s5/impl_A/s5_A.csv"
+ },
+ {
+  "path": "results/generality_tests/reb_s5/impl_A/q3_evidence.json",
+  "stage_path": "analysis/reb_s5/impl_A/q3_evidence.json"
+ },
+ {
+  "path": "results/generality_tests/reb_s5/impl_A/q5_evidence.json",
+  "stage_path": "analysis/reb_s5/impl_A/q5_evidence.json"
+ },
+ {
+  "path": "code/generality_tests/reb_s5/impl_B/q5.py",
+  "stage_path": "analysis/reb_s5/impl_B/q5.py"
+ },
+ {
+  "path": "code/generality_tests/reb_s5/impl_B/run_analysis.py",
+  "stage_path": "analysis/reb_s5/impl_B/run_analysis.py"
+ },
+ {
+  "path": "code/generality_tests/reb_s5/impl_B/verify_analysis.py",
+  "stage_path": "analysis/reb_s5/impl_B/verify_analysis.py"
+ },
+ {
+  "path": "code/generality_tests/reb_s5/impl_B/write_report.py",
+  "stage_path": "analysis/reb_s5/impl_B/write_report.py"
+ },
+ {
+  "path": "results/generality_tests/reb_s5/impl_B/s5_B.json",
+  "stage_path": "analysis/reb_s5/impl_B/s5_B.json"
+ },
+ {
+  "path": "results/generality_tests/reb_s5/impl_B/s5_B.csv",
+  "stage_path": "analysis/reb_s5/impl_B/s5_B.csv"
+ },
+ {
+  "path": "results/generality_tests/reb_s5/impl_B/q5_result.json",
+  "stage_path": "analysis/reb_s5/impl_B/q5_result.json"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/tasks/r2A.jsonl",
+  "stage_path": "analysis/reb_r2/tasks/r2A.jsonl"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/tasks/r2B.jsonl",
+  "stage_path": "analysis/reb_r2/tasks/r2B.jsonl"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/tasks/r2B_amend1.jsonl",
+  "stage_path": "analysis/reb_r2/tasks/r2B_amend1.jsonl"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/tasks/r2B_rem_qwen.jsonl",
+  "stage_path": "analysis/reb_r2/tasks/r2B_rem_qwen.jsonl"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/tasks/r2B_rem_qwen2.jsonl",
+  "stage_path": "analysis/reb_r2/tasks/r2B_rem_qwen2.jsonl"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/tasks/r2C_20b.jsonl",
+  "stage_path": "analysis/reb_r2/tasks/r2C_20b.jsonl"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/tasks/r2C_20b_EC.jsonl",
+  "stage_path": "analysis/reb_r2/tasks/r2C_20b_EC.jsonl"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/tasks/r2C_olmo.jsonl",
+  "stage_path": "analysis/reb_r2/tasks/r2C_olmo.jsonl"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/smoke/r2smoke_120b_A.jsonl",
+  "stage_path": "analysis/reb_r2/smoke/r2smoke_120b_A.jsonl"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/smoke/r2smoke_120b_B.jsonl",
+  "stage_path": "analysis/reb_r2/smoke/r2smoke_120b_B.jsonl"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/smoke/r2smoke_120b_BO.jsonl",
+  "stage_path": "analysis/reb_r2/smoke/r2smoke_120b_BO.jsonl"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/smoke/r2smoke_20b_A.jsonl",
+  "stage_path": "analysis/reb_r2/smoke/r2smoke_20b_A.jsonl"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/smoke/r2smoke_20b_B.jsonl",
+  "stage_path": "analysis/reb_r2/smoke/r2smoke_20b_B.jsonl"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/smoke/r2smoke_20b_BO.jsonl",
+  "stage_path": "analysis/reb_r2/smoke/r2smoke_20b_BO.jsonl"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/smoke/r2smoke_20b_C.jsonl",
+  "stage_path": "analysis/reb_r2/smoke/r2smoke_20b_C.jsonl"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/smoke/r2smoke_olmo_C.jsonl",
+  "stage_path": "analysis/reb_r2/smoke/r2smoke_olmo_C.jsonl"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/smoke/r2smoke_qwen_A.jsonl",
+  "stage_path": "analysis/reb_r2/smoke/r2smoke_qwen_A.jsonl"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/smoke/r2smoke_qwen_B.jsonl",
+  "stage_path": "analysis/reb_r2/smoke/r2smoke_qwen_B.jsonl"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_r2/smoke/r2smoke_qwen_BO.jsonl",
+  "stage_path": "analysis/reb_r2/smoke/r2smoke_qwen_BO.jsonl"
+ },
+ {
+  "path": "code/baseline_tests/reb_r2/build_r2.py",
+  "stage_path": "analysis/reb_r2/build_r2.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_r2/derive_r2.py",
+  "stage_path": "analysis/reb_r2/derive_r2.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_r2/derive_r2_final.py",
+  "stage_path": "analysis/reb_r2/derive_r2_final.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_r2/filter_r2_amend1.py",
+  "stage_path": "analysis/reb_r2/filter_r2_amend1.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_r2/grade_r2.py",
+  "stage_path": "analysis/reb_r2/grade_r2.py"
+ },
+ {
+  "path": "results/baseline_tests/reb_r2/final_A2/r2_A.json",
+  "stage_path": "analysis/reb_r2/final_A2/r2_A.json"
+ },
+ {
+  "path": "results/baseline_tests/reb_r2/final_A2/r2_B.json",
+  "stage_path": "analysis/reb_r2/final_A2/r2_B.json"
+ },
+ {
+  "path": "results/baseline_tests/reb_r2/final_A2/r2_C.json",
+  "stage_path": "analysis/reb_r2/final_A2/r2_C.json"
+ },
+ {
+  "path": "results/baseline_tests/reb_r2/final_A2/r2_all.csv",
+  "stage_path": "analysis/reb_r2/final_A2/r2_all.csv"
+ },
+ {
+  "path": "results/baseline_tests/reb_r1r2_B/r2_B_final.json",
+  "stage_path": "analysis/reb_r1r2_B/r2_B_final.json"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/build_tasks.py",
+  "stage_path": "analysis/reb_s6/pb/build_tasks.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/mapping.py",
+  "stage_path": "analysis/reb_s6/pb/mapping.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/frozen_split.py",
+  "stage_path": "analysis/reb_s6/pb/frozen_split.py"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_s6/pb/tasks.jsonl",
+  "stage_path": "analysis/reb_s6/pb/tasks.jsonl"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/published/methods.py",
+  "stage_path": "analysis/reb_s6/pb/published/methods.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/derive_A/a00_verify.py",
+  "stage_path": "analysis/reb_s6/pb/derive_A/a00_verify.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/derive_A/a01_gate.py",
+  "stage_path": "analysis/reb_s6/pb/derive_A/a01_gate.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/derive_A/a01_r3.py",
+  "stage_path": "analysis/reb_s6/pb/derive_A/a01_r3.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/derive_A/a02_grade.py",
+  "stage_path": "analysis/reb_s6/pb/derive_A/a02_grade.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/derive_A/a03_derive.py",
+  "stage_path": "analysis/reb_s6/pb/derive_A/a03_derive.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/derive_A/autil.py",
+  "stage_path": "analysis/reb_s6/pb/derive_A/autil.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/derive_A/boot.py",
+  "stage_path": "analysis/reb_s6/pb/derive_A/boot.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/derive_A/derive_lib.py",
+  "stage_path": "analysis/reb_s6/pb/derive_A/derive_lib.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/derive_A/frozen_load.py",
+  "stage_path": "analysis/reb_s6/pb/derive_A/frozen_load.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/derive_A/mygrade.py",
+  "stage_path": "analysis/reb_s6/pb/derive_A/mygrade.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/derive_A/mymap.py",
+  "stage_path": "analysis/reb_s6/pb/derive_A/mymap.py"
+ },
+ {
+  "path": "results/baseline_tests/reb_s6/pb/derive_A/pb_A.json",
+  "stage_path": "analysis/reb_s6/pb/derive_A/pb_A.json"
+ },
+ {
+  "path": "results/baseline_tests/reb_s6/pb/derive_A/pb_A.csv",
+  "stage_path": "analysis/reb_s6/pb/derive_A/pb_A.csv"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/derive_B/code/b_agree.py",
+  "stage_path": "analysis/reb_s6/pb/derive_B/code/b_agree.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/derive_B/code/b_checks.py",
+  "stage_path": "analysis/reb_s6/pb/derive_B/code/b_checks.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/derive_B/code/b_common.py",
+  "stage_path": "analysis/reb_s6/pb/derive_B/code/b_common.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/derive_B/code/b_derive.py",
+  "stage_path": "analysis/reb_s6/pb/derive_B/code/b_derive.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/derive_B/code/b_gate.py",
+  "stage_path": "analysis/reb_s6/pb/derive_B/code/b_gate.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/derive_B/code/b_map.py",
+  "stage_path": "analysis/reb_s6/pb/derive_B/code/b_map.py"
+ },
+ {
+  "path": "results/baseline_tests/reb_s6/pb/derive_B/pb_B.json",
+  "stage_path": "analysis/reb_s6/pb/derive_B/pb_B.json"
+ },
+ {
+  "path": "results/baseline_tests/reb_s6/pb/derive_B/pb_B.csv",
+  "stage_path": "analysis/reb_s6/pb/derive_B/pb_B.csv"
+ },
+ {
+  "path": "code/baseline_tests/reb_s8/xfam/derive_partA_A/derive_A.py",
+  "stage_path": "analysis/reb_s8/xfam/derive_partA_A/derive_A.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s8/xfam/derive_partA_A/test_pacc_r12.py",
+  "stage_path": "analysis/reb_s8/xfam/derive_partA_A/test_pacc_r12.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s8/xfam/derive_partA_A/test_r2_ratios.py",
+  "stage_path": "analysis/reb_s8/xfam/derive_partA_A/test_r2_ratios.py"
+ },
+ {
+  "path": "results/baseline_tests/reb_s8/xfam/derive_partA_A/partA_A.csv",
+  "stage_path": "analysis/reb_s8/xfam/derive_partA_A/partA_A.csv"
+ },
+ {
+  "path": "code/baseline_tests/reb_s8/xfam/derive_partA_B/derive_partA_B.py",
+  "stage_path": "analysis/reb_s8/xfam/derive_partA_B/derive_partA_B.py"
+ },
+ {
+  "path": "results/baseline_tests/reb_s8/xfam/derive_partA_B/partA_B.csv",
+  "stage_path": "analysis/reb_s8/xfam/derive_partA_B/partA_B.csv"
+ },
+ {
+  "path": "tasks/baseline_tests/reb_s8/xfam/tasks/xfam_A.jsonl",
+  "stage_path": "analysis/reb_s8/xfam/tasks/xfam_A.jsonl"
+ },
+ {
+  "path": "tasks/closed_model_tests/reb_r3/tasks.jsonl",
+  "stage_path": "analysis/reb_r3/tasks.jsonl"
+ },
+ {
+  "path": "results/closed_model_tests/reb_r3/r3.json",
+  "stage_path": "analysis/reb_r3/r3.json"
+ },
+ {
+  "path": "results/closed_model_tests/reb_r3_B/r3_B.json",
+  "stage_path": "analysis/reb_r3_B/r3_B.json"
+ },
+ {
+  "path": "results/closed_model_tests/reb_r3_compliant/compliant_only.json",
+  "stage_path": "analysis/reb_r3_compliant/compliant_only.json"
+ },
+ {
+  "path": "tasks/closed_model_tests/reb_r3_haiku_medium/tasks.jsonl",
+  "stage_path": "analysis/reb_r3_haiku_medium/tasks.jsonl"
+ },
+ {
+  "path": "results/closed_model_tests/reb_r3_haiku_medium/r3.json",
+  "stage_path": "analysis/reb_r3_haiku_medium/r3.json"
+ },
+ {
+  "path": "tasks/closed_model_tests/reb_r3_haiku_xhigh/tasks.jsonl",
+  "stage_path": "analysis/reb_r3_haiku_xhigh/tasks.jsonl"
+ },
+ {
+  "path": "results/closed_model_tests/reb_r3_haiku_xhigh/r3.json",
+  "stage_path": "analysis/reb_r3_haiku_xhigh/r3.json"
+ },
+ {
+  "path": "tasks/closed_model_tests/reb_r3_opus/tasks.jsonl",
+  "stage_path": "analysis/reb_r3_opus/tasks.jsonl"
+ },
+ {
+  "path": "results/closed_model_tests/reb_r3_opus/r3.json",
+  "stage_path": "analysis/reb_r3_opus/r3.json"
+ },
+ {
+  "path": "tasks/closed_model_tests/reb_r3_opus_medium/tasks.jsonl",
+  "stage_path": "analysis/reb_r3_opus_medium/tasks.jsonl"
+ },
+ {
+  "path": "results/closed_model_tests/reb_r3_opus_medium/r3.json",
+  "stage_path": "analysis/reb_r3_opus_medium/r3.json"
+ },
+ {
+  "path": "tasks/closed_model_tests/reb_r3_opus_xhigh/tasks.jsonl",
+  "stage_path": "analysis/reb_r3_opus_xhigh/tasks.jsonl"
+ },
+ {
+  "path": "results/closed_model_tests/reb_r3_opus_xhigh/r3.json",
+  "stage_path": "analysis/reb_r3_opus_xhigh/r3.json"
+ },
+ {
+  "path": "tasks/closed_model_tests/reb_r3_sonnet/tasks.jsonl",
+  "stage_path": "analysis/reb_r3_sonnet/tasks.jsonl"
+ },
+ {
+  "path": "results/closed_model_tests/reb_r3_sonnet/r3.json",
+  "stage_path": "analysis/reb_r3_sonnet/r3.json"
+ },
+ {
+  "path": "tasks/closed_model_tests/reb_r3_sonnet_xhigh/tasks.jsonl",
+  "stage_path": "analysis/reb_r3_sonnet_xhigh/tasks.jsonl"
+ },
+ {
+  "path": "results/closed_model_tests/reb_r3_sonnet_xhigh/r3.json",
+  "stage_path": "analysis/reb_r3_sonnet_xhigh/r3.json"
+ },
+ {
+  "path": "code/closed_model_tests/reb_r3/build_r3.py",
+  "stage_path": "analysis/reb_r3/build_r3.py"
+ },
+ {
+  "path": "code/closed_model_tests/reb_r3/grade_r3.py",
+  "stage_path": "analysis/reb_r3/grade_r3.py"
+ },
+ {
+  "path": "code/closed_model_tests/reb_r3/derive_r3.py",
+  "stage_path": "analysis/reb_r3/derive_r3.py"
+ },
+ {
+  "path": "code/closed_model_tests/reb_r3_opus/derive_full.py",
+  "stage_path": "analysis/reb_r3_opus/derive_full.py"
+ },
+ {
+  "path": "code/closed_model_tests/reb_r3_opus/grade_full.py",
+  "stage_path": "analysis/reb_r3_opus/grade_full.py"
+ },
+ {
+  "path": "code/closed_model_tests/reb_r3_sonnet/derive_full.py",
+  "stage_path": "analysis/reb_r3_sonnet/derive_full.py"
+ },
+ {
+  "path": "code/closed_model_tests/reb_r3_sonnet/grade_full.py",
+  "stage_path": "analysis/reb_r3_sonnet/grade_full.py"
+ },
+ {
+  "path": "code/closed_model_tests/reb_r3_B/analyze_r3_B.py",
+  "stage_path": "analysis/reb_r3_B/analyze_r3_B.py"
+ },
+ {
+  "path": "code/closed_model_tests/reb_r3_compliant/compliant_only.py",
+  "stage_path": "analysis/reb_r3_compliant/compliant_only.py"
+ },
+ {
+  "path": "code/closed_model_tests/reb_r3_effort_tools/derive.py",
+  "stage_path": "analysis/reb_r3_effort_tools/derive.py"
+ },
+ {
+  "path": "code/closed_model_tests/reb_r3_effort_tools/effort_table.py",
+  "stage_path": "analysis/reb_r3_effort_tools/effort_table.py"
+ },
+ {
+  "path": "code/closed_model_tests/reb_s5/r4w/build_r4w.py",
+  "stage_path": "analysis/reb_s5/r4w/build_r4w.py"
+ },
+ {
+  "path": "code/closed_model_tests/reb_s5/r4l/build_r4l.py",
+  "stage_path": "analysis/reb_s5/r4l/build_r4l.py"
+ },
+ {
+  "path": "code/closed_model_tests/reb_s5/r4l/common_closed.py",
+  "stage_path": "analysis/reb_s5/r4l/common_closed.py"
+ },
+ {
+  "path": "code/closed_model_tests/reb_s5/closed_A/derive_closed_A.py",
+  "stage_path": "analysis/reb_s5/closed_A/derive_closed_A.py"
+ },
+ {
+  "path": "code/closed_model_tests/reb_s5/closed_B/derive_closed_b.py",
+  "stage_path": "analysis/reb_s5/closed_B/derive_closed_b.py"
+ },
+ {
+  "path": "results/closed_model_tests/reb_r3_effort.json",
+  "stage_path": "analysis/reb_r3_effort.json"
+ },
+ {
+  "path": "results/closed_model_tests/reb_r3_effort.csv",
+  "stage_path": "analysis/reb_r3_effort.csv"
+ },
+ {
+  "path": "tasks/closed_model_tests/reb_s5/r4w/tasks.jsonl",
+  "stage_path": "analysis/reb_s5/r4w/tasks.jsonl"
+ },
+ {
+  "path": "results/closed_model_tests/reb_s5/r4w/prompt_token_summary.json",
+  "stage_path": "analysis/reb_s5/r4w/prompt_token_summary.json"
+ },
+ {
+  "path": "tasks/closed_model_tests/reb_s5/r4l/tasks.jsonl",
+  "stage_path": "analysis/reb_s5/r4l/tasks.jsonl"
+ },
+ {
+  "path": "results/closed_model_tests/reb_s5/r4l/prompt_token_summary.json",
+  "stage_path": "analysis/reb_s5/r4l/prompt_token_summary.json"
+ },
+ {
+  "path": "results/closed_model_tests/reb_s5/r4l/item_layouts.json",
+  "stage_path": "analysis/reb_s5/r4l/item_layouts.json"
+ },
+ {
+  "path": "results/closed_model_tests/reb_s5/closed_A/closed_A.json",
+  "stage_path": "analysis/reb_s5/closed_A/closed_A.json"
+ },
+ {
+  "path": "results/closed_model_tests/reb_s5/closed_A/closed_A.csv",
+  "stage_path": "analysis/reb_s5/closed_A/closed_A.csv"
+ },
+ {
+  "path": "results/closed_model_tests/reb_s5/closed_B/closed_B.json",
+  "stage_path": "analysis/reb_s5/closed_B/closed_B.json"
+ },
+ {
+  "path": "results/closed_model_tests/reb_s5/closed_B/closed_B.csv",
+  "stage_path": "analysis/reb_s5/closed_B/closed_B.csv"
+ },
+ {
+  "path": "tasks/crossed_test/reb_s6/xf/tasks/tasks_120b.jsonl",
+  "stage_path": "analysis/reb_s6/xf/tasks/tasks_120b.jsonl"
+ },
+ {
+  "path": "tasks/crossed_test/reb_s6/xf/tasks/tasks_20b.jsonl",
+  "stage_path": "analysis/reb_s6/xf/tasks/tasks_20b.jsonl"
+ },
+ {
+  "path": "tasks/crossed_test/reb_s6/xf/tasks/tasks_anchor.jsonl",
+  "stage_path": "analysis/reb_s6/xf/tasks/tasks_anchor.jsonl"
+ },
+ {
+  "path": "tasks/crossed_test/reb_s6/xf/frozen/source_47_inputs.jsonl",
+  "stage_path": "analysis/reb_s6/xf/frozen/source_47_inputs.jsonl"
+ },
+ {
+  "path": "code/crossed_test/reb_s6/xf/build_s532_xf.py",
+  "stage_path": "analysis/reb_s6/xf/build_s532_xf.py"
+ },
+ {
+  "path": "code/crossed_test/reb_s6/xf/derive_A/derive_A.py",
+  "stage_path": "analysis/reb_s6/xf/derive_A/derive_A.py"
+ },
+ {
+  "path": "code/crossed_test/reb_s6/xf/derive_A/check_A.py",
+  "stage_path": "analysis/reb_s6/xf/derive_A/check_A.py"
+ },
+ {
+  "path": "code/crossed_test/reb_s6/xf/derive_B/derive_B.py",
+  "stage_path": "analysis/reb_s6/xf/derive_B/derive_B.py"
+ },
+ {
+  "path": "code/crossed_test/reb_s6/xf/derive_B/regression_B.py",
+  "stage_path": "analysis/reb_s6/xf/derive_B/regression_B.py"
+ },
+ {
+  "path": "code/crossed_test/reb_s6/xf/derive_B/verify_B.py",
+  "stage_path": "analysis/reb_s6/xf/derive_B/verify_B.py"
+ },
+ {
+  "path": "results/crossed_test/reb_s6/xf/derive_A/xf_A.json",
+  "stage_path": "analysis/reb_s6/xf/derive_A/xf_A.json"
+ },
+ {
+  "path": "results/crossed_test/reb_s6/xf/derive_A/xf_A.csv",
+  "stage_path": "analysis/reb_s6/xf/derive_A/xf_A.csv"
+ },
+ {
+  "path": "results/crossed_test/reb_s6/xf/derive_A/article_levels_A.csv",
+  "stage_path": "analysis/reb_s6/xf/derive_A/article_levels_A.csv"
+ },
+ {
+  "path": "results/crossed_test/reb_s6/xf/derive_B/xf_B.json",
+  "stage_path": "analysis/reb_s6/xf/derive_B/xf_B.json"
+ },
+ {
+  "path": "results/crossed_test/reb_s6/xf/derive_B/xf_B.csv",
+  "stage_path": "analysis/reb_s6/xf/derive_B/xf_B.csv"
+ },
+ {
+  "path": "results/crossed_test/reb_s6/xf/derive_B/article_level_B.csv",
+  "stage_path": "analysis/reb_s6/xf/derive_B/article_level_B.csv"
+ },
+ {
+  "path": "results/crossed_test/reb_s6/xf/derive_B/answer_classes_B.csv",
+  "stage_path": "analysis/reb_s6/xf/derive_B/answer_classes_B.csv"
+ },
+ {
+  "path": "code/trace_analysis/reb_tr/trace_features.py",
+  "stage_path": "analysis/reb_tr/trace_features.py"
+ },
+ {
+  "path": "code/trace_analysis/reb_tr_B/trace_features.py",
+  "stage_path": "analysis/reb_tr_B/trace_features.py"
+ },
+ {
+  "path": "results/trace_analysis/reb_tr/tr_A2.json",
+  "stage_path": "analysis/reb_tr/tr_A2.json"
+ },
+ {
+  "path": "results/trace_analysis/reb_tr_B/tr_B.json",
+  "stage_path": "analysis/reb_tr_B/tr_B.json"
+ },
+ {
+  "path": "results/trace_analysis/reb_tr_B/compact_report.json",
+  "stage_path": "analysis/reb_tr_B/compact_report.json"
+ },
+ {
+  "path": "results/trace_analysis/reb_tr_B/segments.json",
+  "stage_path": "analysis/reb_tr_B/segments.json"
+ },
+ {
+  "path": "tasks/trace_analysis/reb_tr_B/raw/p3/tasks/p3_120b_a.jsonl",
+  "stage_path": "analysis/reb_tr_B/raw/p3/tasks/p3_120b_a.jsonl"
+ },
+ {
+  "path": "tasks/trace_analysis/reb_tr_B/raw/p3/tasks/p3_120b_b.jsonl",
+  "stage_path": "analysis/reb_tr_B/raw/p3/tasks/p3_120b_b.jsonl"
+ },
+ {
+  "path": "tasks/trace_analysis/reb_tr_B/raw/p3/tasks/p3_20b_a.jsonl",
+  "stage_path": "analysis/reb_tr_B/raw/p3/tasks/p3_20b_a.jsonl"
+ },
+ {
+  "path": "tasks/trace_analysis/reb_tr_B/raw/p3/tasks/p3_20b_b.jsonl",
+  "stage_path": "analysis/reb_tr_B/raw/p3/tasks/p3_20b_b.jsonl"
+ },
+ {
+  "path": "tasks/trace_analysis/reb_tr_B/raw/p3/tasks/p3_anchor_a.jsonl",
+  "stage_path": "analysis/reb_tr_B/raw/p3/tasks/p3_anchor_a.jsonl"
+ },
+ {
+  "path": "tasks/trace_analysis/reb_tr_B/raw/p3/tasks/p3_anchor_b.jsonl",
+  "stage_path": "analysis/reb_tr_B/raw/p3/tasks/p3_anchor_b.jsonl"
+ },
+ {
+  "path": "tasks/trace_analysis/reb_tr_B/raw/p3b/tasks/p3b_120b_a.jsonl",
+  "stage_path": "analysis/reb_tr_B/raw/p3b/tasks/p3b_120b_a.jsonl"
+ },
+ {
+  "path": "tasks/trace_analysis/reb_tr_B/raw/p3b/tasks/p3b_120b_b.jsonl",
+  "stage_path": "analysis/reb_tr_B/raw/p3b/tasks/p3b_120b_b.jsonl"
+ },
+ {
+  "path": "tasks/trace_analysis/reb_tr_B/raw/p3b/tasks/p3b_20b_a.jsonl",
+  "stage_path": "analysis/reb_tr_B/raw/p3b/tasks/p3b_20b_a.jsonl"
+ },
+ {
+  "path": "tasks/trace_analysis/reb_tr_B/raw/p3b/tasks/p3b_20b_b.jsonl",
+  "stage_path": "analysis/reb_tr_B/raw/p3b/tasks/p3b_20b_b.jsonl"
+ },
+ {
+  "path": "tasks/trace_analysis/reb_tr_B/raw/p3b/tasks/p3b_anchor_a.jsonl",
+  "stage_path": "analysis/reb_tr_B/raw/p3b/tasks/p3b_anchor_a.jsonl"
+ },
+ {
+  "path": "tasks/trace_analysis/reb_tr_B/raw/p3b/tasks/p3b_anchor_b.jsonl",
+  "stage_path": "analysis/reb_tr_B/raw/p3b/tasks/p3b_anchor_b.jsonl"
+ },
+ {
+  "path": "tasks/trace_analysis/reb_tr_B/raw/study3/tasks_legN_final.jsonl",
+  "stage_path": "analysis/reb_tr_B/raw/study3/tasks_legN_final.jsonl"
+ },
+ {
+  "path": "code/trace_analysis/reb_s8/probe/derive_A/m3.py",
+  "stage_path": "analysis/reb_s8/probe/derive_A/m3.py"
+ },
+ {
+  "path": "code/trace_analysis/reb_s8/probe/derive_B/m3.py",
+  "stage_path": "analysis/reb_s8/probe/derive_B/m3.py"
+ },
+ {
+  "path": "results/trace_analysis/reb_s8/probe/derive_A/probe_A_m3.csv",
+  "stage_path": "analysis/reb_s8/probe/derive_A/probe_A_m3.csv"
+ },
+ {
+  "path": "results/trace_analysis/reb_s8/probe/derive_B/probe_B.csv",
+  "stage_path": "analysis/reb_s8/probe/derive_B/probe_B.csv"
+ },
+ {
+  "path": "code/trace_intervention/reb_ti/build_ti.py",
+  "stage_path": "analysis/reb_ti/build_ti.py"
+ },
+ {
+  "path": "code/trace_intervention/reb_ti/derive_ti.py",
+  "stage_path": "analysis/reb_ti/derive_ti.py"
+ },
+ {
+  "path": "code/trace_intervention/reb_ti/derive_ti_h1.py",
+  "stage_path": "analysis/reb_ti/derive_ti_h1.py"
+ },
+ {
+  "path": "code/trace_intervention/reb_ti/derive_ti_h4.py",
+  "stage_path": "analysis/reb_ti/derive_ti_h4.py"
+ },
+ {
+  "path": "code/trace_intervention/reb_ti/derive_ti_h5.py",
+  "stage_path": "analysis/reb_ti/derive_ti_h5.py"
+ },
+ {
+  "path": "code/trace_intervention/reb_ti/ti_runner.py",
+  "stage_path": "analysis/reb_ti/ti_runner.py"
+ },
+ {
+  "path": "code/trace_intervention/reb_ti_B/derive_ti_B.py",
+  "stage_path": "analysis/reb_ti_B/derive_ti_B.py"
+ },
+ {
+  "path": "code/trace_intervention/reb_ti_B/finalize_ti_B.py",
+  "stage_path": "analysis/reb_ti_B/finalize_ti_B.py"
+ },
+ {
+  "path": "tasks/trace_intervention/reb_ti/tasks/tasks_ti_120b.jsonl",
+  "stage_path": "analysis/reb_ti/tasks/tasks_ti_120b.jsonl"
+ },
+ {
+  "path": "tasks/trace_intervention/reb_ti/tasks/tasks_ti_120b_smoke.jsonl",
+  "stage_path": "analysis/reb_ti/tasks/tasks_ti_120b_smoke.jsonl"
+ },
+ {
+  "path": "tasks/trace_intervention/reb_ti/tasks/tasks_ti_20b.jsonl",
+  "stage_path": "analysis/reb_ti/tasks/tasks_ti_20b.jsonl"
+ },
+ {
+  "path": "tasks/trace_intervention/reb_ti/tasks/tasks_ti_20b_smoke.jsonl",
+  "stage_path": "analysis/reb_ti/tasks/tasks_ti_20b_smoke.jsonl"
+ },
+ {
+  "path": "tasks/trace_intervention/reb_ti/tasks/tasks_ti_anchor.jsonl",
+  "stage_path": "analysis/reb_ti/tasks/tasks_ti_anchor.jsonl"
+ },
+ {
+  "path": "tasks/trace_intervention/reb_ti/tasks/tasks_ti_anchor_smoke.jsonl",
+  "stage_path": "analysis/reb_ti/tasks/tasks_ti_anchor_smoke.jsonl"
+ },
+ {
+  "path": "results/trace_intervention/reb_ti/ti_A_120b_h5.json",
+  "stage_path": "analysis/reb_ti/ti_A_120b_h5.json"
+ },
+ {
+  "path": "results/trace_intervention/reb_ti/ti_A_20b_h5.json",
+  "stage_path": "analysis/reb_ti/ti_A_20b_h5.json"
+ },
+ {
+  "path": "results/trace_intervention/reb_ti/ti_A_anchor_h5.json",
+  "stage_path": "analysis/reb_ti/ti_A_anchor_h5.json"
+ },
+ {
+  "path": "results/trace_intervention/reb_ti_B/ti_B_120b.json",
+  "stage_path": "analysis/reb_ti_B/ti_B_120b.json"
+ },
+ {
+  "path": "results/trace_intervention/reb_ti_B/ti_B_20b.json",
+  "stage_path": "analysis/reb_ti_B/ti_B_20b.json"
+ },
+ {
+  "path": "results/trace_intervention/reb_ti_B/ti_B_anchor.json",
+  "stage_path": "analysis/reb_ti_B/ti_B_anchor.json"
+ },
+ {
+  "path": "results/trace_intervention/reb_ti_B/estimates_B_120b.csv",
+  "stage_path": "analysis/reb_ti_B/estimates_B_120b.csv"
+ },
+ {
+  "path": "results/trace_intervention/reb_ti_B/estimates_B_20b.csv",
+  "stage_path": "analysis/reb_ti_B/estimates_B_20b.csv"
+ },
+ {
+  "path": "results/trace_intervention/reb_ti_B/estimates_B_all.csv",
+  "stage_path": "analysis/reb_ti_B/estimates_B_all.csv"
+ },
+ {
+  "path": "results/trace_intervention/reb_ti_B/estimates_B_anchor.csv",
+  "stage_path": "analysis/reb_ti_B/estimates_B_anchor.csv"
+ },
+ {
+  "path": "code/known_answer/reb_s5/r4k/v2/build_s521.py",
+  "stage_path": "analysis/reb_s5/r4k/v2/build_s521.py"
+ },
+ {
+  "path": "tasks/known_answer/reb_s5/r4k/v2/tasks_120b.jsonl",
+  "stage_path": "analysis/reb_s5/r4k/v2/tasks_120b.jsonl"
+ },
+ {
+  "path": "tasks/known_answer/reb_s5/r4k/v2/tasks_20b.jsonl",
+  "stage_path": "analysis/reb_s5/r4k/v2/tasks_20b.jsonl"
+ },
+ {
+  "path": "tasks/known_answer/reb_s5/r4k/v2/tasks_anchor.jsonl",
+  "stage_path": "analysis/reb_s5/r4k/v2/tasks_anchor.jsonl"
+ },
+ {
+  "path": "tasks/known_answer/reb_s5/r4k/v2/items_2doc.jsonl",
+  "stage_path": "analysis/reb_s5/r4k/v2/items_2doc.jsonl"
+ },
+ {
+  "path": "tasks/known_answer/reb_s5/r4k/v2/items_3doc.jsonl",
+  "stage_path": "analysis/reb_s5/r4k/v2/items_3doc.jsonl"
+ },
+ {
+  "path": "code/known_answer/reb_s5/r4k/v2/derive_A/check_r4k_A.py",
+  "stage_path": "analysis/reb_s5/r4k/v2/derive_A/check_r4k_A.py"
+ },
+ {
+  "path": "code/known_answer/reb_s5/r4k/v2/derive_A/derive_r4k_A.py",
+  "stage_path": "analysis/reb_s5/r4k/v2/derive_A/derive_r4k_A.py"
+ },
+ {
+  "path": "code/known_answer/reb_s5/r4k/v2/derive_A/write_report_A.py",
+  "stage_path": "analysis/reb_s5/r4k/v2/derive_A/write_report_A.py"
+ },
+ {
+  "path": "results/known_answer/reb_s5/r4k/v2/derive_A/r4k_A.json",
+  "stage_path": "analysis/reb_s5/r4k/v2/derive_A/r4k_A.json"
+ },
+ {
+  "path": "results/known_answer/reb_s5/r4k/v2/derive_A/r4k_A.csv",
+  "stage_path": "analysis/reb_s5/r4k/v2/derive_A/r4k_A.csv"
+ },
+ {
+  "path": "code/known_answer/reb_s5/r4k/v2/derive_B/derive_r4k_B.py",
+  "stage_path": "analysis/reb_s5/r4k/v2/derive_B/derive_r4k_B.py"
+ },
+ {
+  "path": "code/known_answer/reb_s5/r4k/v2/derive_B/gate_regression_B.py",
+  "stage_path": "analysis/reb_s5/r4k/v2/derive_B/gate_regression_B.py"
+ },
+ {
+  "path": "results/known_answer/reb_s5/r4k/v2/derive_B/r4k_B.json",
+  "stage_path": "analysis/reb_s5/r4k/v2/derive_B/r4k_B.json"
+ },
+ {
+  "path": "results/known_answer/reb_s5/r4k/v2/derive_B/r4k_B.csv",
+  "stage_path": "analysis/reb_s5/r4k/v2/derive_B/r4k_B.csv"
+ },
+ {
+  "path": "code/repeated_value_tests/reb_s6/kb/build_s530_kb.py",
+  "stage_path": "analysis/reb_s6/kb/build_s530_kb.py"
+ },
+ {
+  "path": "tasks/repeated_value_tests/reb_s6/kb/tasks_120b.jsonl",
+  "stage_path": "analysis/reb_s6/kb/tasks_120b.jsonl"
+ },
+ {
+  "path": "tasks/repeated_value_tests/reb_s6/kb/tasks_20b.jsonl",
+  "stage_path": "analysis/reb_s6/kb/tasks_20b.jsonl"
+ },
+ {
+  "path": "tasks/repeated_value_tests/reb_s6/kb/tasks_anchor.jsonl",
+  "stage_path": "analysis/reb_s6/kb/tasks_anchor.jsonl"
+ },
+ {
+  "path": "tasks/repeated_value_tests/reb_s6/kb/items_2doc.jsonl",
+  "stage_path": "analysis/reb_s6/kb/items_2doc.jsonl"
+ },
+ {
+  "path": "tasks/repeated_value_tests/reb_s6/kb/items_3doc_r.jsonl",
+  "stage_path": "analysis/reb_s6/kb/items_3doc_r.jsonl"
+ },
+ {
+  "path": "tasks/repeated_value_tests/reb_s6/kb/items_3doc_w.jsonl",
+  "stage_path": "analysis/reb_s6/kb/items_3doc_w.jsonl"
+ },
+ {
+  "path": "code/repeated_value_tests/reb_s6/kb/derive_A/derive_kb_A.py",
+  "stage_path": "analysis/reb_s6/kb/derive_A/derive_kb_A.py"
+ },
+ {
+  "path": "code/repeated_value_tests/reb_s6/kb/derive_B/derive_kb_B.py",
+  "stage_path": "analysis/reb_s6/kb/derive_B/derive_kb_B.py"
+ },
+ {
+  "path": "code/repeated_value_tests/reb_s6/kb/derive_B/s530_analysis_B.py",
+  "stage_path": "analysis/reb_s6/kb/derive_B/s530_analysis_B.py"
+ },
+ {
+  "path": "results/repeated_value_tests/reb_s6/kb/derive_A/kb_A.json",
+  "stage_path": "analysis/reb_s6/kb/derive_A/kb_A.json"
+ },
+ {
+  "path": "results/repeated_value_tests/reb_s6/kb/derive_A/kb_A.csv",
+  "stage_path": "analysis/reb_s6/kb/derive_A/kb_A.csv"
+ },
+ {
+  "path": "results/repeated_value_tests/reb_s6/kb/derive_A/mix_curve_A.csv",
+  "stage_path": "analysis/reb_s6/kb/derive_A/mix_curve_A.csv"
+ },
+ {
+  "path": "results/repeated_value_tests/reb_s6/kb/derive_B/kb_B.json",
+  "stage_path": "analysis/reb_s6/kb/derive_B/kb_B.json"
+ },
+ {
+  "path": "results/repeated_value_tests/reb_s6/kb/derive_B/kb_B.csv",
+  "stage_path": "analysis/reb_s6/kb/derive_B/kb_B.csv"
+ },
+ {
+  "path": "results/repeated_value_tests/reb_s6/kb/derive_B/mix_curve_B.csv",
+  "stage_path": "analysis/reb_s6/kb/derive_B/mix_curve_B.csv"
+ },
+ {
+  "path": "tasks/check_step/reb_s8/xfam/tasks/xfam_calib_EC.jsonl",
+  "stage_path": "analysis/reb_s8/xfam/tasks/xfam_calib_EC.jsonl"
+ },
+ {
+  "path": "tasks/check_step/reb_s8/xfam/tasks/xfam_calib_U.jsonl",
+  "stage_path": "analysis/reb_s8/xfam/tasks/xfam_calib_U.jsonl"
+ },
+ {
+  "path": "tasks/check_step/reb_s8/xfam/tasks/xfam_calib_all.jsonl",
+  "stage_path": "analysis/reb_s8/xfam/tasks/xfam_calib_all.jsonl"
+ },
+ {
+  "path": "tasks/check_step/reb_s8/xfam/tasks/xfam_held_ET3.jsonl",
+  "stage_path": "analysis/reb_s8/xfam/tasks/xfam_held_ET3.jsonl"
+ },
+ {
+  "path": "tasks/check_step/reb_s8/xfam/tasks/xfam_held_U.jsonl",
+  "stage_path": "analysis/reb_s8/xfam/tasks/xfam_held_U.jsonl"
+ },
+ {
+  "path": "tasks/check_step/reb_s8/xfam/tasks/xfam_held_all.jsonl",
+  "stage_path": "analysis/reb_s8/xfam/tasks/xfam_held_all.jsonl"
+ },
+ {
+  "path": "tasks/check_step/reb_s8/xfam/tasks/xfam_smoke_A.jsonl",
+  "stage_path": "analysis/reb_s8/xfam/tasks/xfam_smoke_A.jsonl"
+ },
+ {
+  "path": "tasks/check_step/reb_s8/xfam/tasks/xfam_smoke_B.jsonl",
+  "stage_path": "analysis/reb_s8/xfam/tasks/xfam_smoke_B.jsonl"
+ },
+ {
+  "path": "tasks/check_step/reb_s8/xfam/tasks/splits.json",
+  "stage_path": "analysis/reb_s8/xfam/tasks/splits.json"
+ },
+ {
+  "path": "code/check_step/reb_s8/xfam/tasks/build_xfam.py",
+  "stage_path": "analysis/reb_s8/xfam/tasks/build_xfam.py"
+ },
+ {
+  "path": "code/check_step/reb_s8/xfam/grade_xfam.py",
+  "stage_path": "analysis/reb_s8/xfam/grade_xfam.py"
+ },
+ {
+  "path": "code/check_step/reb_s8/xfam/msa_grading_v2.py",
+  "stage_path": "analysis/reb_s8/xfam/msa_grading_v2.py"
+ },
+ {
+  "path": "code/check_step/reb_s8/xfam/predict_xfam.py",
+  "stage_path": "analysis/reb_s8/xfam/predict_xfam.py"
+ },
+ {
+  "path": "code/check_step/reb_s8/xfam/derive_partB_A/derive_partB_A.py",
+  "stage_path": "analysis/reb_s8/xfam/derive_partB_A/derive_partB_A.py"
+ },
+ {
+  "path": "results/check_step/reb_s8/xfam/derive_partB_A/partB_A.csv",
+  "stage_path": "analysis/reb_s8/xfam/derive_partB_A/partB_A.csv"
+ },
+ {
+  "path": "results/check_step/reb_s8/xfam/derive_partB_A/partB_A_olmo.csv",
+  "stage_path": "analysis/reb_s8/xfam/derive_partB_A/partB_A_olmo.csv"
+ },
+ {
+  "path": "code/check_step/reb_s8/xfam/derive_partB_B/derive_B.py",
+  "stage_path": "analysis/reb_s8/xfam/derive_partB_B/derive_B.py"
+ },
+ {
+  "path": "results/check_step/reb_s8/xfam/derive_partB_B/partB_B.csv",
+  "stage_path": "analysis/reb_s8/xfam/derive_partB_B/partB_B.csv"
+ },
+ {
+  "path": "results/check_step/reb_s8/xfam/derive_partB_B/partB_B_olmo.csv",
+  "stage_path": "analysis/reb_s8/xfam/derive_partB_B/partB_B_olmo.csv"
+ },
+ {
+  "path": "results/held_out_test/reb_s8/xfam/prediction.json",
+  "stage_path": "analysis/reb_s8/xfam/prediction.json"
+ },
+ {
+  "path": "results/held_out_test/reb_s8/xfam/prediction_olmo.json",
+  "stage_path": "analysis/reb_s8/xfam/prediction_olmo.json"
+ },
+ {
+  "path": "results/held_out_test/reb_s8/xfam/prediction.json.sha256",
+  "stage_path": "analysis/reb_s8/xfam/prediction.json.sha256"
+ },
+ {
+  "path": "results/held_out_test/reb_s8/xfam/prediction_olmo.json.sha256",
+  "stage_path": "analysis/reb_s8/xfam/prediction_olmo.json.sha256"
+ },
+ {
+  "path": "code/rescoring/reb_s7/regrade_A/regrade_A.py",
+  "stage_path": "analysis/reb_s7/regrade_A/regrade_A.py"
+ },
+ {
+  "path": "code/rescoring/reb_s7/regrade_A/regrade_A2.py",
+  "stage_path": "analysis/reb_s7/regrade_A/regrade_A2.py"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_A/cells_A.csv",
+  "stage_path": "analysis/reb_s7/regrade_A/cells_A.csv"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_A/cells_A2.csv",
+  "stage_path": "analysis/reb_s7/regrade_A/cells_A2.csv"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_A/class_moves_A.csv",
+  "stage_path": "analysis/reb_s7/regrade_A/class_moves_A.csv"
+ },
+ {
+  "path": "code/rescoring/reb_s7/regrade_B/blib.py",
+  "stage_path": "analysis/reb_s7/regrade_B/blib.py"
+ },
+ {
+  "path": "code/rescoring/reb_s7/regrade_B/kb_derive_B.py",
+  "stage_path": "analysis/reb_s7/regrade_B/kb_derive_B.py"
+ },
+ {
+  "path": "code/rescoring/reb_s7/regrade_B/kb_s530_B.py",
+  "stage_path": "analysis/reb_s7/regrade_B/kb_s530_B.py"
+ },
+ {
+  "path": "code/rescoring/reb_s7/regrade_B/mk_cells.py",
+  "stage_path": "analysis/reb_s7/regrade_B/mk_cells.py"
+ },
+ {
+  "path": "code/rescoring/reb_s7/regrade_B/t_moves.py",
+  "stage_path": "analysis/reb_s7/regrade_B/t_moves.py"
+ },
+ {
+  "path": "code/rescoring/reb_s7/regrade_B/t_moves2.py",
+  "stage_path": "analysis/reb_s7/regrade_B/t_moves2.py"
+ },
+ {
+  "path": "code/rescoring/reb_s7/regrade_B/t_r2b.py",
+  "stage_path": "analysis/reb_s7/regrade_B/t_r2b.py"
+ },
+ {
+  "path": "code/rescoring/reb_s7/regrade_B/t_r4k.py",
+  "stage_path": "analysis/reb_s7/regrade_B/t_r4k.py"
+ },
+ {
+  "path": "code/rescoring/reb_s7/regrade_B/t_s530.py",
+  "stage_path": "analysis/reb_s7/regrade_B/t_s530.py"
+ },
+ {
+  "path": "code/rescoring/reb_s7/regrade_B/t_study2.py",
+  "stage_path": "analysis/reb_s7/regrade_B/t_study2.py"
+ },
+ {
+  "path": "code/rescoring/reb_s7/regrade_B/t_transfer.py",
+  "stage_path": "analysis/reb_s7/regrade_B/t_transfer.py"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/cells_B.csv",
+  "stage_path": "analysis/reb_s7/regrade_B/cells_B.csv"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/class_moves_B.csv",
+  "stage_path": "analysis/reb_s7/regrade_B/class_moves_B.csv"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/s530_mix_stored.csv",
+  "stage_path": "analysis/reb_s7/regrade_B/s530_mix_stored.csv"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/s530_mix_x3.csv",
+  "stage_path": "analysis/reb_s7/regrade_B/s530_mix_x3.csv"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/moves_stage1.json",
+  "stage_path": "analysis/reb_s7/regrade_B/moves_stage1.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/moves_stage2.json",
+  "stage_path": "analysis/reb_s7/regrade_B/moves_stage2.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/r2r2a_stored.json",
+  "stage_path": "analysis/reb_s7/regrade_B/r2r2a_stored.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/r2r2a_x3.json",
+  "stage_path": "analysis/reb_s7/regrade_B/r2r2a_x3.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/r2r2b_stored.json",
+  "stage_path": "analysis/reb_s7/regrade_B/r2r2b_stored.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/r2r2b_x3.json",
+  "stage_path": "analysis/reb_s7/regrade_B/r2r2b_x3.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/r2r2c_stored.json",
+  "stage_path": "analysis/reb_s7/regrade_B/r2r2c_stored.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/r2r2c_x3.json",
+  "stage_path": "analysis/reb_s7/regrade_B/r2r2c_x3.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/r4k_estimands_stored.json",
+  "stage_path": "analysis/reb_s7/regrade_B/r4k_estimands_stored.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/r4k_estimands_x3.json",
+  "stage_path": "analysis/reb_s7/regrade_B/r4k_estimands_x3.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/r4k_graded_stored.json",
+  "stage_path": "analysis/reb_s7/regrade_B/r4k_graded_stored.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/r4k_graded_x3.json",
+  "stage_path": "analysis/reb_s7/regrade_B/r4k_graded_x3.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/repro_fails_B.json",
+  "stage_path": "analysis/reb_s7/regrade_B/repro_fails_B.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/s530_audit_stored.json",
+  "stage_path": "analysis/reb_s7/regrade_B/s530_audit_stored.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/s530_audit_x3.json",
+  "stage_path": "analysis/reb_s7/regrade_B/s530_audit_x3.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/s530_estimands_stored.json",
+  "stage_path": "analysis/reb_s7/regrade_B/s530_estimands_stored.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/s530_estimands_x3.json",
+  "stage_path": "analysis/reb_s7/regrade_B/s530_estimands_x3.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/study2_stored.json",
+  "stage_path": "analysis/reb_s7/regrade_B/study2_stored.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/study2_x3.json",
+  "stage_path": "analysis/reb_s7/regrade_B/study2_x3.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/regrade_B/transfer_B.json",
+  "stage_path": "analysis/reb_s7/regrade_B/transfer_B.json"
+ },
+ {
+  "path": "results/rescoring/reb_s7/owner_printed_precision_moves.csv",
+  "stage_path": "analysis/reb_s7/owner_printed_precision_moves.csv"
+ },
+ {
+  "path": "code/label_free/reb_label_free/threshold.py",
+  "stage_path": "analysis/reb_label_free/threshold.py"
+ },
+ {
+  "path": "results/label_free/reb_label_free/threshold.json",
+  "stage_path": "analysis/reb_label_free/threshold.json"
+ },
+ {
+  "path": "code/shared/arbn3/arbn_match_frozen.py",
+  "stage_path": "analysis/arbn3/arbn_match_frozen.py"
+ },
+ {
+  "path": "code/shared/arbn3/build_qd.py",
+  "stage_path": "analysis/arbn3/build_qd.py"
+ },
+ {
+  "path": "code/shared/arbn3/orderable.py",
+  "stage_path": "analysis/arbn3/orderable.py"
+ },
+ {
+  "path": "code/shared/arbn2_frozen/build_tasks.py",
+  "stage_path": "analysis/arbn2_frozen/build_tasks.py"
+ },
+ {
+  "path": "code/shared/arbn2_frozen/checks.py",
+  "stage_path": "analysis/arbn2_frozen/checks.py"
+ },
+ {
+  "path": "code/shared/arbn2_frozen/prefilter.py",
+  "stage_path": "analysis/arbn2_frozen/prefilter.py"
+ },
+ {
+  "path": "code/shared/arbn2_frozen/render_v4.py",
+  "stage_path": "analysis/arbn2_frozen/render_v4.py"
+ },
+ {
+  "path": "code/shared/arbn2_frozen/select.py",
+  "stage_path": "analysis/arbn2_frozen/select.py"
+ },
+ {
+  "path": "code/shared/arbn2_frozen/test_build_tasks.py",
+  "stage_path": "analysis/arbn2_frozen/test_build_tasks.py"
+ },
+ {
+  "path": "code/shared/arbn2_frozen/test_select.py",
+  "stage_path": "analysis/arbn2_frozen/test_select.py"
+ },
+ {
+  "path": "code/shared/arbn2_frozen/tests.py",
+  "stage_path": "analysis/arbn2_frozen/tests.py"
+ },
+ {
+  "path": "code/shared/arbn2_frozen/tests_v4.py",
+  "stage_path": "analysis/arbn2_frozen/tests_v4.py"
+ },
+ {
+  "path": "tasks/shared/arbn3/wikicontra_main_two.jsonl",
+  "stage_path": "analysis/arbn3/wikicontra_main_two.jsonl"
+ },
+ {
+  "path": "tasks/shared/arbn3/wikicontra_raw.csv",
+  "stage_path": "analysis/arbn3/wikicontra_raw.csv"
+ },
+ {
+  "path": "code/shared/p3/derive_A/derive_p3_A.py",
+  "stage_path": "analysis/p3/derive_A/derive_p3_A.py"
+ },
+ {
+  "path": "code/shared/p3/derive_B/derive_p3_B.py",
+  "stage_path": "analysis/p3/derive_B/derive_p3_B.py"
+ },
+ {
+  "path": "figures/compute_survival.py",
+  "stage_path": "analysis/v48/figs/compute_survival.py"
+ },
+ {
+  "path": "figures/export_heat_article.py",
+  "stage_path": "analysis/v48/figs/export_heat_article.py"
+ },
+ {
+  "path": "figures/export_heat_model_instr.py",
+  "stage_path": "analysis/v48/figs/export_heat_model_instr.py"
+ },
+ {
+  "path": "figures/export_ladder.py",
+  "stage_path": "analysis/v48/figs/export_ladder.py"
+ },
+ {
+  "path": "figures/export_p2_forest.py",
+  "stage_path": "analysis/v48/figs/export_p2_forest.py"
+ },
+ {
+  "path": "figures/export_reasoning_split.py",
+  "stage_path": "analysis/v48/figs/export_reasoning_split.py"
+ },
+ {
+  "path": "figures/export_stoprule.py",
+  "stage_path": "analysis/v48/figs/export_stoprule.py"
+ },
+ {
+  "path": "figures/export_survival_grid.py",
+  "stage_path": "analysis/v48/figs/export_survival_grid.py"
+ },
+ {
+  "path": "figures/export_teaser_survival.py",
+  "stage_path": "analysis/v48/figs/export_teaser_survival.py"
+ },
+ {
+  "path": "figures/export_verdict_grid.py",
+  "stage_path": "analysis/v48/figs/export_verdict_grid.py"
+ },
+ {
+  "path": "figures/fig_decision_curve.tex",
+  "stage_path": "analysis/v48/figs/fig_decision_curve.tex"
+ },
+ {
+  "path": "figures/fig_heat_article.tex",
+  "stage_path": "analysis/v48/figs/fig_heat_article.tex"
+ },
+ {
+  "path": "figures/fig_heat_model_instr.tex",
+  "stage_path": "analysis/v48/figs/fig_heat_model_instr.tex"
+ },
+ {
+  "path": "figures/fig_ladder.tex",
+  "stage_path": "analysis/v48/figs/fig_ladder.tex"
+ },
+ {
+  "path": "figures/fig_mult_B1.tex",
+  "stage_path": "analysis/v48/figs/fig_mult_B1.tex"
+ },
+ {
+  "path": "figures/fig_p2_forest.tex",
+  "stage_path": "analysis/v48/figs/fig_p2_forest.tex"
+ },
+ {
+  "path": "figures/fig_p2_forest_R.tex",
+  "stage_path": "analysis/v48/figs/fig_p2_forest_R.tex"
+ },
+ {
+  "path": "figures/fig_p2_forest_slot.tex",
+  "stage_path": "analysis/v48/figs/fig_p2_forest_slot.tex"
+ },
+ {
+  "path": "figures/fig_p3_factorial.tex",
+  "stage_path": "analysis/v48/figs/fig_p3_factorial.tex"
+ },
+ {
+  "path": "figures/fig_p3_placeholder.tex",
+  "stage_path": "analysis/v48/figs/fig_p3_placeholder.tex"
+ },
+ {
+  "path": "figures/fig_p3_slot.tex",
+  "stage_path": "analysis/v48/figs/fig_p3_slot.tex"
+ },
+ {
+  "path": "figures/fig_premium.tex",
+  "stage_path": "analysis/v48/figs/fig_premium.tex"
+ },
+ {
+  "path": "figures/fig_reasoning_split.tex",
+  "stage_path": "analysis/v48/figs/fig_reasoning_split.tex"
+ },
+ {
+  "path": "figures/fig_reasoning_split_wiki.tex",
+  "stage_path": "analysis/v48/figs/fig_reasoning_split_wiki.tex"
+ },
+ {
+  "path": "figures/fig_rulemap.tex",
+  "stage_path": "analysis/v48/figs/fig_rulemap.tex"
+ },
+ {
+  "path": "figures/fig_stoprule.tex",
+  "stage_path": "analysis/v48/figs/fig_stoprule.tex"
+ },
+ {
+  "path": "figures/fig_survival_grid.tex",
+  "stage_path": "analysis/v48/figs/fig_survival_grid.tex"
+ },
+ {
+  "path": "figures/fig_survival_grid_app.tex",
+  "stage_path": "analysis/v48/figs/fig_survival_grid_app.tex"
+ },
+ {
+  "path": "figures/fig_teaser_knownanswer.png",
+  "stage_path": "analysis/v48/figs/fig_teaser_knownanswer.png"
+ },
+ {
+  "path": "figures/fig_teaser_survival.tex",
+  "stage_path": "analysis/v48/figs/fig_teaser_survival.tex"
+ },
+ {
+  "path": "figures/fig_verdict_grid.tex",
+  "stage_path": "analysis/v48/figs/fig_verdict_grid.tex"
+ },
+ {
+  "path": "figures/manifest.csv",
+  "stage_path": "analysis/v48/figs/manifest.csv"
+ },
+ {
+  "path": "figures/paperstyle.tex",
+  "stage_path": "analysis/v48/figs/paperstyle.tex"
+ },
+ {
+  "path": "figures/style_v37.tex",
+  "stage_path": "analysis/v48/figs/style_v37.tex"
+ },
+ {
+  "path": "figures/data/decision_curve.csv",
+  "stage_path": "analysis/v48/figs/data/decision_curve.csv"
+ },
+ {
+  "path": "figures/data/forest_Olmo37BThink_C.csv",
+  "stage_path": "analysis/v48/figs/data/forest_Olmo37BThink_C.csv"
+ },
+ {
+  "path": "figures/data/forest_Olmo37BThink_R.csv",
+  "stage_path": "analysis/v48/figs/data/forest_Olmo37BThink_R.csv"
+ },
+ {
+  "path": "figures/data/forest_Qwen3827BINT4_C.csv",
+  "stage_path": "analysis/v48/figs/data/forest_Qwen3827BINT4_C.csv"
+ },
+ {
+  "path": "figures/data/forest_Qwen3827BINT4_R.csv",
+  "stage_path": "analysis/v48/figs/data/forest_Qwen3827BINT4_R.csv"
+ },
+ {
+  "path": "figures/data/forest_gptoss120b_C.csv",
+  "stage_path": "analysis/v48/figs/data/forest_gptoss120b_C.csv"
+ },
+ {
+  "path": "figures/data/forest_gptoss120b_R.csv",
+  "stage_path": "analysis/v48/figs/data/forest_gptoss120b_R.csv"
+ },
+ {
+  "path": "figures/data/forest_gptoss20b_C.csv",
+  "stage_path": "analysis/v48/figs/data/forest_gptoss20b_C.csv"
+ },
+ {
+  "path": "figures/data/forest_gptoss20b_R.csv",
+  "stage_path": "analysis/v48/figs/data/forest_gptoss20b_R.csv"
+ },
+ {
+  "path": "figures/data/heat_article.csv",
+  "stage_path": "analysis/v48/figs/data/heat_article.csv"
+ },
+ {
+  "path": "figures/data/heat_article_titles.csv",
+  "stage_path": "analysis/v48/figs/data/heat_article_titles.csv"
+ },
+ {
+  "path": "figures/data/heat_constructed.csv",
+  "stage_path": "analysis/v48/figs/data/heat_constructed.csv"
+ },
+ {
+  "path": "figures/data/heat_model_instr.csv",
+  "stage_path": "analysis/v48/figs/data/heat_model_instr.csv"
+ },
+ {
+  "path": "figures/data/heat_wikipedia.csv",
+  "stage_path": "analysis/v48/figs/data/heat_wikipedia.csv"
+ },
+ {
+  "path": "figures/data/ladder.csv",
+  "stage_path": "analysis/v48/figs/data/ladder.csv"
+ },
+ {
+  "path": "figures/data/mult_B1.csv",
+  "stage_path": "analysis/v48/figs/data/mult_B1.csv"
+ },
+ {
+  "path": "figures/data/p2_forest.csv",
+  "stage_path": "analysis/v48/figs/data/p2_forest.csv"
+ },
+ {
+  "path": "figures/data/p3_factorial.csv",
+  "stage_path": "analysis/v48/figs/data/p3_factorial.csv"
+ },
+ {
+  "path": "figures/data/reasoning_split.csv",
+  "stage_path": "analysis/v48/figs/data/reasoning_split.csv"
+ },
+ {
+  "path": "figures/data/stoprule.csv",
+  "stage_path": "analysis/v48/figs/data/stoprule.csv"
+ },
+ {
+  "path": "figures/data/survival_grid.csv",
+  "stage_path": "analysis/v48/figs/data/survival_grid.csv"
+ },
+ {
+  "path": "figures/data/teaser_survival.csv",
+  "stage_path": "analysis/v48/figs/data/teaser_survival.csv"
+ },
+ {
+  "path": "figures/data/verdict_grid.csv",
+  "stage_path": "analysis/v48/figs/data/verdict_grid.csv"
+ },
+ {
+  "path": "figures/data/verdict_wide.csv",
+  "stage_path": "analysis/v48/figs/data/verdict_wide.csv"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/bd.py",
+  "stage_path": "analysis/arbn3/deriv_A/bd.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/cz.py",
+  "stage_path": "analysis/arbn3/deriv_A/cz.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/derive.py",
+  "stage_path": "analysis/arbn3/deriv_A/derive.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/fl.py",
+  "stage_path": "analysis/arbn3/deriv_A/fl.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/gen_syn.py",
+  "stage_path": "analysis/arbn3/deriv_A/gen_syn.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/hf.py",
+  "stage_path": "analysis/arbn3/deriv_A/hf.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/id.py",
+  "stage_path": "analysis/arbn3/deriv_A/id.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/js.py",
+  "stage_path": "analysis/arbn3/deriv_A/js.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/l5.py",
+  "stage_path": "analysis/arbn3/deriv_A/l5.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/ln.py",
+  "stage_path": "analysis/arbn3/deriv_A/ln.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/lq.py",
+  "stage_path": "analysis/arbn3/deriv_A/lq.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/ls.py",
+  "stage_path": "analysis/arbn3/deriv_A/ls.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/mc.py",
+  "stage_path": "analysis/arbn3/deriv_A/mc.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/md_legn.py",
+  "stage_path": "analysis/arbn3/deriv_A/md_legn.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/md_lq.py",
+  "stage_path": "analysis/arbn3/deriv_A/md_lq.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/md_ls.py",
+  "stage_path": "analysis/arbn3/deriv_A/md_ls.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/md_qd.py",
+  "stage_path": "analysis/arbn3/deriv_A/md_qd.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/mh.py",
+  "stage_path": "analysis/arbn3/deriv_A/mh.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/mk.py",
+  "stage_path": "analysis/arbn3/deriv_A/mk.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/ml.py",
+  "stage_path": "analysis/arbn3/deriv_A/ml.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/mq.py",
+  "stage_path": "analysis/arbn3/deriv_A/mq.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/ms.py",
+  "stage_path": "analysis/arbn3/deriv_A/ms.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/mx.py",
+  "stage_path": "analysis/arbn3/deriv_A/mx.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/mz.py",
+  "stage_path": "analysis/arbn3/deriv_A/mz.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/pn.py",
+  "stage_path": "analysis/arbn3/deriv_A/pn.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/qd.py",
+  "stage_path": "analysis/arbn3/deriv_A/qd.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/qz.py",
+  "stage_path": "analysis/arbn3/deriv_A/qz.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/r2.py",
+  "stage_path": "analysis/arbn3/deriv_A/r2.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/rio.py",
+  "stage_path": "analysis/arbn3/deriv_A/rio.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/rl.py",
+  "stage_path": "analysis/arbn3/deriv_A/rl.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/sw.py",
+  "stage_path": "analysis/arbn3/deriv_A/sw.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/sz.py",
+  "stage_path": "analysis/arbn3/deriv_A/sz.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/test_e2e.py",
+  "stage_path": "analysis/arbn3/deriv_A/test_e2e.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/test_qd_arm.py",
+  "stage_path": "analysis/arbn3/deriv_A/test_qd_arm.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/test_u.py",
+  "stage_path": "analysis/arbn3/deriv_A/test_u.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/test_v.py",
+  "stage_path": "analysis/arbn3/deriv_A/test_v.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/tx.py",
+  "stage_path": "analysis/arbn3/deriv_A/tx.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/u.py",
+  "stage_path": "analysis/arbn3/deriv_A/u.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_A/vf.py",
+  "stage_path": "analysis/arbn3/deriv_A/vf.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/c23.py",
+  "stage_path": "analysis/arbn3/deriv_B/c23.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/const.py",
+  "stage_path": "analysis/arbn3/deriv_B/const.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/derive.py",
+  "stage_path": "analysis/arbn3/deriv_B/derive.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/emit_curve.py",
+  "stage_path": "analysis/arbn3/deriv_B/emit_curve.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/emit_desc.py",
+  "stage_path": "analysis/arbn3/deriv_B/emit_desc.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/emit_legn.py",
+  "stage_path": "analysis/arbn3/deriv_B/emit_legn.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/emit_legn2.py",
+  "stage_path": "analysis/arbn3/deriv_B/emit_legn2.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/emit_legn3.py",
+  "stage_path": "analysis/arbn3/deriv_B/emit_legn3.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/emit_nb_c23.py",
+  "stage_path": "analysis/arbn3/deriv_B/emit_nb_c23.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/emit_sworld.py",
+  "stage_path": "analysis/arbn3/deriv_B/emit_sworld.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/eng_all.py",
+  "stage_path": "analysis/arbn3/deriv_B/eng_all.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/eng_legn.py",
+  "stage_path": "analysis/arbn3/deriv_B/eng_legn.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/fals.py",
+  "stage_path": "analysis/arbn3/deriv_B/fals.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/hf.py",
+  "stage_path": "analysis/arbn3/deriv_B/hf.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/hyp_legn.py",
+  "stage_path": "analysis/arbn3/deriv_B/hyp_legn.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/jbuild.py",
+  "stage_path": "analysis/arbn3/deriv_B/jbuild.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/k10.py",
+  "stage_path": "analysis/arbn3/deriv_B/k10.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/legn_core.py",
+  "stage_path": "analysis/arbn3/deriv_B/legn_core.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/legn_hyp.py",
+  "stage_path": "analysis/arbn3/deriv_B/legn_hyp.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/legq.py",
+  "stage_path": "analysis/arbn3/deriv_B/legq.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/legq_block.py",
+  "stage_path": "analysis/arbn3/deriv_B/legq_block.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/legq_commit.py",
+  "stage_path": "analysis/arbn3/deriv_B/legq_commit.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/legq_full.py",
+  "stage_path": "analysis/arbn3/deriv_B/legq_full.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/legq_h6.py",
+  "stage_path": "analysis/arbn3/deriv_B/legq_h6.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/legq_run.py",
+  "stage_path": "analysis/arbn3/deriv_B/legq_run.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/legs.py",
+  "stage_path": "analysis/arbn3/deriv_B/legs.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/legs_core.py",
+  "stage_path": "analysis/arbn3/deriv_B/legs_core.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/legs_cost.py",
+  "stage_path": "analysis/arbn3/deriv_B/legs_cost.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/legs_full.py",
+  "stage_path": "analysis/arbn3/deriv_B/legs_full.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/legs_run.py",
+  "stage_path": "analysis/arbn3/deriv_B/legs_run.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/legs_s5.py",
+  "stage_path": "analysis/arbn3/deriv_B/legs_s5.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/make_synth.py",
+  "stage_path": "analysis/arbn3/deriv_B/make_synth.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/mod_io.py",
+  "stage_path": "analysis/arbn3/deriv_B/mod_io.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/model_legn.py",
+  "stage_path": "analysis/arbn3/deriv_B/model_legn.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/out.py",
+  "stage_path": "analysis/arbn3/deriv_B/out.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/panel.py",
+  "stage_path": "analysis/arbn3/deriv_B/panel.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/parse.py",
+  "stage_path": "analysis/arbn3/deriv_B/parse.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/qd.py",
+  "stage_path": "analysis/arbn3/deriv_B/qd.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/qd_desc.py",
+  "stage_path": "analysis/arbn3/deriv_B/qd_desc.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/qd_full.py",
+  "stage_path": "analysis/arbn3/deriv_B/qd_full.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/qd_rule.py",
+  "stage_path": "analysis/arbn3/deriv_B/qd_rule.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/qd_run.py",
+  "stage_path": "analysis/arbn3/deriv_B/qd_run.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/rows.py",
+  "stage_path": "analysis/arbn3/deriv_B/rows.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/runA.py",
+  "stage_path": "analysis/arbn3/deriv_B/runA.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/runB.py",
+  "stage_path": "analysis/arbn3/deriv_B/runB.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/s0.py",
+  "stage_path": "analysis/arbn3/deriv_B/s0.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/stats.py",
+  "stage_path": "analysis/arbn3/deriv_B/stats.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/test_e2e.py",
+  "stage_path": "analysis/arbn3/deriv_B/test_e2e.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/test_parse.py",
+  "stage_path": "analysis/arbn3/deriv_B/test_parse.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/test_toys.py",
+  "stage_path": "analysis/arbn3/deriv_B/test_toys.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/verdicts.py",
+  "stage_path": "analysis/arbn3/deriv_B/verdicts.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/wgrade.py",
+  "stage_path": "analysis/arbn3/deriv_B/wgrade.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/wmodel.py",
+  "stage_path": "analysis/arbn3/deriv_B/wmodel.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/wmodel2.py",
+  "stage_path": "analysis/arbn3/deriv_B/wmodel2.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/wmodel3.py",
+  "stage_path": "analysis/arbn3/deriv_B/wmodel3.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/wmodel4.py",
+  "stage_path": "analysis/arbn3/deriv_B/wmodel4.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/wmodel5.py",
+  "stage_path": "analysis/arbn3/deriv_B/wmodel5.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/wmodel6.py",
+  "stage_path": "analysis/arbn3/deriv_B/wmodel6.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/wmodel7.py",
+  "stage_path": "analysis/arbn3/deriv_B/wmodel7.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/wmodel8.py",
+  "stage_path": "analysis/arbn3/deriv_B/wmodel8.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/wmodel8a.py",
+  "stage_path": "analysis/arbn3/deriv_B/wmodel8a.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/wmodel8b.py",
+  "stage_path": "analysis/arbn3/deriv_B/wmodel8b.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/wmodel8c.py",
+  "stage_path": "analysis/arbn3/deriv_B/wmodel8c.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/wnull.py",
+  "stage_path": "analysis/arbn3/deriv_B/wnull.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/wpanel.py",
+  "stage_path": "analysis/arbn3/deriv_B/wpanel.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/wpanel2.py",
+  "stage_path": "analysis/arbn3/deriv_B/wpanel2.py"
+ },
+ {
+  "path": "code/shared/arbn3/deriv_B/wpanel3.py",
+  "stage_path": "analysis/arbn3/deriv_B/wpanel3.py"
+ },
+ {
+  "path": "code/shared/arbq/test/clean_hf1.py",
+  "stage_path": "analysis/arbq/test/clean_hf1.py"
+ },
+ {
+  "path": "code/shared/arbq/test/clean_hf2.py",
+  "stage_path": "analysis/arbq/test/clean_hf2.py"
+ },
+ {
+  "path": "code/shared/arbq/test/desc_table.py",
+  "stage_path": "analysis/arbq/test/desc_table.py"
+ },
+ {
+  "path": "code/shared/arbq/test/render_test.py",
+  "stage_path": "analysis/arbq/test/render_test.py"
+ },
+ {
+  "path": "code/shared/arbq/dev_readout/arbq_grade.py",
+  "stage_path": "analysis/arbq/dev_readout/arbq_grade.py"
+ },
+ {
+  "path": "code/shared/arbq/tasks/render_arbq_dev.py",
+  "stage_path": "analysis/arbq/tasks/render_arbq_dev.py"
+ },
+ {
+  "path": "code/shared/arbq2/x3_normalize.py",
+  "stage_path": "analysis/arbq2/x3_normalize.py"
+ },
+ {
+  "path": "code/shared/arbn3/build_tasks_v418.py",
+  "stage_path": "analysis/arbn3/build_tasks_v418.py"
+ },
+ {
+  "path": "code/shared/arbn3/build_tasks_v418_fb.py",
+  "stage_path": "analysis/arbn3/build_tasks_v418_fb.py"
+ },
+ {
+  "path": "code/shared/arbn3/pilot_exclusions.py",
+  "stage_path": "analysis/arbn3/pilot_exclusions.py"
+ },
+ {
+  "path": "code/shared/reb_s5/closed_B/verify_closed_b.py",
+  "stage_path": "analysis/reb_s5/closed_B/verify_closed_b.py"
+ },
+ {
+  "path": "code/shared/reb_s6/pb/r3_selection.py",
+  "stage_path": "analysis/reb_s6/pb/r3_selection.py"
+ },
+ {
+  "path": "code/derive_p3b.py",
+  "stage_path": "analysis/p3b/derive_p3b.py"
+ },
+ {
+  "path": "tasks/factorial_tasks/p3_120b_b.jsonl",
+  "stage_path": "analysis/p3/tasks/p3_120b_b.jsonl"
+ },
+ {
+  "path": "tasks/factorial_tasks/p3_120b_a.jsonl",
+  "stage_path": "analysis/p3/tasks/p3_120b_a.jsonl"
+ },
+ {
+  "path": "tasks/factorial_tasks/p3_anchor_a.jsonl",
+  "stage_path": "analysis/p3/tasks/p3_anchor_a.jsonl"
+ },
+ {
+  "path": "tasks/factorial_tasks/p3_20b_b.jsonl",
+  "stage_path": "analysis/p3/tasks/p3_20b_b.jsonl"
+ },
+ {
+  "path": "tasks/factorial_tasks/p3_anchor_b.jsonl",
+  "stage_path": "analysis/p3/tasks/p3_anchor_b.jsonl"
+ },
+ {
+  "path": "tasks/factorial_tasks/p3_20b_a.jsonl",
+  "stage_path": "analysis/p3/tasks/p3_20b_a.jsonl"
+ },
+ {
+  "path": "tasks/study3_tasks/tasks_qd_NM_final.jsonl",
+  "stage_path": "analysis/arbn3/tasks_confirm_final/tasks_qd_NM_final.jsonl"
+ },
+ {
+  "path": "tasks/study3_tasks/legs_20b_final.jsonl",
+  "stage_path": "analysis/arbn3/tasks_confirm_final/legs_20b_final.jsonl"
+ },
+ {
+  "path": "tasks/study3_tasks/legs_anchor_final.jsonl",
+  "stage_path": "analysis/arbn3/tasks_confirm_final/legs_anchor_final.jsonl"
+ },
+ {
+  "path": "tasks/study3_tasks/tasks_qd_N_final.jsonl",
+  "stage_path": "analysis/arbn3/tasks_confirm_final/tasks_qd_N_final.jsonl"
+ },
+ {
+  "path": "tasks/study3_tasks/tasks_c23_final.jsonl",
+  "stage_path": "analysis/arbn3/tasks_confirm_final/tasks_c23_final.jsonl"
+ },
+ {
+  "path": "tasks/study3_tasks/tasks_legQ_120b_NM_final.jsonl",
+  "stage_path": "analysis/arbn3/tasks_confirm_final/tasks_legQ_120b_NM_final.jsonl"
+ },
+ {
+  "path": "tasks/study3_tasks/tasks_legQ_120b_N_final.jsonl",
+  "stage_path": "analysis/arbn3/tasks_confirm_final/tasks_legQ_120b_N_final.jsonl"
+ },
+ {
+  "path": "tasks/study3_tasks/legs_120b_final.jsonl",
+  "stage_path": "analysis/arbn3/tasks_confirm_final/legs_120b_final.jsonl"
+ },
+ {
+  "path": "tasks/study3_tasks/tasks_legN_final.jsonl",
+  "stage_path": "analysis/arbn3/tasks_confirm_final/tasks_legN_final.jsonl"
+ },
+ {
+  "path": "tasks/factorial_followup_tasks/p3b_anchor_b.jsonl",
+  "stage_path": "analysis/p3b/tasks/p3b_anchor_b.jsonl"
+ },
+ {
+  "path": "tasks/factorial_followup_tasks/p3b_anchor_a.jsonl",
+  "stage_path": "analysis/p3b/tasks/p3b_anchor_a.jsonl"
+ },
+ {
+  "path": "tasks/factorial_followup_tasks/p3b_20b_a.jsonl",
+  "stage_path": "analysis/p3b/tasks/p3b_20b_a.jsonl"
+ },
+ {
+  "path": "tasks/factorial_followup_tasks/p3b_120b_a.jsonl",
+  "stage_path": "analysis/p3b/tasks/p3b_120b_a.jsonl"
+ },
+ {
+  "path": "tasks/factorial_followup_tasks/p3b_20b_b.jsonl",
+  "stage_path": "analysis/p3b/tasks/p3b_20b_b.jsonl"
+ },
+ {
+  "path": "tasks/factorial_followup_tasks/p3b_120b_b.jsonl",
+  "stage_path": "analysis/p3b/tasks/p3b_120b_b.jsonl"
+ },
+ {
+  "path": "code/factorial_derivation_impl_B/p3_B.json",
+  "stage_path": "analysis/p3/derive_B/p3_B.json"
+ },
+ {
+  "path": "code/factorial_derivation_impl_B/SHA.txt",
+  "stage_path": "analysis/p3/derive_B/SHA.txt"
+ },
+ {
+  "path": "code/factorial_derivation_impl_A/p3_A.json",
+  "stage_path": "analysis/p3/derive_A/p3_A.json"
+ },
+ {
+  "path": "code/factorial_derivation_impl_A/reconcile_p3.py",
+  "stage_path": "analysis/p3/derive_A/reconcile_p3.py"
+ },
+ {
+  "path": "code/factorial_derivation_impl_A/p3_A_simple.json",
+  "stage_path": "analysis/p3/derive_A/p3_A_simple.json"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/frozen/analysis/arbq/dev_readout/arbq_grade.py",
+  "stage_path": "analysis/reb_s6/pb/frozen/analysis/arbq/dev_readout/arbq_grade.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/frozen/analysis/reb_r2/grade_r2.py",
+  "stage_path": "analysis/reb_s6/pb/frozen/analysis/reb_r2/grade_r2.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/frozen/arbn_match_frozen.py",
+  "stage_path": "analysis/reb_s6/pb/frozen/arbn_match_frozen.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/frozen/clean_hf1.py",
+  "stage_path": "analysis/reb_s6/pb/frozen/clean_hf1.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/frozen/clean_hf2.py",
+  "stage_path": "analysis/reb_s6/pb/frozen/clean_hf2.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/frozen/wgrade.py",
+  "stage_path": "analysis/reb_s6/pb/frozen/wgrade.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/frozen/x3_normalize.py",
+  "stage_path": "analysis/reb_s6/pb/frozen/x3_normalize.py"
+ },
+ {
+  "path": "code/baseline_tests/reb_s6/pb/runner.py",
+  "stage_path": "analysis/reb_s6/pb/runner.py"
+ },
+ {
+  "path": "code/shared/arbn3/build_confirm.py",
+  "stage_path": "analysis/arbn3/build_confirm.py"
+ },
+ {
+  "path": "code/shared/arbn3/build_tasks_v3.py",
+  "stage_path": "analysis/arbn3/build_tasks_v3.py"
+ },
+ {
+  "path": "code/shared/arbn3/build_et3dev_v418.py",
+  "stage_path": "analysis/arbn3/build_et3dev_v418.py"
+ },
+ {
+  "path": "code/repeated_value_tests/reb_s6/kb/derive_B/report_kb_B.py",
+  "stage_path": "analysis/reb_s6/kb/derive_B/report_kb_B.py"
+ },
+ {
+  "path": "code/repeated_value_tests/reb_s6/kb/derive_B/validate_outputs_B.py",
+  "stage_path": "analysis/reb_s6/kb/derive_B/validate_outputs_B.py"
+ },
+ {
+  "path": "code/closed_model_tests/reb_r3/tokens_r3.py",
+  "stage_path": "analysis/reb_r3/tokens_r3.py"
+ },
+ {
+  "path": "code/rescoring/reb_s7/owner_printed_precision_moves.py",
+  "stage_path": "analysis/reb_s7/owner_printed_precision_moves.py"
+ },
+ {
+  "path": "code/crossed_test/reb_s6/xf/derive_B/report_B.py",
+  "stage_path": "analysis/reb_s6/xf/derive_B/report_B.py"
+ },
+ {
+  "path": "code/known_answer/arbq/surface/surface_g1.py",
+  "stage_path": "analysis/arbq/surface/surface_g1.py"
+ },
+ {
+  "path": "code/known_answer/arbq/surface/surface_g2.py",
+  "stage_path": "analysis/arbq/surface/surface_g2.py"
+ },
+ {
+  "path": "code/known_answer/arbq/test/surface_test.py",
+  "stage_path": "analysis/arbq/test/surface_test.py"
+ },
+ {
+  "path": "tasks/known_answer/arbq/test/G1_test_items.jsonl",
+  "stage_path": "analysis/arbq/test/G1_test_items.jsonl"
+ },
+ {
+  "path": "tasks/known_answer/arbq/test/G2_test_items.jsonl",
+  "stage_path": "analysis/arbq/test/G2_test_items.jsonl"
+ },
+ {
+  "path": "tasks/known_answer/arbq/test/G3_test_items.jsonl",
+  "stage_path": "analysis/arbq/test/G3_test_items.jsonl"
+ },
+ {
+  "path": "results/desc_gptoss20b_hf1.json",
+  "stage_path": "analysis/arbq/test/desc_gptoss20b_hf1.json"
+ },
+ {
+  "path": "results/p3b.json",
+  "stage_path": "analysis/p3b/p3b.json"
+ },
+ {
+  "path": "results/arms.csv",
+  "stage_path": "analysis/v17/arms.csv"
+ },
+ {
+  "path": "results/p3_A.json",
+  "stage_path": "analysis/p3/derive_A/p3_A.json"
+ },
+ {
+  "path": "results/desc_olmo7t.json",
+  "stage_path": "analysis/arbq/test/desc_olmo7t.json"
+ },
+ {
+  "path": "results/desc_qwen.json",
+  "stage_path": "analysis/arbq/test/desc_qwen.json"
+ },
+ {
+  "path": "results/p3_A_simple.json",
+  "stage_path": "analysis/p3/derive_A/p3_A_simple.json"
+ },
+ {
+  "path": "results/desc_gptoss20b_hf2.json",
+  "stage_path": "analysis/arbq/test/desc_gptoss20b_hf2.json"
+ },
+ {
+  "path": "results/w417_summary.json",
+  "stage_path": "analysis/mech/w417_summary.json"
+ },
+ {
+  "path": "results/check_step/reb_r2/final_A2/r2_C.json",
+  "stage_path": "analysis/reb_r2/final_A2/r2_C.json"
+ },
+ {
+  "path": "results/held_out_test/reb_s8/xfam/derive_partB_A/partB_A.csv",
+  "stage_path": "analysis/reb_s8/xfam/derive_partB_A/partB_A.csv"
+ },
+ {
+  "path": "results/held_out_test/reb_s8/xfam/derive_partB_A/partB_A_olmo.csv",
+  "stage_path": "analysis/reb_s8/xfam/derive_partB_A/partB_A_olmo.csv"
+ },
+ {
+  "path": "results/held_out_test/reb_s8/xfam/derive_partB_B/partB_B.csv",
+  "stage_path": "analysis/reb_s8/xfam/derive_partB_B/partB_B.csv"
+ },
+ {
+  "path": "results/held_out_test/reb_s8/xfam/derive_partB_B/partB_B_olmo.csv",
+  "stage_path": "analysis/reb_s8/xfam/derive_partB_B/partB_B_olmo.csv"
+ },
+ {
+  "path": "results/study3_derived/keys_A_panel.json",
+  "stage_path": "analysis/arbn3/confirm_out/A_r2/keys_A_panel.json"
+ },
+ {
+  "path": "results/study3_derived/keys_A_gptoss120b.json",
+  "stage_path": "analysis/arbn3/confirm_out/A_r2/keys_A_gptoss120b.json"
+ },
+ {
+  "path": "results/study3_derived/keys_A_qwen.json",
+  "stage_path": "analysis/arbn3/confirm_out/A_r2/keys_A_qwen.json"
+ },
+ {
+  "path": "results/study3_derived/keys_A_gptoss20b.json",
+  "stage_path": "analysis/arbn3/confirm_out/A_r2/keys_A_gptoss20b.json"
+ },
+ {
+  "path": "results/study3_derived/keys_A_olmo7t.json",
+  "stage_path": "analysis/arbn3/confirm_out/A_r2/keys_A_olmo7t.json"
+ },
+ {
+  "path": "results/study3_derived/legq_gptoss120b/frozenA.json",
+  "stage_path": "analysis/arbn3/confirm_out/A_r2/legq_gptoss120b/frozenA.json"
+ },
+ {
+  "path": "code/paper_number_checks/study3_contrasts.json",
+  "stage_path": "analysis/v19i/verify/study3_contrasts.json"
+ },
+ {
+  "path": "figures/data/p3_factorial.csv",
+  "stage_path": "analysis/p3/p3_factorial.csv"
+ },
+ {
+  "path": "code/factorial_simple_effects_check/simple_effects.json",
+  "stage_path": "analysis/p3/owner_check/simple_effects.json"
+ },
+ {
+  "path": "results/held_out_test/reb_s8/xfam/prediction.json",
+  "stage_path": "analysis/reb_s8/xfam/sup/pred_nemo.json"
+ },
+ {
+  "path": "results/held_out_test/reb_s8/xfam/prediction_olmo.json",
+  "stage_path": "analysis/reb_s8/xfam/sup/pred_olmo.json"
+ },
+ {
+  "path": "code/paper_number_checks/numbers_v19i.json",
+  "stage_path": "analysis/v19i/verify/numbers_v19i.json"
+ },
+ {
+  "path": "code/initial_comparison/w192/reconcile/derive_A_r.py",
+  "stage_path": "analysis/w192/reconcile/derive_A_r.py"
+ },
+ {
+  "path": "results/initial_comparison/w192/reconcile/keys_A_r.json",
+  "stage_path": "analysis/w192/reconcile/keys_A_r.json"
+ },
+ {
+  "path": "code/initial_comparison/w213/gptoss20b/B/derive.py",
+  "stage_path": "analysis/w213/gptoss20b/B/derive.py"
+ },
+ {
+  "path": "results/initial_comparison/w213/gptoss20b/B/keys_B.json",
+  "stage_path": "analysis/w213/gptoss20b/B/keys_B.json"
+ },
+ {
+  "path": "code/initial_comparison/w214/qwen_bf16/derive_A.py",
+  "stage_path": "analysis/w214/qwen_bf16/derive_A.py"
+ },
+ {
+  "path": "results/initial_comparison/w214/qwen_bf16/keys_A.json",
+  "stage_path": "analysis/w214/qwen_bf16/keys_A.json"
+ },
+ {
+  "path": "code/initial_comparison/w214/nemo30b/derive_A_r.py",
+  "stage_path": "analysis/w214/nemo30b/derive_A_r.py"
+ },
+ {
+  "path": "results/initial_comparison/w214/nemo30b/keys_A_r.json",
+  "stage_path": "analysis/w214/nemo30b/keys_A_r.json"
+ },
+ {
+  "path": "code/initial_comparison/w214/olmo32t/derive_A.py",
+  "stage_path": "analysis/w214/olmo32t/derive_A.py"
+ },
+ {
+  "path": "results/initial_comparison/w214/olmo32t/keys_A.json",
+  "stage_path": "analysis/w214/olmo32t/keys_A.json"
+ },
+ {
+  "path": "code/initial_comparison/w213/k2h7b/A/derive.py",
+  "stage_path": "analysis/w213/k2h7b/A/derive.py"
+ },
+ {
+  "path": "results/initial_comparison/w214/k2h7b/keys_A.json",
+  "stage_path": "analysis/w214/k2h7b/keys_A.json"
+ },
+ {
+  "path": "code/initial_comparison/w219/nemo30b/A/derive.py",
+  "stage_path": "analysis/w219/nemo30b/A/derive.py"
+ },
+ {
+  "path": "results/initial_comparison/w219/nemo30b/A/keys_A.json",
+  "stage_path": "analysis/w219/nemo30b/A/keys_A.json"
+ },
+ {
+  "path": "code/initial_comparison/w220/qwen/derive_A_r.py",
+  "stage_path": "analysis/w220/qwen/derive_A_r.py"
+ },
+ {
+  "path": "results/initial_comparison/w220/qwen/keys_A_r.json",
+  "stage_path": "analysis/w220/qwen/keys_A_r.json"
+ },
+ {
+  "path": "code/initial_comparison/w220/qwen_bf16/derive_A.py",
+  "stage_path": "analysis/w220/qwen_bf16/derive_A.py"
+ },
+ {
+  "path": "results/initial_comparison/w220/qwen_bf16/keys_A.json",
+  "stage_path": "analysis/w220/qwen_bf16/keys_A.json"
+ },
+ {
+  "path": "code/initial_comparison/w220/gptoss20b/derive_A_r.py",
+  "stage_path": "analysis/w220/gptoss20b/derive_A_r.py"
+ },
+ {
+  "path": "results/initial_comparison/w220/gptoss20b/keys_A_r.json",
+  "stage_path": "analysis/w220/gptoss20b/keys_A_r.json"
+ },
+ {
+  "path": "code/initial_comparison/w220/k2h7b/derive_A_r.py",
+  "stage_path": "analysis/w220/k2h7b/derive_A_r.py"
+ },
+ {
+  "path": "results/initial_comparison/w220/k2h7b/keys_A_r.json",
+  "stage_path": "analysis/w220/k2h7b/keys_A_r.json"
+ },
+ {
+  "path": "code/initial_comparison/w220/olmo32t/derive_A_r.py",
+  "stage_path": "analysis/w220/olmo32t/derive_A_r.py"
+ },
+ {
+  "path": "results/initial_comparison/w220/olmo32t/keys_A_r.json",
+  "stage_path": "analysis/w220/olmo32t/keys_A_r.json"
+ },
+ {
+  "path": "code/initial_comparison/w229/qwen/derive_A.py",
+  "stage_path": "analysis/w229/qwen/derive_A.py"
+ },
+ {
+  "path": "results/initial_comparison/w229/qwen/keys_A.json",
+  "stage_path": "analysis/w229/qwen/keys_A.json"
+ },
+ {
+  "path": "code/initial_comparison/w229/gptoss20b/derive_A_r.py",
+  "stage_path": "analysis/w229/gptoss20b/derive_A_r.py"
+ },
+ {
+  "path": "results/initial_comparison/w229/gptoss20b/keys_A_r.json",
+  "stage_path": "analysis/w229/gptoss20b/keys_A_r.json"
+ },
+ {
+  "path": "code/initial_comparison/w229/nemo30b/derive_A_r.py",
+  "stage_path": "analysis/w229/nemo30b/derive_A_r.py"
+ },
+ {
+  "path": "results/initial_comparison/w229/nemo30b/keys_A_r.json",
+  "stage_path": "analysis/w229/nemo30b/keys_A_r.json"
+ },
+ {
+  "path": "code/initial_comparison/w229/k2h7b/derive_A.py",
+  "stage_path": "analysis/w229/k2h7b/derive_A.py"
+ },
+ {
+  "path": "results/initial_comparison/w229/k2h7b/keys_A.json",
+  "stage_path": "analysis/w229/k2h7b/keys_A.json"
+ },
+ {
+  "path": "code/initial_comparison/w229/olmo32t/derive_A.py",
+  "stage_path": "analysis/w229/olmo32t/derive_A.py"
+ },
+ {
+  "path": "results/initial_comparison/w229/olmo32t/keys_A.json",
+  "stage_path": "analysis/w229/olmo32t/keys_A.json"
+ },
+ {
+  "path": "code/paper_number_checks/assemble_arms.py",
+  "stage_path": "analysis/v17/assemble_arms.py"
+ },
+ {
+  "path": "results/study3_derived/B_r5/keys_B_gptoss120b.json",
+  "stage_path": "analysis/arbn3/confirm_out/B_r5/keys_B_gptoss120b.json"
+ },
+ {
+  "path": "results/study3_derived/B_r5/keys_B_gptoss20b.json",
+  "stage_path": "analysis/arbn3/confirm_out/B_r5/keys_B_gptoss20b.json"
+ },
+ {
+  "path": "results/study3_derived/B_r5/keys_B_olmo7t.json",
+  "stage_path": "analysis/arbn3/confirm_out/B_r5/keys_B_olmo7t.json"
+ },
+ {
+  "path": "results/study3_derived/B_r5/keys_B_panel.json",
+  "stage_path": "analysis/arbn3/confirm_out/B_r5/keys_B_panel.json"
+ },
+ {
+  "path": "results/study3_derived/B_r5/keys_B_qwen.json",
+  "stage_path": "analysis/arbn3/confirm_out/B_r5/keys_B_qwen.json"
+ },
+ {
+  "path": "results/factorial/reconcile.csv",
+  "stage_path": "analysis/p3/reconcile.csv"
+ }
+]

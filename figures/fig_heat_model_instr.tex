@@ -1,0 +1,100 @@
+% Figure 3. All values and intervals from Appendix Table tab:app-study1 (sec/tab_app_study1.tex), as printed.
+\providecommand{\figseven}{\sffamily\fontsize{8}{9.6}\selectfont}
+\providecommand{\figgeq}{\raisebox{0.7pt}{\scalebox{0.88}{$\geq$}}\kern0.6pt}
+\begin{figure}[t]
+\centering
+\begin{papergraphic}
+\pgfplotsset{
+  cond/.style={/pgfplots/pdot,color=#1},
+  bound/.style={only marks,mark=triangle*,mark size=3.1pt,color=#1,mark options={rotate=-90,draw=white,line width=0.4pt}},
+  both/.style={only marks,mark=halfcircle*,mark size=2.2pt,color=cDecide,mark options={fill=cDecide,mark color=cClaim,draw=white,line width=0.4pt}}}
+\begin{tikzpicture}[paperfigure]
+\begin{groupplot}[paper,group style={group size=2 by 1,horizontal sep=0.45cm},
+  height=4.1cm,scale only axis,xmode=log,xmin=0.8,
+  xtick={1,2,5,10,20,50,100,200},xticklabels={1,2,5,10,20,50,100,200},
+  ymin=-0.92,ymax=5.58,y dir=reverse,ytick={0,1,2,3,4,5},yticklabels={},
+  y axis line style={draw=none},ytick style={draw=none},
+  tick label style={font=\figseven},yticklabel style={text=black!85},
+  title style={anchor=base west,at={(0,1)},yshift=3pt,inner sep=0pt},set layers=standard]
+\nextgroupplot[title={a\enspace Constructed notes},width=7.071cm,xmax=400,yticklabels={Qwen INT4,Qwen bf16,gpt-oss-20b,Nemotron,Olmo-32B,K2}]
+\begin{pgfonlayer}{axis background}\draw[gridc,line width=0.5pt] (axis cs:0.8,0.5)--(axis cs:400,0.5) (axis cs:0.8,1.5)--(axis cs:400,1.5) (axis cs:0.8,2.5)--(axis cs:400,2.5) (axis cs:0.8,3.5)--(axis cs:400,3.5) (axis cs:0.8,4.5)--(axis cs:400,4.5);\end{pgfonlayer}
+\draw[/pgfplots/refline] (axis cs:1,-0.58)--(axis cs:1,5.58);
+\node[font=\figseven,text=txgray,anchor=base,inner sep=0pt] at (axis cs:1,-0.66) {agreeing};
+\draw[cUnres!16,line width=2.6pt] (axis cs:1,0)--(axis cs:57.42,0);
+\draw[cUnres!16,line width=2.6pt] (axis cs:0.99,1)--(axis cs:51.52,1);
+\draw[cUnres!16,line width=2.6pt] (axis cs:1.13,2)--(axis cs:10.5,2);
+\draw[cUnres!16,line width=2.6pt] (axis cs:1.54,3)--(axis cs:5.58,3);
+\draw[cUnres!16,line width=2.6pt] (axis cs:1.14,4)--(axis cs:4.39,4);
+\draw[cUnres!16,line width=2.6pt] (axis cs:20.91,5)--(axis cs:176.2,5);
+\addplot[cond=cUnres,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(57.42,0) += (20.95,0) -= (15.34,0)};
+\addplot[cond=cPermit,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(2.41,-0.27) += (0.28,0) -= (0.24,0)};
+\addplot[both,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.24,0.27) += (0.11,0) -= (0.1,0)};
+\addplot[cond=cDecide,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1,0) += (0.06,0) -= (0.06,0)};
+\addplot[cond=cUnres,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(51.52,1) += (16.2,0) -= (12.32,0)};
+\addplot[both,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.47,1.27) += (0.3,0) -= (0.25,0)};
+\addplot[cond=cDecide,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(0.99,1) += (0.06,0) -= (0.06,0)};
+\addplot[cond=cUnres,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(10.5,2) += (2.71,0) -= (2.16,0)};
+\addplot[cond=cPermit,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.91,1.73) += (0.29,0) -= (0.25,0)};
+\addplot[both,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.39,2.27) += (0.14,0) -= (0.12,0)};
+\addplot[cond=cDecide,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.13,2) += (0.09,0) -= (0.09,0)};
+\addplot[cond=cUnres,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(5.58,3) += (2.11,0) -= (1.53,0)};
+\addplot[cond=cPermit,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.98,2.73) += (0.27,0) -= (0.23,0)};
+\addplot[both,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.59,3.27) += (0.33,0) -= (0.28,0)};
+\addplot[cond=cDecide,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.54,3) += (0.29,0) -= (0.24,0)};
+\addplot[cond=cUnres,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(4.39,4) += (0.97,0) -= (0.8,0)};
+\addplot[cond=cPermit,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(4.11,3.73) += (0.88,0) -= (0.72,0)};
+\addplot[both,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.24,4.27) += (0.11,0) -= (0.1,0)};
+\addplot[cond=cDecide,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.14,4) += (0.08,0) -= (0.07,0)};
+\addplot[bound=cUnres,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(176.2,5) += (110.82,0) -= (68.03,0)};
+\node[font=\figseven,text=cUnres,anchor=north,inner sep=0pt] at (axis cs:176.2,5.13) {\figgeq176};
+\addplot[bound=cPermit,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(35.4,4.73) += (17.56,0) -= (11.74,0)};
+\node[font=\figseven,text=cPermit!78!black,anchor=west,inner sep=0pt] at (axis cs:56.1376,4.73) {\figgeq35.4};
+\addplot[both,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(2.38,5.27) += (0.62,0) -= (0.5,0)};
+\addplot[bound=cDecide,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(20.91,5) += (11.87,0) -= (7.58,0)};
+\node[font=\figseven,text=cDecide,anchor=north,inner sep=0pt] at (axis cs:20.91,5.13) {\figgeq20.9};
+\nextgroupplot[title={b\enspace Wikipedia},width=4.451cm,xmax=40]
+\begin{pgfonlayer}{axis background}\draw[gridc,line width=0.5pt] (axis cs:0.8,0.5)--(axis cs:40,0.5) (axis cs:0.8,1.5)--(axis cs:40,1.5) (axis cs:0.8,2.5)--(axis cs:40,2.5) (axis cs:0.8,3.5)--(axis cs:40,3.5) (axis cs:0.8,4.5)--(axis cs:40,4.5);\end{pgfonlayer}
+\draw[/pgfplots/refline] (axis cs:1,-0.58)--(axis cs:1,5.58);
+\draw[cUnres!16,line width=2.6pt] (axis cs:1.02,0)--(axis cs:15.23,0);
+\draw[cUnres!16,line width=2.6pt] (axis cs:1.03,1)--(axis cs:10.03,1);
+\draw[cUnres!16,line width=2.6pt] (axis cs:1.07,2)--(axis cs:3.73,2);
+\draw[cUnres!16,line width=2.6pt] (axis cs:1.2,3)--(axis cs:2.04,3);
+\draw[cUnres!16,line width=2.6pt] (axis cs:1.34,4)--(axis cs:2.99,4);
+\draw[cUnres!16,line width=2.6pt] (axis cs:1.59,5)--(axis cs:5.85,5);
+\addplot[cond=cUnres,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(15.23,0) += (15.64,0) -= (7.72,0)};
+\addplot[cond=cPermit,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(2.52,-0.27) += (0.41,0) -= (0.36,0)};
+\addplot[both,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.41,0.27) += (0.28,0) -= (0.23,0)};
+\addplot[cond=cDecide,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.02,0) += (0.07,0) -= (0.06,0)};
+\addplot[cond=cUnres,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(10.03,1) += (9.09,0) -= (4.76,0)};
+\addplot[both,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.43,1.27) += (0.24,0) -= (0.21,0)};
+\addplot[cond=cDecide,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.03,1) += (0.05,0) -= (0.05,0)};
+\addplot[cond=cUnres,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(3.73,2) += (1.41,0) -= (1.03,0)};
+\addplot[cond=cPermit,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.91,1.73) += (0.17,0) -= (0.15,0)};
+\addplot[both,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.5,2.27) += (0.35,0) -= (0.28,0)};
+\addplot[cond=cDecide,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.07,2) += (0.1,0) -= (0.09,0)};
+\addplot[cond=cUnres,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(2.04,3) += (0.62,0) -= (0.47,0)};
+\addplot[cond=cPermit,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.53,2.73) += (0.31,0) -= (0.26,0)};
+\addplot[both,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.34,3.27) += (0.3,0) -= (0.24,0)};
+\addplot[cond=cDecide,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.2,3) += (0.3,0) -= (0.24,0)};
+\addplot[cond=cUnres,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(2.99,4) += (1.39,0) -= (0.95,0)};
+\addplot[cond=cPermit,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(3.76,3.73) += (1.27,0) -= (0.94,0)};
+\addplot[both,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.35,4.27) += (0.41,0) -= (0.31,0)};
+\addplot[cond=cDecide,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.34,4) += (0.33,0) -= (0.27,0)};
+\addplot[cond=cUnres,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(5.85,5) += (3.56,0) -= (2.22,0)};
+\addplot[cond=cPermit,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(2.21,4.73) += (0.52,0) -= (0.43,0)};
+\addplot[both,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.63,5.27) += (0.65,0) -= (0.46,0)};
+\addplot[cond=cDecide,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.59,5) += (0.54,0) -= (0.39,0)};
+\end{groupplot}
+\coordinate (lg) at ($(group c1r1.north west)+(0,18pt)$);
+\begin{scope}[every node/.style={font=\figseven,anchor=base west,inner sep=0pt,text=black!88}]
+\node at (lg) {\tikz[baseline=-0.6ex]\fill[cDecide] (0,0) circle (2.2pt);\,directive\qquad
+\tikz[baseline=-0.6ex]{\fill[cDecide] (2.2pt,0) arc (0:180:2.2pt);\fill[cClaim] (-2.2pt,0) arc (180:360:2.2pt);}\,stated rule\qquad
+\tikz[baseline=-0.6ex]\fill[cPermit] (0,0) circle (2.2pt);\,permission\qquad
+\tikz[baseline=-0.6ex]\fill[cUnres] (0,0) circle (2.2pt);\,unresolved};
+\end{scope}
+\node[anchor=north,font=\figseven,inner sep=0pt] at ($(group c1r1.south west)!0.5!(group c2r1.south east)+(0,-15.5pt)$) {Completion tokens relative to agreeing controls (log scale)};
+\end{tikzpicture}
+\end{papergraphic}
+\caption{\takeaway{A directive brings cost near agreeing in most initial configurations.} Points are ratios to agreeing controls (32 notes, 23 articles), with 95\% intervals (Appendix Table~\ref{tab:app-study1}). Triangles mark censored K2 lower bounds. Qwen bf16 had no permission run.}
+\label{fig:heat-model-instr}
+\end{figure}

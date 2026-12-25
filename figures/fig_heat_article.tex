@@ -1,0 +1,51 @@
+% Article short labels are derived from figs/data/heat_article_titles.csv.
+% The sign is the stored two.art[title].V0.LRa convention: negative to positive.
+\pgfplotsset{
+  colormap={LRaSigned}{rgb255=(33,102,172) rgb255=(247,247,247) rgb255=(178,24,43)},
+  keepTxt/.style n args={2}{x filter/.code={
+    \edef\heattext{\thisrow{#1}}\edef\heatwant{#2}
+    \ifx\heattext\heatwant\else\def\pgfmathresult{nan}\fi
+  }}
+}
+\begin{figure}[p]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.635\linewidth,height=3.67in,
+  xmin=-0.5,xmax=5.5,ymin=-0.5,ymax=22.5,y dir=reverse,
+  xtick={0,1,2,3,4,5},
+  xticklabels={Qwen INT4,Qwen bf16,gpt-oss-20b,Nemotron,Olmo-32B-T,K2-H7B},
+  xticklabel style={rotate=32,anchor=north east,font=\rmfamily\fontsize{7.5}{8.5}\selectfont},
+  ytick={0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22},
+  yticklabels={1961 All-Ireland final,All Pakistan Federation,Angermünde,Ayapana triplinervis,Battle of Martín García,Battle of Monterrey,Beat Hotel,Blasphemy law in the US,Blaster (flamethrower),Bōsōzoku,Chartreuse (liqueur),Convenience store,David Brady,Ger Browne,John Henry Seadlund,Association football stadiums,Mari Fitzduff,Marina Baker,Mary Astor,Muhammad III of Alamut,October 2010 N. American storm,Pierre Albert-Birot,Shaikh Asiri Lahiji},
+  yticklabel style={font=\rmfamily\fontsize{7.5}{8.5}\selectfont},
+  xlabel={model},ylabel={article},
+  label style={font=\rmfamily\fontsize{8.5}{10}\selectfont},
+  axis lines=left,axis line style={draw=gray!55,line width=0.4pt},
+  tick style={draw=gray!55,line width=0.4pt},
+  point meta min=-5.1,point meta max=5.1,colormap name=LRaSigned,
+  colorbar,colorbar style={
+    height=3.1in,
+    ylabel={signed log premium},
+    ylabel style={font=\rmfamily\fontsize{8.5}{10}\selectfont},
+    ytick={-5,-3,0,3,5},yticklabels={-5,-3,0,+3,+5},
+    yticklabel style={font=\rmfamily\fontsize{7.5}{8.5}\selectfont},
+    tick style={draw=gray!55,line width=0.4pt},
+    axis line style={draw=gray!55,line width=0.4pt}
+  }
+]
+\addplot[scatter,only marks,mark=square*,mark size=6.1pt,
+  point meta=explicit,scatter/use mapped color={draw=gray!15,fill=mapped color},
+  mark options={xscale=3.0,line width=0.25pt},point meta min=-5.1,point meta max=5.1]
+  table[col sep=comma,x=col,y=row,meta=lra]{figs/data/heat_article.csv};
+\addplot+[only marks,mark=none,point meta=explicit symbolic,nodes near coords,
+  every node near coord/.append style={anchor=center,font=\rmfamily\fontsize{7}{8}\selectfont,text=black}]
+  table[col sep=comma,x=col,y=row,meta=lrashort,keepTxt={txt}{black}]{figs/data/heat_article.csv};
+\addplot+[only marks,mark=none,point meta=explicit symbolic,nodes near coords,
+  every node near coord/.append style={anchor=center,font=\rmfamily\fontsize{7}{8}\selectfont,text=white}]
+  table[col sep=comma,x=col,y=row,meta=lrashort,keepTxt={txt}{white}]{figs/data/heat_article.csv};
+\end{axis}
+\end{tikzpicture}
+\caption{Color shows each article's mean across items of $\ln$(mean completion tokens for unresolved conflict / mean completion tokens for matched agreeing controls), source field \texttt{two.art[title].V0.LRa}. Positive/red means unresolved conflict costs more; negative/blue means less. Cell values are rounded to two decimals; blanks are missing or ineligible.}
+\label{fig:heat-article}
+\end{figure}

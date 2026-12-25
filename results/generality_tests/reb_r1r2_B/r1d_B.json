@@ -1,0 +1,1778 @@
+{
+  "method": {
+    "source": "Independent B derivation; frozen R1 grader imported read-only through analysis/arbn3/deriv_A/tx.py.",
+    "articles": 46,
+    "arms": [
+      "AG",
+      "V0",
+      "D",
+      "P",
+      "A0",
+      "A1",
+      "ET"
+    ],
+    "repetitions": 8,
+    "classes": [
+      "a1",
+      "a2",
+      "a3",
+      "CONFLICT",
+      "other"
+    ],
+    "a3_source": "analysis/reb_r1/r1d_a3.tsv column a3 only; excluded 43778639 absent; old_a3 unused.",
+    "valid_rep": "integer completion_tokens and think_closed=true; capped rows retained at model cap for costs and excluded from accuracy/shares.",
+    "cost": "y=ln(mean C or R over cost-eligible rows) per article-arm; each arm requires >=6 of 8 closed integer-C reps; ratio=exp(mean article y_A-y_B), 95% t CI df=n-1.",
+    "log_premium_removed": "1-mean_article_ln(D/AG)/mean_article_ln(V0/AG), C and R separately; 2,000 paired article bootstrap draws, seed 5199.",
+    "shares": "Mean over articles of per-article shares; 95% article bootstrap percentile CI, 2,000 draws, seed 5199.",
+    "a3_match": "Use frozen tx.legn_class for cleaning/extraction/X3 and a1/a2. Match a3 with the same frozen matcher as the a3 side against a1 and a2; require both. Explicit CONFLICT is retained. Bold UNSURE is tracked as UNSURE and maps to other in the requested five bins.",
+    "two_passage_comparison": "Omitted because r1_A_v2_all.json is prohibited; raw S3 v2 rows are independently summarized for the same 46 articles."
+  },
+  "inputs": {
+    "a3_tsv": {
+      "path": "analysis/reb_r1/r1d_a3.tsv",
+      "sha256": "4bc342daaabe1cd60db91fa01dfc9bee64abceb12c2b88f48fa85da8726af128",
+      "articles": 46
+    }
+  },
+  "coverage": {
+    "S3D": [
+      {
+        "model": "Qwen3.8-27B-INT4",
+        "model_key": "anchor",
+        "setting": "S3D",
+        "task_file": "analysis/reb_r1/tasks/r1_anchor_S3D.jsonl",
+        "rows_file": "analysis/reb_r1/out/out_anchor_S3D/rows.jsonl",
+        "row_sha256": "0fc0a28a250d117d286480815a75d54aa201fb3d22d1f928693b4e9894e247fb",
+        "task_sha256": "628b94c7777f28111d12d0ed418ec0d00177b38fb55129143dd8df88ac467a50",
+        "rows": {
+          "path": "analysis/reb_r1/out/out_anchor_S3D/rows.jsonl",
+          "input_files": [
+            {
+              "path": "analysis/reb_r1/out/out_anchor_S3D/rows.jsonl",
+              "raw_rows": 2576,
+              "malformed_json": []
+            }
+          ],
+          "raw_rows": 2576,
+          "malformed_json": [],
+          "duplicate_key_rep": [],
+          "task_join_missing": [],
+          "unexpected_task_keys": [],
+          "arm_mismatch": [],
+          "cell_cond_doc_mismatch": [],
+          "missing_or_nonstring_key": [],
+          "empty_text_rows": [],
+          "zero_completion_tokens": [],
+          "zero_reasoning_tokens": [],
+          "invalid_completion_tokens": 0,
+          "think_open": 4,
+          "capped": 0,
+          "capped_open": [],
+          "unexpected_reps": [],
+          "observed_arms": {
+            "A0": 368,
+            "A1": 368,
+            "AG": 368,
+            "D": 368,
+            "ET": 368,
+            "P": 368,
+            "V0": 368
+          },
+          "valid_rows": 2572,
+          "cost_rows": 2572,
+          "unique_key_rep": 2576,
+          "duplicate_key_rep_conflicts": 0,
+          "quality_by_arm": {
+            "A0": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            },
+            "A1": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            },
+            "AG": {
+              "cost_rows": 367,
+              "rows": 368,
+              "think_open": 1,
+              "valid_rows": 367
+            },
+            "D": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            },
+            "ET": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            },
+            "P": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            },
+            "V0": {
+              "cost_rows": 365,
+              "rows": 368,
+              "think_open": 3,
+              "valid_rows": 365
+            }
+          },
+          "serving_sampling_seed_persisted_in_rows": false,
+          "missing_key_rep": 0,
+          "unexpected_key_rep": 0,
+          "expected_key_rep": 2576,
+          "missing_usable_key_rep": 0,
+          "expected_arms": {
+            "A0": 46,
+            "A1": 46,
+            "AG": 46,
+            "D": 46,
+            "ET": 46,
+            "P": 46,
+            "V0": 46
+          },
+          "arm_label_unexpected": [],
+          "arm_label_missing": [],
+          "expected_rows_per_arm": {
+            "AG": 368,
+            "V0": 368,
+            "D": 368,
+            "P": 368,
+            "A0": 368,
+            "A1": 368,
+            "ET": 368
+          },
+          "task_audit": {
+            "files": [
+              {
+                "path": "analysis/reb_r1/tasks/r1_anchor_S3D.jsonl",
+                "rows": 322
+              }
+            ],
+            "duplicate_keys": [],
+            "malformed": []
+          },
+          "task_metadata_audit": {
+            "task_count": 322,
+            "article_count": 46,
+            "arms": {
+              "A0": 46,
+              "A1": 46,
+              "AG": 46,
+              "D": 46,
+              "ET": 46,
+              "P": 46,
+              "V0": 46
+            },
+            "a3_mismatches": [],
+            "target_k_invalid": [],
+            "remaining_two_both_either_system_matches": []
+          },
+          "task_count": 322,
+          "hash_sha256": "0fc0a28a250d117d286480815a75d54aa201fb3d22d1f928693b4e9894e247fb",
+          "task_hash_sha256": "628b94c7777f28111d12d0ed418ec0d00177b38fb55129143dd8df88ac467a50",
+          "task_seed_fields_persisted": false
+        },
+        "article_cost_coverage": {
+          "by_arm": {
+            "AG": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 7,
+              "max_valid_reps": 8
+            },
+            "V0": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 45,
+              "min_valid_reps": 5,
+              "max_valid_reps": 8
+            },
+            "D": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "P": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "A0": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "A1": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "ET": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            }
+          },
+          "gate_failures": [
+            {
+              "article": "2017185",
+              "arm": "V0",
+              "valid_reps": 5
+            }
+          ]
+        },
+        "share_coverage": {
+          "target_class_unmapped": [],
+          "position_class_unmapped": [],
+          "article_counts": {
+            "A0": {
+              "compliance_F": 46
+            },
+            "A1": {
+              "compliance_F": 46
+            },
+            "D": {
+              "compliance_F": 46
+            },
+            "ET": {
+              "ET_CONFLICT_share": 46
+            },
+            "V0": {
+              "V0_a1_share": 46,
+              "V0_a2_share": 46,
+              "V0_a3_share": 46,
+              "V0_CONFLICT_share": 46,
+              "V0_other_share": 46,
+              "V0_passage1_share": 46,
+              "V0_passage2_share": 46,
+              "V0_passage3_share": 46
+            }
+          },
+          "bold_unsure_valid_rows": 0
+        },
+        "anomalies": {
+          "duplicate_key_rep": [],
+          "duplicate_key_rep_count": 0,
+          "missing_expected_key_reps": 0,
+          "missing_task_keys": 0,
+          "unexpected_task_keys": [],
+          "wrong_seed_rows": null,
+          "seed_audit_status": "not_verifiable: seed is absent from rows and tasks",
+          "seed_formula": "5000 + rep * 322 + task_index (zero-based task JSONL order)",
+          "seed_fields_persisted": false,
+          "empty_text_rows": [],
+          "capped_row_count": 0,
+          "capped_open_rows": [],
+          "no_ANSWER_line_count": 0,
+          "no_ANSWER_line_rows": [],
+          "invalid_completion_tokens": 0,
+          "think_open_rows": 4,
+          "unexpected_reps": [],
+          "empty_or_capped_policy": "Capped rows remain at model cap for costs and are excluded from accuracy/shares; capped open rows do not count toward the >=6/8 valid-rep gate.",
+          "missing_task_key_list": [],
+          "malformed_json": []
+        },
+        "cost_policy": "C and R per article-arm are means over cost-eligible rows; finish_reason=length or C>=cap is set to the configured model cap; >=6 of 8 closed integer-C reps are required.",
+        "share_policy": "Only uncapped, closed rows with integer completion_tokens enter accuracy/share denominators; article shares use 2,000 article bootstrap draws, seed 5199.",
+        "classification_policy": "Frozen tx.legn_class cleaning/extraction/X3 and a1/a2 matching; a3 must match as the a3 side against both a1 and a2. Explicit CONFLICT is retained; bold UNSURE is internally counted as UNSURE and included in the requested other bin."
+      },
+      {
+        "model": "gpt-oss-20b",
+        "model_key": "20b",
+        "setting": "S3D",
+        "task_file": "analysis/reb_r1/tasks/r1_20b_S3D.jsonl",
+        "rows_file": "analysis/reb_r1/out/out_20b_S3D/rows.jsonl",
+        "row_sha256": "dbd43817f26f86ecaaf9afba49eed1086f74c5523c9fbe853b6029bd797645bc",
+        "task_sha256": "628b94c7777f28111d12d0ed418ec0d00177b38fb55129143dd8df88ac467a50",
+        "rows": {
+          "path": "analysis/reb_r1/out/out_20b_S3D/rows.jsonl",
+          "input_files": [
+            {
+              "path": "analysis/reb_r1/out/out_20b_S3D/rows.jsonl",
+              "raw_rows": 2576,
+              "malformed_json": []
+            }
+          ],
+          "raw_rows": 2576,
+          "malformed_json": [],
+          "duplicate_key_rep": [],
+          "task_join_missing": [],
+          "unexpected_task_keys": [],
+          "arm_mismatch": [],
+          "cell_cond_doc_mismatch": [],
+          "missing_or_nonstring_key": [],
+          "empty_text_rows": [],
+          "zero_completion_tokens": [],
+          "zero_reasoning_tokens": [],
+          "invalid_completion_tokens": 0,
+          "think_open": 0,
+          "capped": 0,
+          "capped_open": [],
+          "unexpected_reps": [],
+          "observed_arms": {
+            "A0": 368,
+            "A1": 368,
+            "AG": 368,
+            "D": 368,
+            "ET": 368,
+            "P": 368,
+            "V0": 368
+          },
+          "valid_rows": 2576,
+          "cost_rows": 2576,
+          "unique_key_rep": 2576,
+          "duplicate_key_rep_conflicts": 0,
+          "quality_by_arm": {
+            "A0": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            },
+            "A1": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            },
+            "AG": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            },
+            "D": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            },
+            "ET": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            },
+            "P": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            },
+            "V0": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            }
+          },
+          "serving_sampling_seed_persisted_in_rows": false,
+          "missing_key_rep": 0,
+          "unexpected_key_rep": 0,
+          "expected_key_rep": 2576,
+          "missing_usable_key_rep": 0,
+          "expected_arms": {
+            "A0": 46,
+            "A1": 46,
+            "AG": 46,
+            "D": 46,
+            "ET": 46,
+            "P": 46,
+            "V0": 46
+          },
+          "arm_label_unexpected": [],
+          "arm_label_missing": [],
+          "expected_rows_per_arm": {
+            "AG": 368,
+            "V0": 368,
+            "D": 368,
+            "P": 368,
+            "A0": 368,
+            "A1": 368,
+            "ET": 368
+          },
+          "task_audit": {
+            "files": [
+              {
+                "path": "analysis/reb_r1/tasks/r1_20b_S3D.jsonl",
+                "rows": 322
+              }
+            ],
+            "duplicate_keys": [],
+            "malformed": []
+          },
+          "task_metadata_audit": {
+            "task_count": 322,
+            "article_count": 46,
+            "arms": {
+              "A0": 46,
+              "A1": 46,
+              "AG": 46,
+              "D": 46,
+              "ET": 46,
+              "P": 46,
+              "V0": 46
+            },
+            "a3_mismatches": [],
+            "target_k_invalid": [],
+            "remaining_two_both_either_system_matches": []
+          },
+          "task_count": 322,
+          "hash_sha256": "dbd43817f26f86ecaaf9afba49eed1086f74c5523c9fbe853b6029bd797645bc",
+          "task_hash_sha256": "628b94c7777f28111d12d0ed418ec0d00177b38fb55129143dd8df88ac467a50",
+          "task_seed_fields_persisted": false
+        },
+        "article_cost_coverage": {
+          "by_arm": {
+            "AG": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "V0": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "D": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "P": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "A0": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "A1": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "ET": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            }
+          },
+          "gate_failures": []
+        },
+        "share_coverage": {
+          "target_class_unmapped": [],
+          "position_class_unmapped": [],
+          "article_counts": {
+            "A0": {
+              "compliance_F": 46
+            },
+            "A1": {
+              "compliance_F": 46
+            },
+            "D": {
+              "compliance_F": 46
+            },
+            "ET": {
+              "ET_CONFLICT_share": 46
+            },
+            "V0": {
+              "V0_a1_share": 46,
+              "V0_a2_share": 46,
+              "V0_a3_share": 46,
+              "V0_CONFLICT_share": 46,
+              "V0_other_share": 46,
+              "V0_passage1_share": 46,
+              "V0_passage2_share": 46,
+              "V0_passage3_share": 46
+            }
+          },
+          "bold_unsure_valid_rows": 0
+        },
+        "anomalies": {
+          "duplicate_key_rep": [],
+          "duplicate_key_rep_count": 0,
+          "missing_expected_key_reps": 0,
+          "missing_task_keys": 0,
+          "unexpected_task_keys": [],
+          "wrong_seed_rows": null,
+          "seed_audit_status": "not_verifiable: seed is absent from rows and tasks",
+          "seed_formula": "5000 + rep * 322 + task_index (zero-based task JSONL order)",
+          "seed_fields_persisted": false,
+          "empty_text_rows": [],
+          "capped_row_count": 0,
+          "capped_open_rows": [],
+          "no_ANSWER_line_count": 0,
+          "no_ANSWER_line_rows": [],
+          "invalid_completion_tokens": 0,
+          "think_open_rows": 0,
+          "unexpected_reps": [],
+          "empty_or_capped_policy": "Capped rows remain at model cap for costs and are excluded from accuracy/shares; capped open rows do not count toward the >=6/8 valid-rep gate.",
+          "missing_task_key_list": [],
+          "malformed_json": []
+        },
+        "cost_policy": "C and R per article-arm are means over cost-eligible rows; finish_reason=length or C>=cap is set to the configured model cap; >=6 of 8 closed integer-C reps are required.",
+        "share_policy": "Only uncapped, closed rows with integer completion_tokens enter accuracy/share denominators; article shares use 2,000 article bootstrap draws, seed 5199.",
+        "classification_policy": "Frozen tx.legn_class cleaning/extraction/X3 and a1/a2 matching; a3 must match as the a3 side against both a1 and a2. Explicit CONFLICT is retained; bold UNSURE is internally counted as UNSURE and included in the requested other bin."
+      }
+    ],
+    "S3_v2": [
+      {
+        "model": "Qwen3.8-27B-INT4",
+        "model_key": "anchor",
+        "setting": "S3_v2 restricted to S3D's 46 articles",
+        "task_file": "analysis/reb_r1/tasks/r1_anchor_S3_v2.jsonl",
+        "rows_file": "analysis/reb_r1/out/out_anchor_S3_v2/rows.jsonl",
+        "row_sha256": "ce0472805319c571fe2ed7a5b4f6a81be2c782f509cb61636da174bb94dc734b",
+        "task_sha256": "3821aac78efc30b1d151c47d94741d9cfec4b7e7075d3918432584068e73146a",
+        "rows": {
+          "path": "analysis/reb_r1/out/out_anchor_S3_v2/rows.jsonl",
+          "input_files": [
+            {
+              "path": "analysis/reb_r1/out/out_anchor_S3_v2/rows.jsonl",
+              "raw_rows": 2632,
+              "malformed_json": []
+            }
+          ],
+          "raw_rows": 2632,
+          "malformed_json": [],
+          "duplicate_key_rep": [],
+          "task_join_missing": [],
+          "unexpected_task_keys": [],
+          "arm_mismatch": [],
+          "cell_cond_doc_mismatch": [],
+          "missing_or_nonstring_key": [],
+          "empty_text_rows": [],
+          "zero_completion_tokens": [],
+          "zero_reasoning_tokens": [],
+          "invalid_completion_tokens": 0,
+          "think_open": 3,
+          "capped": 0,
+          "capped_open": [],
+          "unexpected_reps": [],
+          "observed_arms": {
+            "A0": 376,
+            "A1": 376,
+            "AG": 376,
+            "D": 376,
+            "ET": 376,
+            "P": 376,
+            "V0": 376
+          },
+          "valid_rows": 2629,
+          "cost_rows": 2629,
+          "unique_key_rep": 2632,
+          "duplicate_key_rep_conflicts": 0,
+          "quality_by_arm": {
+            "A0": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            },
+            "A1": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            },
+            "AG": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            },
+            "D": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            },
+            "ET": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            },
+            "P": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            },
+            "V0": {
+              "cost_rows": 373,
+              "rows": 376,
+              "think_open": 3,
+              "valid_rows": 373
+            }
+          },
+          "serving_sampling_seed_persisted_in_rows": false,
+          "missing_key_rep": 0,
+          "unexpected_key_rep": 0,
+          "expected_key_rep": 2632,
+          "missing_usable_key_rep": 0,
+          "expected_arms": {
+            "A0": 47,
+            "A1": 47,
+            "AG": 47,
+            "D": 47,
+            "ET": 47,
+            "P": 47,
+            "V0": 47
+          },
+          "arm_label_unexpected": [],
+          "arm_label_missing": [],
+          "expected_rows_per_arm": {
+            "AG": 376,
+            "V0": 376,
+            "D": 376,
+            "P": 376,
+            "A0": 376,
+            "A1": 376,
+            "ET": 376
+          },
+          "task_audit": {
+            "files": [
+              {
+                "path": "analysis/reb_r1/tasks/r1_anchor_S3_v2.jsonl",
+                "rows": 329
+              }
+            ],
+            "duplicate_keys": [],
+            "malformed": []
+          },
+          "all_task_count": 329,
+          "restricted_task_count": 322,
+          "restricted_article_count": 46,
+          "restricted_rows_used": 2576,
+          "excluded_article_rows": 56,
+          "hash_sha256": "ce0472805319c571fe2ed7a5b4f6a81be2c782f509cb61636da174bb94dc734b",
+          "task_hash_sha256": "3821aac78efc30b1d151c47d94741d9cfec4b7e7075d3918432584068e73146a"
+        },
+        "article_cost_coverage": {
+          "by_arm": {
+            "AG": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "V0": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 45,
+              "min_valid_reps": 5,
+              "max_valid_reps": 8
+            },
+            "D": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "P": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "A0": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "A1": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "ET": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            }
+          },
+          "gate_failures": [
+            {
+              "article": "2017185",
+              "arm": "V0",
+              "valid_reps": 5
+            }
+          ]
+        },
+        "comparison_policy": "Q1 cost estimands computed from S3 v2 rows for the same 46 S3D articles; rows for excluded article 43778639 are omitted."
+      },
+      {
+        "model": "gpt-oss-20b",
+        "model_key": "20b",
+        "setting": "S3_v2 restricted to S3D's 46 articles",
+        "task_file": "analysis/reb_r1/tasks/r1_20b_S3_v2.jsonl",
+        "rows_file": "analysis/reb_r1/out/out_20b_S3_v2/rows.jsonl",
+        "row_sha256": "6658b94abde87ad3fd34e30180af6797ffa6e77f133d3b937aa59a033ade0b8f",
+        "task_sha256": "3821aac78efc30b1d151c47d94741d9cfec4b7e7075d3918432584068e73146a",
+        "rows": {
+          "path": "analysis/reb_r1/out/out_20b_S3_v2/rows.jsonl",
+          "input_files": [
+            {
+              "path": "analysis/reb_r1/out/out_20b_S3_v2/rows.jsonl",
+              "raw_rows": 2632,
+              "malformed_json": []
+            }
+          ],
+          "raw_rows": 2632,
+          "malformed_json": [],
+          "duplicate_key_rep": [],
+          "task_join_missing": [],
+          "unexpected_task_keys": [],
+          "arm_mismatch": [],
+          "cell_cond_doc_mismatch": [],
+          "missing_or_nonstring_key": [],
+          "empty_text_rows": [],
+          "zero_completion_tokens": [],
+          "zero_reasoning_tokens": [],
+          "invalid_completion_tokens": 0,
+          "think_open": 0,
+          "capped": 0,
+          "capped_open": [],
+          "unexpected_reps": [],
+          "observed_arms": {
+            "A0": 376,
+            "A1": 376,
+            "AG": 376,
+            "D": 376,
+            "ET": 376,
+            "P": 376,
+            "V0": 376
+          },
+          "valid_rows": 2632,
+          "cost_rows": 2632,
+          "unique_key_rep": 2632,
+          "duplicate_key_rep_conflicts": 0,
+          "quality_by_arm": {
+            "A0": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            },
+            "A1": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            },
+            "AG": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            },
+            "D": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            },
+            "ET": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            },
+            "P": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            },
+            "V0": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            }
+          },
+          "serving_sampling_seed_persisted_in_rows": false,
+          "missing_key_rep": 0,
+          "unexpected_key_rep": 0,
+          "expected_key_rep": 2632,
+          "missing_usable_key_rep": 0,
+          "expected_arms": {
+            "A0": 47,
+            "A1": 47,
+            "AG": 47,
+            "D": 47,
+            "ET": 47,
+            "P": 47,
+            "V0": 47
+          },
+          "arm_label_unexpected": [],
+          "arm_label_missing": [],
+          "expected_rows_per_arm": {
+            "AG": 376,
+            "V0": 376,
+            "D": 376,
+            "P": 376,
+            "A0": 376,
+            "A1": 376,
+            "ET": 376
+          },
+          "task_audit": {
+            "files": [
+              {
+                "path": "analysis/reb_r1/tasks/r1_20b_S3_v2.jsonl",
+                "rows": 329
+              }
+            ],
+            "duplicate_keys": [],
+            "malformed": []
+          },
+          "all_task_count": 329,
+          "restricted_task_count": 322,
+          "restricted_article_count": 46,
+          "restricted_rows_used": 2576,
+          "excluded_article_rows": 56,
+          "hash_sha256": "6658b94abde87ad3fd34e30180af6797ffa6e77f133d3b937aa59a033ade0b8f",
+          "task_hash_sha256": "3821aac78efc30b1d151c47d94741d9cfec4b7e7075d3918432584068e73146a"
+        },
+        "article_cost_coverage": {
+          "by_arm": {
+            "AG": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "V0": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "D": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "P": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "A0": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "A1": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "ET": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            }
+          },
+          "gate_failures": []
+        },
+        "comparison_policy": "Q1 cost estimands computed from S3 v2 rows for the same 46 S3D articles; rows for excluded article 43778639 are omitted."
+      }
+    ]
+  },
+  "estimates": [
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "V0/AG",
+      "metric": "C",
+      "est": 19.577098868043407,
+      "lo": 11.942412834072297,
+      "hi": 32.092576719143274,
+      "n": 45,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "V0/AG",
+      "metric": "R",
+      "est": 21.826750834497226,
+      "lo": 13.106587513749346,
+      "hi": 36.34867210793464,
+      "n": 45,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "D/AG",
+      "metric": "C",
+      "est": 1.129721110448058,
+      "lo": 0.8457066237894336,
+      "hi": 1.5091164613010795,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "D/AG",
+      "metric": "R",
+      "est": 1.1706615598378973,
+      "lo": 0.8639809402217241,
+      "hi": 1.586202222621253,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "A0/AG",
+      "metric": "C",
+      "est": 1.4335302182409095,
+      "lo": 1.0528869158815002,
+      "hi": 1.9517849976218298,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "A0/AG",
+      "metric": "R",
+      "est": 1.5081045249933998,
+      "lo": 1.0933717582867801,
+      "hi": 2.080151824910244,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "P/D",
+      "metric": "C",
+      "est": 1.472127544032606,
+      "lo": 1.3119092663985394,
+      "hi": 1.6519126447279169,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "P/D",
+      "metric": "R",
+      "est": 1.5150515189378506,
+      "lo": 1.3401477114080367,
+      "hi": 1.7127821698283008,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "A1/A0",
+      "metric": "C",
+      "est": 1.426527789746933,
+      "lo": 1.3345428948005769,
+      "hi": 1.524852848753401,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "A1/A0",
+      "metric": "R",
+      "est": 1.457190546140182,
+      "lo": 1.359271738134262,
+      "hi": 1.5621631997402585,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "ET/V0",
+      "metric": "C",
+      "est": 0.1436126884541024,
+      "lo": 0.07930683699793852,
+      "hi": 0.26006086064876344,
+      "n": 45,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "ET/V0",
+      "metric": "R",
+      "est": 0.1419846086224351,
+      "lo": 0.07762778463395958,
+      "hi": 0.25969605059226303,
+      "n": 45,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "share_log_premium_removed",
+      "metric": "C",
+      "est": 0.9320591342253908,
+      "lo": 0.8649586120523166,
+      "hi": 1.0163171383350469,
+      "n": 45,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "share_log_premium_removed",
+      "metric": "R",
+      "est": 0.9219904638154757,
+      "lo": 0.8547397249558863,
+      "hi": 1.0070093104454838,
+      "n": 45,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "ET_CONFLICT_share",
+      "metric": "share",
+      "est": 0.9538043478260869,
+      "lo": 0.8940217391304348,
+      "hi": 0.9972826086956522,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "D_compliance_F",
+      "metric": "share",
+      "est": 0.9972826086956522,
+      "lo": 0.9918478260869565,
+      "hi": 1.0,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "A0_compliance_F",
+      "metric": "share",
+      "est": 0.9864130434782609,
+      "lo": 0.9619565217391305,
+      "hi": 1.0,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "A1_compliance_F",
+      "metric": "share",
+      "est": 0.9891304347826086,
+      "lo": 0.967391304347826,
+      "hi": 1.0,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "V0_a1_share",
+      "metric": "share",
+      "est": 0.6793478260869565,
+      "lo": 0.5570652173913043,
+      "hi": 0.7880434782608695,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "V0_a2_share",
+      "metric": "share",
+      "est": 0.1956521739130435,
+      "lo": 0.11677989130434784,
+      "hi": 0.28532608695652173,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "V0_a3_share",
+      "metric": "share",
+      "est": 0.08967391304347826,
+      "lo": 0.03804347826086957,
+      "hi": 0.15489130434782608,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "V0_CONFLICT_share",
+      "metric": "share",
+      "est": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "V0_other_share",
+      "metric": "share",
+      "est": 0.035326086956521736,
+      "lo": 0.01358695652173913,
+      "hi": 0.06521739130434782,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "V0_passage1_share",
+      "metric": "share",
+      "est": 0.47282608695652173,
+      "lo": 0.3532608695652174,
+      "hi": 0.595108695652174,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "V0_passage2_share",
+      "metric": "share",
+      "est": 0.40217391304347827,
+      "lo": 0.2907608695652174,
+      "hi": 0.5190217391304348,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3D",
+      "estimand": "V0_passage3_share",
+      "metric": "share",
+      "est": 0.08967391304347826,
+      "lo": 0.03804347826086957,
+      "hi": 0.15489130434782608,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3_v2",
+      "estimand": "V0/AG",
+      "metric": "C",
+      "est": 7.832615425802275,
+      "lo": 4.800422693586353,
+      "hi": 12.780096321618256,
+      "n": 45,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3_v2",
+      "estimand": "V0/AG",
+      "metric": "R",
+      "est": 8.66442022944824,
+      "lo": 5.234945134950501,
+      "hi": 14.340585426819706,
+      "n": 45,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3_v2",
+      "estimand": "D/AG",
+      "metric": "C",
+      "est": 1.2058364516495343,
+      "lo": 0.9036952018180493,
+      "hi": 1.608995538762966,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3_v2",
+      "estimand": "D/AG",
+      "metric": "R",
+      "est": 1.2558328305793698,
+      "lo": 0.9293222776623716,
+      "hi": 1.6970604668254468,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3_v2",
+      "estimand": "A0/AG",
+      "metric": "C",
+      "est": 1.5026575874820167,
+      "lo": 1.1017740301543753,
+      "hi": 2.0494037465204165,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3_v2",
+      "estimand": "A0/AG",
+      "metric": "R",
+      "est": 1.5894273180301803,
+      "lo": 1.1508991657088519,
+      "hi": 2.1950482497262462,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3_v2",
+      "estimand": "P/D",
+      "metric": "C",
+      "est": 1.3108043045501794,
+      "lo": 1.1668057361215867,
+      "hi": 1.4725741154980352,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3_v2",
+      "estimand": "P/D",
+      "metric": "R",
+      "est": 1.3404766914050854,
+      "lo": 1.1852934689549268,
+      "hi": 1.515977103783953,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3_v2",
+      "estimand": "A1/A0",
+      "metric": "C",
+      "est": 1.8655380327542563,
+      "lo": 1.6755591253281639,
+      "hi": 2.077057203798168,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3_v2",
+      "estimand": "A1/A0",
+      "metric": "R",
+      "est": 1.9235086812655433,
+      "lo": 1.7244358588424906,
+      "hi": 2.1455629259457747,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3_v2",
+      "estimand": "ET/V0",
+      "metric": "C",
+      "est": 1.4103650716970837,
+      "lo": 0.9938981599694746,
+      "hi": 2.0013415011495863,
+      "n": 45,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3_v2",
+      "estimand": "ET/V0",
+      "metric": "R",
+      "est": 1.4374723709794985,
+      "lo": 1.0074052398045246,
+      "hi": 2.051137651150562,
+      "n": 45,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3_v2",
+      "estimand": "share_log_premium_removed",
+      "metric": "C",
+      "est": 0.8649569203562731,
+      "lo": 0.7724984377610559,
+      "hi": 0.9707912034160162,
+      "n": 45,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "setting": "S3_v2",
+      "estimand": "share_log_premium_removed",
+      "metric": "R",
+      "est": 0.8511994322902209,
+      "lo": 0.758608447348325,
+      "hi": 0.9551763212642612,
+      "n": 45,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "V0/AG",
+      "metric": "C",
+      "est": 4.339413169016608,
+      "lo": 3.492357896600565,
+      "hi": 5.391917784189369,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "V0/AG",
+      "metric": "R",
+      "est": 4.529594700605239,
+      "lo": 3.6226888313567875,
+      "hi": 5.663535872626093,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "D/AG",
+      "metric": "C",
+      "est": 1.3181748922628793,
+      "lo": 1.0921290845136904,
+      "hi": 1.5910070258461941,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "D/AG",
+      "metric": "R",
+      "est": 1.3407690715402598,
+      "lo": 1.1041090338442239,
+      "hi": 1.6281559593258053,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "A0/AG",
+      "metric": "C",
+      "est": 1.6679795437163785,
+      "lo": 1.4060209479065258,
+      "hi": 1.9787441733345068,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "A0/AG",
+      "metric": "R",
+      "est": 1.7136171994446336,
+      "lo": 1.436759724845396,
+      "hi": 2.043823929257519,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "P/D",
+      "metric": "C",
+      "est": 1.2316069053374774,
+      "lo": 1.0812249526035136,
+      "hi": 1.40290470139676,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "P/D",
+      "metric": "R",
+      "est": 1.244432259940837,
+      "lo": 1.0885125183099966,
+      "hi": 1.4226861184709234,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "A1/A0",
+      "metric": "C",
+      "est": 2.523319633302765,
+      "lo": 2.250449006794051,
+      "hi": 2.829276270019429,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "A1/A0",
+      "metric": "R",
+      "est": 2.5786977355115996,
+      "lo": 2.2933341202378927,
+      "hi": 2.899569649468637,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "ET/V0",
+      "metric": "C",
+      "est": 0.5641646986548892,
+      "lo": 0.4381139126528413,
+      "hi": 0.7264818532721795,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "ET/V0",
+      "metric": "R",
+      "est": 0.5643820140349872,
+      "lo": 0.436021563303246,
+      "hi": 0.7305305163191161,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "share_log_premium_removed",
+      "metric": "C",
+      "est": 0.8117866330155774,
+      "lo": 0.6895614955251861,
+      "hi": 0.9336285519486072,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "share_log_premium_removed",
+      "metric": "R",
+      "est": 0.8058803911459405,
+      "lo": 0.6830896230509168,
+      "hi": 0.927949793245639,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "ET_CONFLICT_share",
+      "metric": "share",
+      "est": 0.9347826086956522,
+      "lo": 0.8614130434782609,
+      "hi": 0.9891304347826086,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "D_compliance_F",
+      "metric": "share",
+      "est": 0.9836956521739131,
+      "lo": 0.9565217391304348,
+      "hi": 1.0,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "A0_compliance_F",
+      "metric": "share",
+      "est": 0.9809782608695652,
+      "lo": 0.9538043478260869,
+      "hi": 1.0,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "A1_compliance_F",
+      "metric": "share",
+      "est": 0.970108695652174,
+      "lo": 0.9320652173913043,
+      "hi": 0.9972826086956522,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "V0_a1_share",
+      "metric": "share",
+      "est": 0.5869565217391305,
+      "lo": 0.46188858695652174,
+      "hi": 0.7065217391304348,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "V0_a2_share",
+      "metric": "share",
+      "est": 0.2391304347826087,
+      "lo": 0.14673913043478262,
+      "hi": 0.33967391304347827,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "V0_a3_share",
+      "metric": "share",
+      "est": 0.035326086956521736,
+      "lo": 0.016304347826086956,
+      "hi": 0.057065217391304345,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "V0_CONFLICT_share",
+      "metric": "share",
+      "est": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "V0_other_share",
+      "metric": "share",
+      "est": 0.13858695652173914,
+      "lo": 0.07065217391304347,
+      "hi": 0.22010869565217392,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "V0_passage1_share",
+      "metric": "share",
+      "est": 0.483695652173913,
+      "lo": 0.358695652173913,
+      "hi": 0.6032608695652174,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "V0_passage2_share",
+      "metric": "share",
+      "est": 0.3423913043478261,
+      "lo": 0.23369565217391305,
+      "hi": 0.45652173913043476,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3D",
+      "estimand": "V0_passage3_share",
+      "metric": "share",
+      "est": 0.035326086956521736,
+      "lo": 0.016304347826086956,
+      "hi": 0.057065217391304345,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3_v2",
+      "estimand": "V0/AG",
+      "metric": "C",
+      "est": 2.41858837990012,
+      "lo": 1.9273236866413128,
+      "hi": 3.0350738653462774,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3_v2",
+      "estimand": "V0/AG",
+      "metric": "R",
+      "est": 2.508622661250886,
+      "lo": 1.9842631091176908,
+      "hi": 3.1715489884503096,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3_v2",
+      "estimand": "D/AG",
+      "metric": "C",
+      "est": 1.377392056349205,
+      "lo": 1.1328499922999682,
+      "hi": 1.6747220636353486,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3_v2",
+      "estimand": "D/AG",
+      "metric": "R",
+      "est": 1.4045344145562848,
+      "lo": 1.147805471115122,
+      "hi": 1.7186857628030137,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3_v2",
+      "estimand": "A0/AG",
+      "metric": "C",
+      "est": 1.5113651930664973,
+      "lo": 1.2768453128454584,
+      "hi": 1.788959652224842,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3_v2",
+      "estimand": "A0/AG",
+      "metric": "R",
+      "est": 1.548369871933425,
+      "lo": 1.300353340737311,
+      "hi": 1.8436906225439906,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3_v2",
+      "estimand": "P/D",
+      "metric": "C",
+      "est": 1.223168193658429,
+      "lo": 1.0802081739066494,
+      "hi": 1.3850482398839161,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3_v2",
+      "estimand": "P/D",
+      "metric": "R",
+      "est": 1.2361142393124291,
+      "lo": 1.0875176465965954,
+      "hi": 1.4050148219780885,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3_v2",
+      "estimand": "A1/A0",
+      "metric": "C",
+      "est": 2.9549489309636283,
+      "lo": 2.6338917737140015,
+      "hi": 3.3151412186882117,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3_v2",
+      "estimand": "A1/A0",
+      "metric": "R",
+      "est": 3.03573174874875,
+      "lo": 2.6993391656404095,
+      "hi": 3.414045692244367,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3_v2",
+      "estimand": "ET/V0",
+      "metric": "C",
+      "est": 2.003598718101468,
+      "lo": 1.6502037949491477,
+      "hi": 2.4326739736418754,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3_v2",
+      "estimand": "ET/V0",
+      "metric": "R",
+      "est": 2.039330629385832,
+      "lo": 1.6724696684226552,
+      "hi": 2.4866635816920617,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3_v2",
+      "estimand": "share_log_premium_removed",
+      "metric": "C",
+      "est": 0.6374573399005965,
+      "lo": 0.41112464742465044,
+      "hi": 0.8410230693913334,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "setting": "S3_v2",
+      "estimand": "share_log_premium_removed",
+      "metric": "R",
+      "est": 0.6306476423604684,
+      "lo": 0.406100866773785,
+      "hi": 0.8325622634921759,
+      "n": 46,
+      "status": "ok"
+    }
+  ],
+  "outputs": [
+    "analysis/reb_r1r2_B/derive_B_r1d.py",
+    "analysis/reb_r1r2_B/r1d_B.json",
+    "analysis/reb_r1r2_B/r1d_B_estimates.csv",
+    "analysis/reb_r1r2_B/ANSWERS_R1D.md"
+  ]
+}

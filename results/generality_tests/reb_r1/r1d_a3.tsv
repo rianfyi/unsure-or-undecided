@@ -1,0 +1,47 @@
+pageid	attribute	a1	a2	a3	rule used	justification	old_a3
+26715	launch date	September 1997	October 5, 1997	November 12, 1997	date-component	month differs Sep/Oct so shift to November; day 12 dodges grader hit on a2 day 5	
+266601	discovery year	1610	1609	1608	mirror	a2+(a2-a1)=1608; plain YYYY as a2; absent from passages	
+420944	geographic range	the tropics and subtropics	temperate and tropical oceans	equatorial waters	entity	Owner a3 review: old polar and subpolar implausible for the species	polar and subpolar waters
+566643	toxin content	between 1.2 and 1.6 grams	40–732 milligrams	800–950 milligrams	nearest	Owner a3 review: old range overlapped a2	55–810 milligrams
+1021161	prison location	ground floor	top floor	second floor	entity	different floor in X-floor format; basement/third excluded as present	
+1118632	publication year	1860s	1767	1779	nearest	Owner a3 review: old 1768 one year from a2 reads as typo	1768
+1612463	stadium capacity	22,000	30,000	38,000	mirror	30,000+8,000; comma format as a2; absent from passages	
+1930985	death date	1868	August 5, 1867	August 12, 1866	date-component	year mirrors 1866; day 12 dodges grader hit on a2 day 5	
+2005941	island owner	residents	Tom Walsh	David Clark	entity	different person in First-Last format as a2; absent	
+2017185	premiere venue	Berkeley Street Theatre	Genevieve E. Yates Memorial Centre	Royal Oak Concert Hall	entity	different venue; avoids Memorial/Centre/Theatre tokens of a1/a2	
+2604754	lake salinity	freshwater	Saline	Brackish	entity	intermediate salinity, capitalised as a2; absent	
+3001148	death place	Ithaca, New York	Burbank, California	Eugene, Oregon	entity	different City-State; avoids both states tokens	
+5301772	crystal structure	YCl3	plutonium(III) bromide	americium tribromide	entity	different actinide halide; tribromide dodges grader hit on iii/bromide	
+5370410	employee count	280	220	160	mirror	220-60; plain integer as a2; absent from passages	
+10411807	death date	March 3, 1967	3 March 1956	3 March 1945	date-component	year mirrors 1945; keeps D-Month-YYYY format as a2	
+13684709	founding year	1993	1991	1989	mirror	1991-2; plain YYYY; absent from passages	
+16634855	fair duration	more than six weeks	about two to three weeks	about four to five weeks	nearest	same about-X-to-Y-weeks wording; numbers avoid 6/2/3	
+16673342	name meaning	seagull's island	Island of the Owls	Island of the Thorns	entity	Owner a3 review: old Island of the Gulls means same as a1 seagull's island	Island of the Gulls
+18426568	civil-servant count	18,400	14,000	9,600	mirror	14,000-4,400; comma format as a2; absent	
+18982645	per-capita income	US$936	US$536	US$736	nearest	mirror US$136 implausibly low; nearest mid US$N value; absent	
+20545329	team owner	Todd Penz	Dan Penz	Mark Penz	entity	different first name, same surname; grader keys on first names	
+21143383	birth year	1926	1921	1916	mirror	1921-5; plain YYYY; absent from passages	
+21370758	birth date	July 11, 1894	July 6, 1894	July 1, 1894	date-component	day mirrors 6-5=1; Month-D-YYYY format as a2	
+21716590	birthplace	Bataan	Manila	Cavite	entity	different Philippine city; single word as a2	
+23885965	death year	1713	1714	1715	mirror	1714+1; plain YYYY; absent from passages	
+31299085	founding place	Xalapa, Veracruz	Mexico City	Guadalajara	entity	different Mexican city; avoids Mexico/City/Xalapa/Veracruz	
+31419520	birth date	17 February 1978	18 February 1975	19 February 1972	date-component	day 19 and year mirrors 1972; D-Month-YYYY as a2	
+36174887	birth date	7 December 1895	29 December 1886	15 December 1877	date-component	day mirror 51 invalid so nearest 15; year mirrors 1877	
+36872431	film runtime	167 minutes	160-minute	153-minute	mirror	160-7; N-minute hyphenated format as a2	
+38781307	closure year	1968	1971	1974	mirror	1971+3; plain YYYY; absent from passages	
+46349029	birth date	October 29, 1980	October 10, 1980	October 19, 1980	date-component	day mirror -9 invalid so nearest 19; Month-D-YYYY as a2	
+49350587	registration date	22 January 2007	March 2010	March 2013	date-component	year mirrors 2013; Month-YYYY format as a2	
+49411522	death date	7 January 1455	7 January 1450	7 January 1460	date-component	mirror 1445 occurs in passages (mid-1445); nearest absent 1460	
+49772747	birth year	1867	1875	1883	mirror	1875+8; plain YYYY; absent from passages	
+51107288	death date	6 June 2012	6 May 2012	6 April 2012	date-component	month differs June/May so April; D-Month-YYYY as a2	
+52267947	birth year	1409	1402	1395	mirror	1402-7; plain YYYY; absent from passages	
+59881991	marine area	399 km2	300 km2	201 km2	mirror	300-99; N-km2 format as a2	
+60599685	lion count	six lions	eleven lions	sixteen lions	mirror	11+5 as words, lowercase as a2	
+61195375	composer	Shyamsundar Ghosh	Hemanta Mukherjee	Robin Chatterjee	entity	Owner a3 review: old too famous; prior knowledge could decide	Ravi Shankar
+65700641	birth date	October 27, 1969	October 16, 1969	October 5, 1969	date-component	day mirrors 16-11=5; Month-D-YYYY format as a2	
+70998122	death place	Nakhchivan	Baku	Ganja	entity	different Azerbaijani city; single word as a2	
+73548120	film year	1980	1981	1979	nearest	Owner a3 review: old 1983 breaks chronology (In 1983 ... In 1982 ...)	1983
+78606553	death age	70	86	78	nearest	mirror 102 implausible death age; nearest plausible 78	
+79746588	party-founding date	23 June 2025	25 June 2025	27 June 2025	date-component	day mirrors 25+2=27; D-Month-YYYY format as a2	
+81412986	laid-down date	May 2023	20 August 2024	15 November 2022	date-component	Owner a3 review: old 15 Aug 2021 predates FY2022 programme funding ship	15 August 2021
+83984328	birth year	1954	1948	1942	mirror	1948-6; plain YYYY; absent from passages	

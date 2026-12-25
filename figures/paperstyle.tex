@@ -1,0 +1,76 @@
+% Palette (Okabe-Ito, refined)
+\definecolor{cQwen}{HTML}{0072B2}     % Qwen3.8-27B (INT4 filled, bf16 hollow)
+\definecolor{cOssS}{HTML}{E69F00}     % gpt-oss-20b
+\definecolor{cOssL}{HTML}{CC79A7}     % gpt-oss-120b
+\definecolor{cOlmoS}{HTML}{D55E00}    % Olmo-3-7B-Think
+\definecolor{cOlmoL}{HTML}{8C510A}    % Olmo-3-32B-Think
+\definecolor{cNemo}{HTML}{009E73}     % Nemotron-3-Nano-30B
+\definecolor{cKtwo}{HTML}{707070}     % K2-Horizon-7B
+\definecolor{cHaiku}{HTML}{56B4E9}
+\definecolor{cSonnet}{HTML}{B89B00}
+\definecolor{cOpus}{HTML}{222222}
+% CONDITIONS. Colour always means what the instruction does, in every figure of the paper.
+\definecolor{cDecide}{HTML}{1F5FBF}   % decides the report: directive, command, declarative decision
+\definecolor{cClaim}{HTML}{D9480F}    % claims which source is right: source claim
+\definecolor{cPermit}{HTML}{C79A00}   % allows either value: permission (always label directly, contrast 2.6:1)
+\definecolor{cCheck}{HTML}{0E8F6E}    % lets the model decline: stopping rule, licence, abstention prompt
+\definecolor{cUnres}{HTML}{222222}    % unresolved / no sentence (the untreated reference)
+\definecolor{cAgree}{HTML}{A0A0A0}    % agreeing controls
+\definecolor{cNeutral}{HTML}{6E6E6E}  % neutral filler clause
+\colorlet{cDir}{cDecide}\colorlet{cPerm}{cPermit}\colorlet{cRule}{cCheck}
+% neutrals
+\definecolor{axgray}{HTML}{9A9A9A}
+\definecolor{txgray}{HTML}{555555}
+\definecolor{gridc}{HTML}{EEEEEE}
+\definecolor{bandc}{HTML}{F6F6F6}
+\definecolor{goodc}{HTML}{EAF5EE}
+\newcommand{\figfont}{\sffamily\footnotesize}
+\newcommand{\figsmall}{\sffamily\scriptsize}
+\pgfplotsset{
+  paper/.style={
+    clip=true,clip mode=individual,clip marker paths=true,
+    axis lines*=left,
+    axis line style={axgray,line width=0.5pt},
+    every tick/.style={axgray,line width=0.45pt},
+    tick align=outside, major tick length=2.5pt, minor tick length=0pt,
+    tick label style={font=\figfont,text=txgray},
+    xlabel style={font=\figfont,text=black!85},
+    ylabel style={font=\figfont,text=black!85},
+    title style={font=\figtitle,text=black!90,yshift=-3pt},
+    legend style={draw=none,fill=none,font=\figfont,text=black!85,
+                  legend columns=-1,/tikz/every even column/.append style={column sep=9pt}},
+    legend cell align=left,
+    xmajorgrids=false, ymajorgrids=false, major grid style={gridc,line width=0.5pt},
+    every axis plot/.append style={line width=1.2pt},
+    scaled ticks=false, log ticks with fixed point,
+    /pgf/number format/.cd, 1000 sep={{,}},
+  },
+  % dot-and-interval plots
+  pdot/.style={only marks,mark=*,mark size=2.2pt,mark options={draw=white,line width=0.4pt}},
+  pdothollow/.style={only marks,mark=*,mark size=2.2pt,mark options={fill=white,line width=0.9pt}},
+  pci/.style={line width=0.75pt,line cap=round},
+  refline/.style={densely dashed,axgray,line width=0.55pt},
+  band/.style={fill=bandc,draw=none},
+  % line plots
+  pline/.style={line width=1.3pt,line join=round},
+  pband/.style={draw=none,fill opacity=0.18},
+}
+\newcommand{\dlabel}[3]{\node[anchor=west,font=\figfont,text=#1,inner sep=1pt] at (#2) {#3};}  % direct label
+
+% Raw TikZ paths must use the same clipping rectangle as plotted data.
+\newenvironment{paperaxisclip}{\begin{scope}\clip (rel axis cs:0,0) rectangle (rel axis cs:1,1);}{\end{scope}}
+% Measure the complete graphic, including axis labels and external annotations.
+\newsavebox{\papergraphicbox}
+\newcounter{papergraphic}
+\newenvironment{papergraphic}{\begin{lrbox}{\papergraphicbox}}{%
+  \end{lrbox}\stepcounter{papergraphic}%
+  \typeout{S577 GRAPHIC \thepapergraphic: natural=\the\wd\papergraphicbox; limit=\the\linewidth}%
+  \ifdim\wd\papergraphicbox>\linewidth
+    \resizebox{\linewidth}{!}{\usebox{\papergraphicbox}}%
+  \else\usebox{\papergraphicbox}\fi}
+
+% Direct label in ink, with an optional short colour key before it.
+\newcommand{\condkey}[2]{{\color{#1}\rule[0.35ex]{8pt}{1.6pt}}\,#2}
+% Takeaway sentence that opens every caption, and the note block under a table.
+\newcommand{\takeaway}[1]{\textbf{#1}}
+\newcommand{\tabnote}[1]{\par\vspace{3pt}{\tabfont\color{black!75}\raggedright #1\par}}

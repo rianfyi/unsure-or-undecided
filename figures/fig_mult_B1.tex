@@ -1,0 +1,124 @@
+% Figure fragment for inclusion with \input. The data table is local to g3.
+\definecolor{B1INT4}{HTML}{0072B2}
+\definecolor{B1BF16}{HTML}{56B4E9}
+\definecolor{B1GPTOSS}{HTML}{E69F00}
+\definecolor{B1NEMO}{HTML}{009E73}
+\definecolor{B1OLMO}{HTML}{D55E00}
+\definecolor{B1K2}{HTML}{CC79A7}
+\pgfplotsset{compat=1.18}
+\pgfplotsset{
+  bOneKeep/.style n args={2}{
+    x filter/.code={
+      \edef\bOneRowModel{\thisrow{model}}%
+      \edef\bOneTargetModel{#1}%
+      \edef\bOneRowCorpus{\thisrow{corpus}}%
+      \edef\bOneTargetCorpus{#2}%
+      \ifx\bOneRowModel\bOneTargetModel
+        \ifx\bOneRowCorpus\bOneTargetCorpus
+        \else\def\pgfmathresult{nan}\fi
+      \else\def\pgfmathresult{nan}\fi
+    }
+  }
+}
+\newcommand{\bOneSeries}[3]{%
+  \addplot+[
+    only marks,mark=*,mark size=2.8pt,color=#3,
+    mark options={draw=black,fill=#3,line width=0.55pt},
+    error bars/.cd,x dir=both,x explicit,error mark=|,
+    error mark options={mark size=1.5pt,draw=#3,solid},
+    error bar style={draw=#3,line width=0.7pt,solid}
+  ] table[
+    col sep=comma,x=multiplier,y=ypos,
+    x error plus expr={\thisrow{hi}-\thisrow{multiplier}},
+    x error minus expr={\thisrow{multiplier}-\thisrow{lo}},
+    bOneKeep={#2}{#1}
+  ]{figs/data/mult_B1.csv};%
+}
+\newcommand{\bOneCensoredKTwo}[1]{%
+  \addplot+[
+    only marks,mark=o,mark size=2.9pt,color=B1K2,
+    mark options={draw=black,fill=white,line width=0.75pt},
+    error bars/.cd,x dir=both,x explicit,error mark=|,
+    error mark options={mark size=1.5pt,draw=B1K2,solid},
+    error bar style={draw=B1K2,line width=0.7pt,solid}
+  ] table[
+    col sep=comma,x=multiplier,y=ypos,
+    x error plus expr={\thisrow{hi}-\thisrow{multiplier}},
+    x error minus expr={\thisrow{multiplier}-\thisrow{lo}},
+    bOneKeep={K2-H7B}{#1}
+  ]{figs/data/mult_B1.csv};%
+}
+\begin{figure}[t]
+\centering
+\begin{minipage}[t]{0.495\linewidth}\centering
+{\fontsize{9}{11}\selectfont\bfseries Constructed documents}\par\vspace{1pt}
+\begin{tikzpicture}
+\begin{axis}[
+  width=\linewidth,height=2.0in,
+  xmode=log,log ticks with fixed point,xmin=0.8,xmax=400,
+  xtick={1,2,5,10,20,50,100,200},
+  xticklabels={1,2,5,10,20,50,100,200},
+  ymin=-0.6,ymax=5.6,y dir=reverse,ytick={0,1,2,3,4,5},
+  yticklabels={
+    \textcolor{B1INT4}{Qwen INT4},
+    \textcolor{B1BF16}{Qwen bf16},
+    \textcolor{B1GPTOSS}{gpt-oss-20b},
+    \textcolor{B1NEMO}{Nemotron-30B},
+    \textcolor{B1OLMO}{Olmo-32B-T},
+    \textcolor{B1K2}{K2-H7B}
+  },
+  tick label style={font=\fontsize{7.5}{9}\selectfont},
+  tick style={line width=0.4pt,color=black},
+  axis lines=left,axis line style={-,line width=0.6pt,color=black},
+  major grid style={gray!15,line width=0.35pt},grid=both,
+  xlabel={cost multiplier\\(unresolved / agreeing controls)},
+  xlabel style={font=\fontsize{8.5}{10}\selectfont,align=center},
+  enlargelimits=false,clip=true
+]
+\draw[gray!60,densely dashed,line width=0.65pt]
+  (axis cs:1,-0.6) -- (axis cs:1,5.6);
+\bOneSeries{constructed}{Qwen INT4}{B1INT4}
+\bOneSeries{constructed}{Qwen bf16}{B1BF16}
+\bOneSeries{constructed}{gpt-oss-20b}{B1GPTOSS}
+\bOneSeries{constructed}{Nemotron-30B}{B1NEMO}
+\bOneSeries{constructed}{Olmo-32B-T}{B1OLMO}
+\bOneCensoredKTwo{constructed}
+\draw[->,color=B1K2,line width=0.7pt,solid]
+  (axis cs:195,5) -- (axis cs:320,5);
+\node[anchor=east,font=\fontsize{7.5}{8.5}\selectfont,text=B1K2]
+  at (axis cs:390,4.5) {$\geq176\times$};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.495\linewidth}\centering
+{\fontsize{9}{11}\selectfont\bfseries Wikipedia contradictions}\par\vspace{1pt}
+\begin{tikzpicture}
+\begin{axis}[
+  width=\linewidth,height=2.0in,
+  xmode=log,log ticks with fixed point,xmin=0.8,xmax=50,
+  xtick={1,2,5,10,20,50},
+  xticklabels={1,2,5,10,20,50},
+  ymin=-0.6,ymax=5.6,y dir=reverse,ytick={0,1,2,3,4,5},
+  yticklabels={},
+  tick label style={font=\fontsize{7.5}{9}\selectfont},
+  tick style={line width=0.4pt,color=black},
+  axis lines=left,axis line style={-,line width=0.6pt,color=black},
+  major grid style={gray!15,line width=0.35pt},grid=both,
+  xlabel={cost multiplier\\(unresolved / agreeing controls)},
+  xlabel style={font=\fontsize{8.5}{10}\selectfont,align=center},
+  enlargelimits=false,clip=true
+]
+\draw[gray!60,densely dashed,line width=0.65pt]
+  (axis cs:1,-0.6) -- (axis cs:1,5.6);
+\bOneSeries{wikipedia}{Qwen INT4}{B1INT4}
+\bOneSeries{wikipedia}{Qwen bf16}{B1BF16}
+\bOneSeries{wikipedia}{gpt-oss-20b}{B1GPTOSS}
+\bOneSeries{wikipedia}{Nemotron-30B}{B1NEMO}
+\bOneSeries{wikipedia}{Olmo-32B-T}{B1OLMO}
+\bOneSeries{wikipedia}{K2-H7B}{B1K2}
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+\caption{Cost multipliers are unresolved cost divided by matched agreeing-control cost. Points and bars are 95\% intervals; the dashed line is 1$\times$. The open K2-H7B point and arrow show the censored lower bound.}
+\label{fig:mult-B1}
+\end{figure}

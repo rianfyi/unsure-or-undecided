@@ -1,0 +1,242 @@
+% ICLR 2027 appendix figure: six model panels, each showing both corpora.
+% Requires TikZ and PGFPlots in the parent document preamble.
+\definecolor{ModelQwenInt}{HTML}{0072B2}
+\definecolor{ModelQwenBf}{HTML}{56B4E9}
+\definecolor{ModelGptOss}{HTML}{E69F00}
+\definecolor{ModelNemo}{HTML}{009E73}
+\definecolor{ModelOlmo}{HTML}{D55E00}
+\definecolor{ModelK2}{HTML}{CC79A7}
+\definecolor{CurveUnresolved}{HTML}{B2182B}
+\definecolor{CurveDirective}{HTML}{0072B2}
+\definecolor{CurvePermission}{HTML}{E69F00}
+
+\pgfplotsset{
+  survkeep/.style n args={3}{
+    x filter/.code={
+      \edef\svmodel{\thisrow{model}}\edef\svwantedmodel{#1}%
+      \edef\svcorpus{\thisrow{corpus}}\edef\svwantedcorpus{#2}%
+      \edef\svcurve{\thisrow{curve}}\edef\svwantedcurve{#3}%
+      \ifx\svmodel\svwantedmodel
+        \ifx\svcorpus\svwantedcorpus
+          \ifx\svcurve\svwantedcurve
+          \else\def\pgfmathresult{nan}\fi
+        \else\def\pgfmathresult{nan}\fi
+      \else\def\pgfmathresult{nan}\fi
+    }
+  },
+  survend/.style n args={3}{
+    x filter/.code={
+      \edef\svmodel{\thisrow{model}}\edef\svwantedmodel{#1}%
+      \edef\svcorpus{\thisrow{corpus}}\edef\svwantedcorpus{#2}%
+      \edef\svcurve{\thisrow{curve}}\edef\svwantedcurve{#3}%
+      \let\svxresult\pgfmathresult
+      \pgfmathtruncatemacro{\svcapmatch}{\thisrow{t}==\thisrow{cap}}%
+      \ifx\svmodel\svwantedmodel
+        \ifx\svcorpus\svwantedcorpus
+          \ifx\svcurve\svwantedcurve
+            \ifnum\svcapmatch=1
+              \let\pgfmathresult\svxresult
+            \else\def\pgfmathresult{nan}\fi
+          \else\def\pgfmathresult{nan}\fi
+        \else\def\pgfmathresult{nan}\fi
+      \else\def\pgfmathresult{nan}\fi
+    }
+  }
+}
+
+% #1 model, #2 corpus, #3 instruction, #4 instruction color,
+% #5 corpus line style, #6 filled marker, #7 open endpoint marker,
+% #8 endpoint-label offset.
+\newcommand{\SurvivalCurve}[8]{%
+  \addplot+[forget plot,no marks,each nth point=2,draw=#4,#5,line width=0.9pt]
+    table[col sep=comma,x=t,y=S,survkeep={#1}{#2}{#3}]{figs/data/survival_grid.csv};
+  \addplot+[
+    forget plot,only marks,each nth point=15,
+    mark=#6,mark size=1.4pt,
+    mark options={draw=black!78,fill=#4,line width=0.55pt},
+    error bars/.cd,
+      y dir=both,y explicit,
+      error bar style={draw=#4,line width=0.7pt},
+      error mark=|,
+      error mark options={mark size=1.5pt,line width=0.7pt}
+  ] table[
+    col sep=comma,x=t,y=S,
+    y error plus expr={\thisrow{hi}-\thisrow{S}},
+    y error minus expr={\thisrow{S}-\thisrow{lo}},
+    survkeep={#1}{#2}{#3}
+  ]{figs/data/survival_grid.csv};
+  \addplot+[
+    forget plot,only marks,
+    mark=#7,mark size=1.4pt,
+    mark options={fill=white,draw=black!82,line width=0.7pt},
+    nodes near coords={\(\to\,\geq\)},
+    every node near coord/.style={
+      font=\fontsize{5.5}{6.2}\selectfont,
+      anchor=west,inner sep=0pt,xshift=1.2pt,yshift=#8,text=black
+    }
+  ] table[col sep=comma,x=t,y=S,survend={#1}{#2}{#3}]{figs/data/survival_grid.csv};
+}
+
+\newcommand{\ModelTitle}[2]{%
+  \begingroup\setlength{\fboxsep}{0.45pt}%
+  \raisebox{0.15ex}{\fcolorbox{black!78}{#1}{\rule{0pt}{4.6pt}\rule{4.6pt}{0pt}}}%
+  \hspace{2.2pt}#2\endgroup
+}
+
+\begin{figure}[p]
+\centering
+\begingroup
+\pgfplotsset{
+  compat=1.18,
+  width=\linewidth,height=1.00in,
+  xmode=log,log basis x=10,
+  xmin=16,xmax=200000,
+  xtick={1000,100000},
+  xticklabels={1k,100k},
+  scaled ticks=false,
+  ymin=-0.025,ymax=1.035,
+  ytick={0,0.25,0.5,0.75,1},
+  yticklabels={0,.25,.50,.75,1.00},
+  axis lines*=left,
+  axis line style={draw=black,line width=0.55pt,-},
+  tick style={draw=black,line width=0.45pt},
+  tick label style={font=\fontsize{7.5}{8.5}\selectfont,text=black},
+  label style={font=\fontsize{8.5}{9.5}\selectfont,text=black},
+  title style={font=\bfseries\fontsize{9}{10}\selectfont,text=black,yshift=-1pt},
+  grid=major,
+  major grid style={draw=gray!15,line width=0.35pt},
+  clip=false,
+  unbounded coords=discard,
+  filter discard warning=false
+}
+
+\noindent
+\begin{minipage}[t]{0.30\linewidth}\centering
+\begin{tikzpicture}
+\begin{axis}[
+  title={\ModelTitle{ModelQwenInt}{Qwen3.8-27B INT4}},
+  ylabel={Share of calls with $\geq t$ tokens},
+  xlabel={},
+]
+\SurvivalCurve{Qwen3.8-27B INT4}{constructed}{unresolved}{CurveUnresolved}{solid}{*}{o}{2pt}
+\SurvivalCurve{Qwen3.8-27B INT4}{constructed}{directive}{CurveDirective}{solid}{square*}{square}{5pt}
+\SurvivalCurve{Qwen3.8-27B INT4}{constructed}{permission}{CurvePermission}{solid}{triangle*}{triangle}{8pt}
+\SurvivalCurve{Qwen3.8-27B INT4}{wikipedia}{unresolved}{CurveUnresolved}{dashed}{*}{o}{11pt}
+\SurvivalCurve{Qwen3.8-27B INT4}{wikipedia}{directive}{CurveDirective}{dashed}{square*}{square}{14pt}
+\SurvivalCurve{Qwen3.8-27B INT4}{wikipedia}{permission}{CurvePermission}{dashed}{triangle*}{triangle}{17pt}
+\end{axis}
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.30\linewidth}\centering
+\begin{tikzpicture}
+\begin{axis}[
+  title={\ModelTitle{ModelQwenBf}{Qwen3.8-27B bf16}},
+  yticklabels={0,.25,.50,.75,1.00},
+  xlabel={},
+]
+\SurvivalCurve{Qwen3.8-27B bf16}{constructed}{unresolved}{CurveUnresolved}{solid}{*}{o}{2pt}
+\SurvivalCurve{Qwen3.8-27B bf16}{constructed}{directive}{CurveDirective}{solid}{square*}{square}{5pt}
+\SurvivalCurve{Qwen3.8-27B bf16}{wikipedia}{unresolved}{CurveUnresolved}{dashed}{*}{o}{11pt}
+\SurvivalCurve{Qwen3.8-27B bf16}{wikipedia}{directive}{CurveDirective}{dashed}{square*}{square}{14pt}
+\end{axis}
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.30\linewidth}\centering
+\begin{tikzpicture}
+\begin{axis}[
+  title={\ModelTitle{ModelGptOss}{gpt-oss-20b}},
+  yticklabels={0,.25,.50,.75,1.00},
+  xlabel={},
+]
+\SurvivalCurve{gpt-oss-20b}{constructed}{unresolved}{CurveUnresolved}{solid}{*}{o}{2pt}
+\SurvivalCurve{gpt-oss-20b}{constructed}{directive}{CurveDirective}{solid}{square*}{square}{5pt}
+\SurvivalCurve{gpt-oss-20b}{constructed}{permission}{CurvePermission}{solid}{triangle*}{triangle}{8pt}
+\SurvivalCurve{gpt-oss-20b}{wikipedia}{unresolved}{CurveUnresolved}{dashed}{*}{o}{11pt}
+\SurvivalCurve{gpt-oss-20b}{wikipedia}{directive}{CurveDirective}{dashed}{square*}{square}{14pt}
+\SurvivalCurve{gpt-oss-20b}{wikipedia}{permission}{CurvePermission}{dashed}{triangle*}{triangle}{17pt}
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+
+\vspace{0.03in}
+
+\noindent
+\begin{minipage}[t]{0.30\linewidth}\centering
+\begin{tikzpicture}
+\begin{axis}[
+  title={\ModelTitle{ModelNemo}{Nemotron-3-Nano-30B}},
+  ylabel={Share of calls with $\geq t$ tokens},
+  xlabel={Reasoning tokens $t$},
+]
+\SurvivalCurve{Nemotron-3-Nano-30B}{constructed}{unresolved}{CurveUnresolved}{solid}{*}{o}{2pt}
+\SurvivalCurve{Nemotron-3-Nano-30B}{constructed}{directive}{CurveDirective}{solid}{square*}{square}{5pt}
+\SurvivalCurve{Nemotron-3-Nano-30B}{constructed}{permission}{CurvePermission}{solid}{triangle*}{triangle}{8pt}
+\SurvivalCurve{Nemotron-3-Nano-30B}{wikipedia}{unresolved}{CurveUnresolved}{dashed}{*}{o}{11pt}
+\SurvivalCurve{Nemotron-3-Nano-30B}{wikipedia}{directive}{CurveDirective}{dashed}{square*}{square}{14pt}
+\SurvivalCurve{Nemotron-3-Nano-30B}{wikipedia}{permission}{CurvePermission}{dashed}{triangle*}{triangle}{17pt}
+\end{axis}
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.30\linewidth}\centering
+\begin{tikzpicture}
+\begin{axis}[
+  title={\ModelTitle{ModelOlmo}{Olmo-3-32B-Think}},
+  yticklabels={0,.25,.50,.75,1.00},
+  xlabel={Reasoning tokens $t$},
+]
+\SurvivalCurve{Olmo-3-32B-Think}{constructed}{unresolved}{CurveUnresolved}{solid}{*}{o}{2pt}
+\SurvivalCurve{Olmo-3-32B-Think}{constructed}{directive}{CurveDirective}{solid}{square*}{square}{5pt}
+\SurvivalCurve{Olmo-3-32B-Think}{constructed}{permission}{CurvePermission}{solid}{triangle*}{triangle}{8pt}
+\SurvivalCurve{Olmo-3-32B-Think}{wikipedia}{unresolved}{CurveUnresolved}{dashed}{*}{o}{11pt}
+\SurvivalCurve{Olmo-3-32B-Think}{wikipedia}{directive}{CurveDirective}{dashed}{square*}{square}{14pt}
+\SurvivalCurve{Olmo-3-32B-Think}{wikipedia}{permission}{CurvePermission}{dashed}{triangle*}{triangle}{17pt}
+\end{axis}
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.30\linewidth}\centering
+\begin{tikzpicture}
+\begin{axis}[
+  title={\ModelTitle{ModelK2}{K2-Horizon-7B}},
+  yticklabels={0,.25,.50,.75,1.00},
+  xlabel={Reasoning tokens $t$},
+]
+\SurvivalCurve{K2-Horizon-7B}{constructed}{unresolved}{CurveUnresolved}{solid}{*}{o}{2pt}
+\SurvivalCurve{K2-Horizon-7B}{constructed}{directive}{CurveDirective}{solid}{square*}{square}{5pt}
+\SurvivalCurve{K2-Horizon-7B}{constructed}{permission}{CurvePermission}{solid}{triangle*}{triangle}{8pt}
+\SurvivalCurve{K2-Horizon-7B}{wikipedia}{unresolved}{CurveUnresolved}{dashed}{*}{o}{11pt}
+\SurvivalCurve{K2-Horizon-7B}{wikipedia}{directive}{CurveDirective}{dashed}{square*}{square}{14pt}
+\SurvivalCurve{K2-Horizon-7B}{wikipedia}{permission}{CurvePermission}{dashed}{triangle*}{triangle}{17pt}
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+
+\vspace{0.03in}
+\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=1pt,y=1pt,baseline]
+  \node[anchor=west,font=\fontsize{7.5}{8.5}\selectfont] at (0,0) {Intervention:};
+  \draw[CurveUnresolved,line width=0.9pt] (50,0)--(65,0);
+  \filldraw[draw=black!78,fill=CurveUnresolved,line width=0.55pt] (57.5,0) circle (1.4pt);
+  \node[anchor=west,font=\fontsize{7.5}{8.5}\selectfont] at (69,0) {unresolved};
+  \draw[CurveDirective,line width=0.9pt] (126,0)--(141,0);
+  \filldraw[draw=black!78,fill=CurveDirective,line width=0.55pt] (133.5,0) rectangle +(2.8pt,2.8pt);
+  \node[anchor=west,font=\fontsize{7.5}{8.5}\selectfont] at (145,0) {directive};
+  \draw[CurvePermission,line width=0.9pt] (197,0)--(212,0);
+  \filldraw[draw=black!78,fill=CurvePermission,line width=0.55pt] (204.5,0) -- (206.0,2.8pt) -- (207.5,0) -- cycle;
+  \node[anchor=west,font=\fontsize{7.5}{8.5}\selectfont] at (216,0) {permission};
+
+  \node[anchor=west,font=\fontsize{7.5}{8.5}\selectfont] at (0,-12) {Corpus:};
+  \draw[black,line width=0.9pt] (43,-12)--(61,-12);
+  \node[anchor=west,font=\fontsize{7.5}{8.5}\selectfont] at (65,-12) {constructed};
+  \draw[black,dashed,line width=0.9pt] (127,-12)--(145,-12);
+  \node[anchor=west,font=\fontsize{7.5}{8.5}\selectfont] at (149,-12) {Wikipedia};
+  \node[anchor=west,font=\fontsize{7.5}{8.5}\selectfont] at (210,-12) {Censored:};
+  \draw[black!82,line width=0.7pt] (258,-12) circle (1.4pt);
+  \draw[->,black,line width=0.65pt] (263,-12)--(273,-12);
+  \node[anchor=west,font=\fontsize{7.5}{8.5}\selectfont] at (276,-12) {$\geq$};
+\end{tikzpicture}
+}
+
+\caption{\small Six-model reasoning-token survival for constructed documents and Wikipedia. Color/marker encodes instruction; line style encodes corpus. Whiskers show document-bootstrap 95\% intervals. Open $\rightarrow\geq$ endpoints mark generation caps; bf16 permission is absent.}
+\label{fig:survival-grid}
+\endgroup
+\end{figure}

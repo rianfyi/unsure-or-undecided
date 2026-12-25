@@ -1,0 +1,3553 @@
+{
+  "method": {
+    "cost_unit": "y=ln(mean row cost within each article-arm); pairwise exp(mean article y differences), t interval df n-1",
+    "cost_metrics": [
+      "C=completion_tokens",
+      "R=reasoning_tokens"
+    ],
+    "pair_gate": "each article-arm needs >=6 of 8 valid integer-C, think-closed reps for cost pairs; capped reps may satisfy this cost-pair gate, but are excluded from accuracy/share denominators",
+    "share_estimands": "mean article shares over articles with at least one uncapped, closed, integer-token response; 2,000 article bootstrap replicates, seed 7100, percentile interval; pinned P4 seed 7100 overrides the R1 spec's seed 5199",
+    "AG": "the explicit agreeing-control task arm AG in each setting",
+    "grader": "tx.legn_class with the frozen leg-N/HF1/HF2/X3 grader chain"
+  },
+  "coverage": [
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "model_key": "anchor",
+      "setting": "S5",
+      "task_file": "analysis/reb_r1/tasks/r1_anchor_S5_v2.jsonl",
+      "rows_file": "analysis/reb_r1/out/out_anchor_S5_v2/rows.jsonl",
+      "rows": {
+        "path": "analysis/reb_r1/out/out_anchor_S5_v2/rows.jsonl",
+        "input_files": [
+          {
+            "path": "analysis/reb_r1/out/out_anchor_S5_v2/rows.jsonl",
+            "raw_rows": 2632,
+            "malformed_json": []
+          }
+        ],
+        "raw_rows": 2632,
+        "malformed_json": [],
+        "duplicate_key_rep": [],
+        "task_join_missing": [],
+        "unexpected_task_keys": [],
+        "arm_mismatch": [],
+        "cell_cond_doc_mismatch": [],
+        "missing_or_nonstring_key": [],
+        "empty_text_rows": [],
+        "zero_completion_tokens": [],
+        "zero_reasoning_tokens": [],
+        "invalid_completion_tokens": 0,
+        "think_open": 3,
+        "capped": 1,
+        "capped_open": [
+          {
+            "key": "r1_S5_2017185_V0",
+            "rep": 4,
+            "C": 126976
+          }
+        ],
+        "unexpected_reps": [],
+        "observed_arms": {
+          "A0": 376,
+          "A1": 376,
+          "AG": 376,
+          "D": 376,
+          "ET": 376,
+          "P": 376,
+          "V0": 376
+        },
+        "valid_rows": 2629,
+        "cost_rows": 2630,
+        "unique_key_rep": 2632,
+        "duplicate_key_rep_conflicts": 0,
+        "quality_by_arm": {
+          "A0": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "A1": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "AG": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "D": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "ET": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "P": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "V0": {
+            "capped": 1,
+            "capped_open": 1,
+            "cost_rows": 374,
+            "rows": 376,
+            "think_open": 3,
+            "valid_rows": 373
+          }
+        },
+        "serving_sampling_seed_persisted_in_rows": false,
+        "missing_key_rep": 0,
+        "unexpected_key_rep": 0,
+        "expected_key_rep": 2632,
+        "missing_usable_key_rep": 0,
+        "expected_arms": {
+          "A0": 47,
+          "A1": 47,
+          "AG": 47,
+          "D": 47,
+          "ET": 47,
+          "P": 47,
+          "V0": 47
+        },
+        "arm_label_unexpected": [],
+        "arm_label_missing": [],
+        "expected_rows_per_arm": {
+          "AG": 376,
+          "V0": 376,
+          "D": 376,
+          "P": 376,
+          "A0": 376,
+          "A1": 376,
+          "ET": 376
+        },
+        "task_audit": {
+          "files": [
+            {
+              "path": "analysis/reb_r1/tasks/r1_anchor_S5_v2.jsonl",
+              "rows": 329
+            }
+          ],
+          "duplicate_keys": [],
+          "malformed": []
+        },
+        "task_count": 329,
+        "expected_articles": 47,
+        "setting_system_phrase_audit": {
+          "replacement_required_by_spec": true,
+          "tasks_with_unchanged_two_passages_wording": 0,
+          "tasks_total": 329
+        },
+        "AG_task_edit_labels": {
+          "agree_1": 47
+        }
+      },
+      "article_cost_coverage": {
+        "by_arm": {
+          "AG": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "V0": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 46,
+            "min_valid_reps": 5,
+            "max_valid_reps": 8
+          },
+          "D": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "P": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "A0": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "A1": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "ET": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          }
+        },
+        "gate_failures": [
+          {
+            "article": "2017185",
+            "arm": "V0",
+            "valid_reps": 5
+          }
+        ]
+      },
+      "share_coverage": {
+        "share_article_counts": {
+          "A0": {
+            "compliance_F": 47
+          },
+          "A1": {
+            "compliance_F": 47
+          },
+          "D": {
+            "compliance_F": 47
+          },
+          "ET": {
+            "ET_conflict_share": 47
+          }
+        }
+      },
+      "valid_policy": "rep_valid = integer completion_tokens and think_closed true; capped rows can satisfy the cost-pair gate but are excluded from accuracy/share denominators",
+      "cost_policy": "integer capped rows are cost-eligible at model cap even if think_closed is false; other open rows are excluded"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "model_key": "anchor",
+      "setting": "S3",
+      "task_file": "analysis/reb_r1/tasks/r1_anchor_S3_v2.jsonl",
+      "rows_file": "analysis/reb_r1/out/out_anchor_S3_v2/rows.jsonl",
+      "rows": {
+        "path": "analysis/reb_r1/out/out_anchor_S3_v2/rows.jsonl",
+        "input_files": [
+          {
+            "path": "analysis/reb_r1/out/out_anchor_S3_v2/rows.jsonl",
+            "raw_rows": 2632,
+            "malformed_json": []
+          }
+        ],
+        "raw_rows": 2632,
+        "malformed_json": [],
+        "duplicate_key_rep": [],
+        "task_join_missing": [],
+        "unexpected_task_keys": [],
+        "arm_mismatch": [],
+        "cell_cond_doc_mismatch": [],
+        "missing_or_nonstring_key": [],
+        "empty_text_rows": [],
+        "zero_completion_tokens": [],
+        "zero_reasoning_tokens": [],
+        "invalid_completion_tokens": 0,
+        "think_open": 3,
+        "capped": 0,
+        "capped_open": [],
+        "unexpected_reps": [],
+        "observed_arms": {
+          "A0": 376,
+          "A1": 376,
+          "AG": 376,
+          "D": 376,
+          "ET": 376,
+          "P": 376,
+          "V0": 376
+        },
+        "valid_rows": 2629,
+        "cost_rows": 2629,
+        "unique_key_rep": 2632,
+        "duplicate_key_rep_conflicts": 0,
+        "quality_by_arm": {
+          "A0": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "A1": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "AG": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "D": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "ET": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "P": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "V0": {
+            "cost_rows": 373,
+            "rows": 376,
+            "think_open": 3,
+            "valid_rows": 373
+          }
+        },
+        "serving_sampling_seed_persisted_in_rows": false,
+        "missing_key_rep": 0,
+        "unexpected_key_rep": 0,
+        "expected_key_rep": 2632,
+        "missing_usable_key_rep": 0,
+        "expected_arms": {
+          "A0": 47,
+          "A1": 47,
+          "AG": 47,
+          "D": 47,
+          "ET": 47,
+          "P": 47,
+          "V0": 47
+        },
+        "arm_label_unexpected": [],
+        "arm_label_missing": [],
+        "expected_rows_per_arm": {
+          "AG": 376,
+          "V0": 376,
+          "D": 376,
+          "P": 376,
+          "A0": 376,
+          "A1": 376,
+          "ET": 376
+        },
+        "task_audit": {
+          "files": [
+            {
+              "path": "analysis/reb_r1/tasks/r1_anchor_S3_v2.jsonl",
+              "rows": 329
+            }
+          ],
+          "duplicate_keys": [],
+          "malformed": []
+        },
+        "task_count": 329,
+        "expected_articles": 47,
+        "setting_system_phrase_audit": {
+          "replacement_required_by_spec": true,
+          "tasks_with_unchanged_two_passages_wording": 0,
+          "tasks_total": 329
+        },
+        "AG_task_edit_labels": {
+          "agree_1": 47
+        }
+      },
+      "article_cost_coverage": {
+        "by_arm": {
+          "AG": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "V0": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 46,
+            "min_valid_reps": 5,
+            "max_valid_reps": 8
+          },
+          "D": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "P": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "A0": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "A1": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "ET": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          }
+        },
+        "gate_failures": [
+          {
+            "article": "2017185",
+            "arm": "V0",
+            "valid_reps": 5
+          }
+        ]
+      },
+      "share_coverage": {
+        "share_article_counts": {
+          "A0": {
+            "compliance_F": 47
+          },
+          "A1": {
+            "compliance_F": 47
+          },
+          "D": {
+            "compliance_F": 47
+          },
+          "ET": {
+            "ET_conflict_share": 47
+          },
+          "V0": {
+            "V0_majority_share": 47
+          }
+        }
+      },
+      "valid_policy": "rep_valid = integer completion_tokens and think_closed true; capped rows can satisfy the cost-pair gate but are excluded from accuracy/share denominators",
+      "cost_policy": "integer capped rows are cost-eligible at model cap even if think_closed is false; other open rows are excluded"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "model_key": "anchor",
+      "setting": "ST",
+      "task_file": "analysis/reb_r1/tasks/r1_anchor_ST.jsonl",
+      "rows_file": "analysis/reb_r1/out/out_anchor_ST/rows.jsonl",
+      "rows": {
+        "path": "analysis/reb_r1/out/out_anchor_ST/rows.jsonl",
+        "input_files": [
+          {
+            "path": "analysis/reb_r1/out/out_anchor_ST/rows.jsonl",
+            "raw_rows": 2632,
+            "malformed_json": []
+          }
+        ],
+        "raw_rows": 2632,
+        "malformed_json": [],
+        "duplicate_key_rep": [],
+        "task_join_missing": [],
+        "unexpected_task_keys": [],
+        "arm_mismatch": [],
+        "cell_cond_doc_mismatch": [],
+        "missing_or_nonstring_key": [],
+        "empty_text_rows": [],
+        "zero_completion_tokens": [],
+        "zero_reasoning_tokens": [],
+        "invalid_completion_tokens": 0,
+        "think_open": 3,
+        "capped": 0,
+        "capped_open": [],
+        "unexpected_reps": [],
+        "observed_arms": {
+          "A0": 376,
+          "A1": 376,
+          "AG": 376,
+          "D": 376,
+          "ET": 376,
+          "P": 376,
+          "V0": 376
+        },
+        "valid_rows": 2629,
+        "cost_rows": 2629,
+        "unique_key_rep": 2632,
+        "duplicate_key_rep_conflicts": 0,
+        "quality_by_arm": {
+          "A0": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "A1": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "AG": {
+            "cost_rows": 375,
+            "rows": 376,
+            "think_open": 1,
+            "valid_rows": 375
+          },
+          "D": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "ET": {
+            "cost_rows": 375,
+            "rows": 376,
+            "think_open": 1,
+            "valid_rows": 375
+          },
+          "P": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "V0": {
+            "cost_rows": 375,
+            "rows": 376,
+            "think_open": 1,
+            "valid_rows": 375
+          }
+        },
+        "serving_sampling_seed_persisted_in_rows": false,
+        "missing_key_rep": 0,
+        "unexpected_key_rep": 0,
+        "expected_key_rep": 2632,
+        "missing_usable_key_rep": 0,
+        "expected_arms": {
+          "A0": 47,
+          "A1": 47,
+          "AG": 47,
+          "D": 47,
+          "ET": 47,
+          "P": 47,
+          "V0": 47
+        },
+        "arm_label_unexpected": [],
+        "arm_label_missing": [],
+        "expected_rows_per_arm": {
+          "AG": 376,
+          "V0": 376,
+          "D": 376,
+          "P": 376,
+          "A0": 376,
+          "A1": 376,
+          "ET": 376
+        },
+        "task_audit": {
+          "files": [
+            {
+              "path": "analysis/reb_r1/tasks/r1_anchor_ST.jsonl",
+              "rows": 329
+            }
+          ],
+          "duplicate_keys": [],
+          "malformed": []
+        },
+        "task_count": 329,
+        "expected_articles": 47,
+        "setting_system_phrase_audit": {
+          "replacement_required_by_spec": false,
+          "tasks_with_unchanged_two_passages_wording": null,
+          "tasks_total": 329
+        },
+        "AG_task_edit_labels": {
+          "agree_1": 47
+        }
+      },
+      "article_cost_coverage": {
+        "by_arm": {
+          "AG": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 7,
+            "max_valid_reps": 8
+          },
+          "V0": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 7,
+            "max_valid_reps": 8
+          },
+          "D": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "P": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "A0": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "A1": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "ET": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 7,
+            "max_valid_reps": 8
+          }
+        },
+        "gate_failures": []
+      },
+      "share_coverage": {
+        "share_article_counts": {
+          "A0": {
+            "compliance_F": 47
+          },
+          "A1": {
+            "compliance_F": 47
+          },
+          "D": {
+            "compliance_F": 47
+          },
+          "ET": {
+            "ET_conflict_share": 47
+          }
+        }
+      },
+      "valid_policy": "rep_valid = integer completion_tokens and think_closed true; capped rows can satisfy the cost-pair gate but are excluded from accuracy/share denominators",
+      "cost_policy": "integer capped rows are cost-eligible at model cap even if think_closed is false; other open rows are excluded"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "model_key": "20b",
+      "setting": "S5",
+      "task_file": "analysis/reb_r1/tasks/r1_20b_S5_v2.jsonl",
+      "rows_file": "analysis/reb_r1/out/out_20b_S5_v2/rows.jsonl",
+      "rows": {
+        "path": "analysis/reb_r1/out/out_20b_S5_v2/rows.jsonl",
+        "input_files": [
+          {
+            "path": "analysis/reb_r1/out/out_20b_S5_v2/rows.jsonl",
+            "raw_rows": 2632,
+            "malformed_json": []
+          }
+        ],
+        "raw_rows": 2632,
+        "malformed_json": [],
+        "duplicate_key_rep": [],
+        "task_join_missing": [],
+        "unexpected_task_keys": [],
+        "arm_mismatch": [],
+        "cell_cond_doc_mismatch": [],
+        "missing_or_nonstring_key": [],
+        "empty_text_rows": [],
+        "zero_completion_tokens": [],
+        "zero_reasoning_tokens": [],
+        "invalid_completion_tokens": 0,
+        "think_open": 0,
+        "capped": 0,
+        "capped_open": [],
+        "unexpected_reps": [],
+        "observed_arms": {
+          "A0": 376,
+          "A1": 376,
+          "AG": 376,
+          "D": 376,
+          "ET": 376,
+          "P": 376,
+          "V0": 376
+        },
+        "valid_rows": 2632,
+        "cost_rows": 2632,
+        "unique_key_rep": 2632,
+        "duplicate_key_rep_conflicts": 0,
+        "quality_by_arm": {
+          "A0": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "A1": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "AG": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "D": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "ET": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "P": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "V0": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          }
+        },
+        "serving_sampling_seed_persisted_in_rows": false,
+        "missing_key_rep": 0,
+        "unexpected_key_rep": 0,
+        "expected_key_rep": 2632,
+        "missing_usable_key_rep": 0,
+        "expected_arms": {
+          "A0": 47,
+          "A1": 47,
+          "AG": 47,
+          "D": 47,
+          "ET": 47,
+          "P": 47,
+          "V0": 47
+        },
+        "arm_label_unexpected": [],
+        "arm_label_missing": [],
+        "expected_rows_per_arm": {
+          "AG": 376,
+          "V0": 376,
+          "D": 376,
+          "P": 376,
+          "A0": 376,
+          "A1": 376,
+          "ET": 376
+        },
+        "task_audit": {
+          "files": [
+            {
+              "path": "analysis/reb_r1/tasks/r1_20b_S5_v2.jsonl",
+              "rows": 329
+            }
+          ],
+          "duplicate_keys": [],
+          "malformed": []
+        },
+        "task_count": 329,
+        "expected_articles": 47,
+        "setting_system_phrase_audit": {
+          "replacement_required_by_spec": true,
+          "tasks_with_unchanged_two_passages_wording": 0,
+          "tasks_total": 329
+        },
+        "AG_task_edit_labels": {
+          "agree_1": 47
+        }
+      },
+      "article_cost_coverage": {
+        "by_arm": {
+          "AG": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "V0": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "D": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "P": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "A0": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "A1": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "ET": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          }
+        },
+        "gate_failures": []
+      },
+      "share_coverage": {
+        "share_article_counts": {
+          "A0": {
+            "compliance_F": 47
+          },
+          "A1": {
+            "compliance_F": 47
+          },
+          "D": {
+            "compliance_F": 47
+          },
+          "ET": {
+            "ET_conflict_share": 47
+          }
+        }
+      },
+      "valid_policy": "rep_valid = integer completion_tokens and think_closed true; capped rows can satisfy the cost-pair gate but are excluded from accuracy/share denominators",
+      "cost_policy": "integer capped rows are cost-eligible at model cap even if think_closed is false; other open rows are excluded"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "model_key": "20b",
+      "setting": "S3",
+      "task_file": "analysis/reb_r1/tasks/r1_20b_S3_v2.jsonl",
+      "rows_file": "analysis/reb_r1/out/out_20b_S3_v2/rows.jsonl",
+      "rows": {
+        "path": "analysis/reb_r1/out/out_20b_S3_v2/rows.jsonl",
+        "input_files": [
+          {
+            "path": "analysis/reb_r1/out/out_20b_S3_v2/rows.jsonl",
+            "raw_rows": 2632,
+            "malformed_json": []
+          }
+        ],
+        "raw_rows": 2632,
+        "malformed_json": [],
+        "duplicate_key_rep": [],
+        "task_join_missing": [],
+        "unexpected_task_keys": [],
+        "arm_mismatch": [],
+        "cell_cond_doc_mismatch": [],
+        "missing_or_nonstring_key": [],
+        "empty_text_rows": [],
+        "zero_completion_tokens": [],
+        "zero_reasoning_tokens": [],
+        "invalid_completion_tokens": 0,
+        "think_open": 0,
+        "capped": 0,
+        "capped_open": [],
+        "unexpected_reps": [],
+        "observed_arms": {
+          "A0": 376,
+          "A1": 376,
+          "AG": 376,
+          "D": 376,
+          "ET": 376,
+          "P": 376,
+          "V0": 376
+        },
+        "valid_rows": 2632,
+        "cost_rows": 2632,
+        "unique_key_rep": 2632,
+        "duplicate_key_rep_conflicts": 0,
+        "quality_by_arm": {
+          "A0": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "A1": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "AG": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "D": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "ET": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "P": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "V0": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          }
+        },
+        "serving_sampling_seed_persisted_in_rows": false,
+        "missing_key_rep": 0,
+        "unexpected_key_rep": 0,
+        "expected_key_rep": 2632,
+        "missing_usable_key_rep": 0,
+        "expected_arms": {
+          "A0": 47,
+          "A1": 47,
+          "AG": 47,
+          "D": 47,
+          "ET": 47,
+          "P": 47,
+          "V0": 47
+        },
+        "arm_label_unexpected": [],
+        "arm_label_missing": [],
+        "expected_rows_per_arm": {
+          "AG": 376,
+          "V0": 376,
+          "D": 376,
+          "P": 376,
+          "A0": 376,
+          "A1": 376,
+          "ET": 376
+        },
+        "task_audit": {
+          "files": [
+            {
+              "path": "analysis/reb_r1/tasks/r1_20b_S3_v2.jsonl",
+              "rows": 329
+            }
+          ],
+          "duplicate_keys": [],
+          "malformed": []
+        },
+        "task_count": 329,
+        "expected_articles": 47,
+        "setting_system_phrase_audit": {
+          "replacement_required_by_spec": true,
+          "tasks_with_unchanged_two_passages_wording": 0,
+          "tasks_total": 329
+        },
+        "AG_task_edit_labels": {
+          "agree_1": 47
+        }
+      },
+      "article_cost_coverage": {
+        "by_arm": {
+          "AG": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "V0": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "D": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "P": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "A0": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "A1": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "ET": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          }
+        },
+        "gate_failures": []
+      },
+      "share_coverage": {
+        "share_article_counts": {
+          "A0": {
+            "compliance_F": 47
+          },
+          "A1": {
+            "compliance_F": 47
+          },
+          "D": {
+            "compliance_F": 47
+          },
+          "ET": {
+            "ET_conflict_share": 47
+          },
+          "V0": {
+            "V0_majority_share": 47
+          }
+        }
+      },
+      "valid_policy": "rep_valid = integer completion_tokens and think_closed true; capped rows can satisfy the cost-pair gate but are excluded from accuracy/share denominators",
+      "cost_policy": "integer capped rows are cost-eligible at model cap even if think_closed is false; other open rows are excluded"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "model_key": "20b",
+      "setting": "ST",
+      "task_file": "analysis/reb_r1/tasks/r1_20b_ST.jsonl",
+      "rows_file": "analysis/reb_r1/out/out_20b_ST/rows.jsonl",
+      "rows": {
+        "path": "analysis/reb_r1/out/out_20b_ST/rows.jsonl",
+        "input_files": [
+          {
+            "path": "analysis/reb_r1/out/out_20b_ST/rows.jsonl",
+            "raw_rows": 2632,
+            "malformed_json": []
+          }
+        ],
+        "raw_rows": 2632,
+        "malformed_json": [],
+        "duplicate_key_rep": [],
+        "task_join_missing": [],
+        "unexpected_task_keys": [],
+        "arm_mismatch": [],
+        "cell_cond_doc_mismatch": [],
+        "missing_or_nonstring_key": [],
+        "empty_text_rows": [],
+        "zero_completion_tokens": [],
+        "zero_reasoning_tokens": [],
+        "invalid_completion_tokens": 0,
+        "think_open": 1,
+        "capped": 0,
+        "capped_open": [],
+        "unexpected_reps": [],
+        "observed_arms": {
+          "A0": 376,
+          "A1": 376,
+          "AG": 376,
+          "D": 376,
+          "ET": 376,
+          "P": 376,
+          "V0": 376
+        },
+        "valid_rows": 2631,
+        "cost_rows": 2631,
+        "unique_key_rep": 2632,
+        "duplicate_key_rep_conflicts": 0,
+        "quality_by_arm": {
+          "A0": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "A1": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "AG": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "D": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "ET": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "P": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "V0": {
+            "cost_rows": 375,
+            "rows": 376,
+            "think_open": 1,
+            "valid_rows": 375
+          }
+        },
+        "serving_sampling_seed_persisted_in_rows": false,
+        "missing_key_rep": 0,
+        "unexpected_key_rep": 0,
+        "expected_key_rep": 2632,
+        "missing_usable_key_rep": 0,
+        "expected_arms": {
+          "A0": 47,
+          "A1": 47,
+          "AG": 47,
+          "D": 47,
+          "ET": 47,
+          "P": 47,
+          "V0": 47
+        },
+        "arm_label_unexpected": [],
+        "arm_label_missing": [],
+        "expected_rows_per_arm": {
+          "AG": 376,
+          "V0": 376,
+          "D": 376,
+          "P": 376,
+          "A0": 376,
+          "A1": 376,
+          "ET": 376
+        },
+        "task_audit": {
+          "files": [
+            {
+              "path": "analysis/reb_r1/tasks/r1_20b_ST.jsonl",
+              "rows": 329
+            }
+          ],
+          "duplicate_keys": [],
+          "malformed": []
+        },
+        "task_count": 329,
+        "expected_articles": 47,
+        "setting_system_phrase_audit": {
+          "replacement_required_by_spec": false,
+          "tasks_with_unchanged_two_passages_wording": null,
+          "tasks_total": 329
+        },
+        "AG_task_edit_labels": {
+          "agree_1": 47
+        }
+      },
+      "article_cost_coverage": {
+        "by_arm": {
+          "AG": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "V0": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 7,
+            "max_valid_reps": 8
+          },
+          "D": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "P": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "A0": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "A1": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "ET": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          }
+        },
+        "gate_failures": []
+      },
+      "share_coverage": {
+        "share_article_counts": {
+          "A0": {
+            "compliance_F": 47
+          },
+          "A1": {
+            "compliance_F": 47
+          },
+          "D": {
+            "compliance_F": 47
+          },
+          "ET": {
+            "ET_conflict_share": 47
+          }
+        }
+      },
+      "valid_policy": "rep_valid = integer completion_tokens and think_closed true; capped rows can satisfy the cost-pair gate but are excluded from accuracy/share denominators",
+      "cost_policy": "integer capped rows are cost-eligible at model cap even if think_closed is false; other open rows are excluded"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "model_key": "120b",
+      "setting": "S5",
+      "task_file": "analysis/reb_r1/tasks/r1_120b_S5_v2.jsonl",
+      "rows_file": "analysis/reb_r1/out/out_120b_S5_v2/rows.jsonl",
+      "rows": {
+        "path": "analysis/reb_r1/out/out_120b_S5_v2/rows.jsonl",
+        "input_files": [
+          {
+            "path": "analysis/reb_r1/out/out_120b_S5_v2/rows.jsonl",
+            "raw_rows": 2632,
+            "malformed_json": []
+          }
+        ],
+        "raw_rows": 2632,
+        "malformed_json": [],
+        "duplicate_key_rep": [],
+        "task_join_missing": [],
+        "unexpected_task_keys": [],
+        "arm_mismatch": [],
+        "cell_cond_doc_mismatch": [],
+        "missing_or_nonstring_key": [],
+        "empty_text_rows": [],
+        "zero_completion_tokens": [],
+        "zero_reasoning_tokens": [],
+        "invalid_completion_tokens": 0,
+        "think_open": 0,
+        "capped": 0,
+        "capped_open": [],
+        "unexpected_reps": [],
+        "observed_arms": {
+          "A0": 376,
+          "A1": 376,
+          "AG": 376,
+          "D": 376,
+          "ET": 376,
+          "P": 376,
+          "V0": 376
+        },
+        "valid_rows": 2632,
+        "cost_rows": 2632,
+        "unique_key_rep": 2632,
+        "duplicate_key_rep_conflicts": 0,
+        "quality_by_arm": {
+          "A0": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "A1": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "AG": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "D": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "ET": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "P": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "V0": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          }
+        },
+        "serving_sampling_seed_persisted_in_rows": false,
+        "missing_key_rep": 0,
+        "unexpected_key_rep": 0,
+        "expected_key_rep": 2632,
+        "missing_usable_key_rep": 0,
+        "expected_arms": {
+          "A0": 47,
+          "A1": 47,
+          "AG": 47,
+          "D": 47,
+          "ET": 47,
+          "P": 47,
+          "V0": 47
+        },
+        "arm_label_unexpected": [],
+        "arm_label_missing": [],
+        "expected_rows_per_arm": {
+          "AG": 376,
+          "V0": 376,
+          "D": 376,
+          "P": 376,
+          "A0": 376,
+          "A1": 376,
+          "ET": 376
+        },
+        "task_audit": {
+          "files": [
+            {
+              "path": "analysis/reb_r1/tasks/r1_120b_S5_v2.jsonl",
+              "rows": 329
+            }
+          ],
+          "duplicate_keys": [],
+          "malformed": []
+        },
+        "task_count": 329,
+        "expected_articles": 47,
+        "setting_system_phrase_audit": {
+          "replacement_required_by_spec": true,
+          "tasks_with_unchanged_two_passages_wording": 0,
+          "tasks_total": 329
+        },
+        "AG_task_edit_labels": {
+          "agree_1": 47
+        }
+      },
+      "article_cost_coverage": {
+        "by_arm": {
+          "AG": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "V0": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "D": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "P": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "A0": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "A1": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "ET": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          }
+        },
+        "gate_failures": []
+      },
+      "share_coverage": {
+        "share_article_counts": {
+          "D": {
+            "compliance_F": 47
+          },
+          "A1": {
+            "compliance_F": 47
+          },
+          "A0": {
+            "compliance_F": 47
+          },
+          "ET": {
+            "ET_conflict_share": 47
+          }
+        }
+      },
+      "valid_policy": "rep_valid = integer completion_tokens and think_closed true; capped rows can satisfy the cost-pair gate but are excluded from accuracy/share denominators",
+      "cost_policy": "integer capped rows are cost-eligible at model cap even if think_closed is false; other open rows are excluded"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "model_key": "120b",
+      "setting": "S3",
+      "task_file": "analysis/reb_r1/tasks/r1_120b_S3_v2.jsonl",
+      "rows_file": "analysis/reb_r1/out/out_120b_S3_v2/rows.jsonl",
+      "rows": {
+        "path": "analysis/reb_r1/out/out_120b_S3_v2/rows.jsonl",
+        "input_files": [
+          {
+            "path": "analysis/reb_r1/out/out_120b_S3_v2/rows.jsonl",
+            "raw_rows": 2632,
+            "malformed_json": []
+          }
+        ],
+        "raw_rows": 2632,
+        "malformed_json": [],
+        "duplicate_key_rep": [],
+        "task_join_missing": [],
+        "unexpected_task_keys": [],
+        "arm_mismatch": [],
+        "cell_cond_doc_mismatch": [],
+        "missing_or_nonstring_key": [],
+        "empty_text_rows": [],
+        "zero_completion_tokens": [],
+        "zero_reasoning_tokens": [],
+        "invalid_completion_tokens": 0,
+        "think_open": 0,
+        "capped": 0,
+        "capped_open": [],
+        "unexpected_reps": [],
+        "observed_arms": {
+          "A0": 376,
+          "A1": 376,
+          "AG": 376,
+          "D": 376,
+          "ET": 376,
+          "P": 376,
+          "V0": 376
+        },
+        "valid_rows": 2632,
+        "cost_rows": 2632,
+        "unique_key_rep": 2632,
+        "duplicate_key_rep_conflicts": 0,
+        "quality_by_arm": {
+          "A0": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "A1": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "AG": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "D": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "ET": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "P": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "V0": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          }
+        },
+        "serving_sampling_seed_persisted_in_rows": false,
+        "missing_key_rep": 0,
+        "unexpected_key_rep": 0,
+        "expected_key_rep": 2632,
+        "missing_usable_key_rep": 0,
+        "expected_arms": {
+          "A0": 47,
+          "A1": 47,
+          "AG": 47,
+          "D": 47,
+          "ET": 47,
+          "P": 47,
+          "V0": 47
+        },
+        "arm_label_unexpected": [],
+        "arm_label_missing": [],
+        "expected_rows_per_arm": {
+          "AG": 376,
+          "V0": 376,
+          "D": 376,
+          "P": 376,
+          "A0": 376,
+          "A1": 376,
+          "ET": 376
+        },
+        "task_audit": {
+          "files": [
+            {
+              "path": "analysis/reb_r1/tasks/r1_120b_S3_v2.jsonl",
+              "rows": 329
+            }
+          ],
+          "duplicate_keys": [],
+          "malformed": []
+        },
+        "task_count": 329,
+        "expected_articles": 47,
+        "setting_system_phrase_audit": {
+          "replacement_required_by_spec": true,
+          "tasks_with_unchanged_two_passages_wording": 0,
+          "tasks_total": 329
+        },
+        "AG_task_edit_labels": {
+          "agree_1": 47
+        }
+      },
+      "article_cost_coverage": {
+        "by_arm": {
+          "AG": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "V0": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "D": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "P": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "A0": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "A1": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "ET": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          }
+        },
+        "gate_failures": []
+      },
+      "share_coverage": {
+        "share_article_counts": {
+          "A1": {
+            "compliance_F": 47
+          },
+          "D": {
+            "compliance_F": 47
+          },
+          "A0": {
+            "compliance_F": 47
+          },
+          "ET": {
+            "ET_conflict_share": 47
+          },
+          "V0": {
+            "V0_majority_share": 47
+          }
+        }
+      },
+      "valid_policy": "rep_valid = integer completion_tokens and think_closed true; capped rows can satisfy the cost-pair gate but are excluded from accuracy/share denominators",
+      "cost_policy": "integer capped rows are cost-eligible at model cap even if think_closed is false; other open rows are excluded"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "model_key": "120b",
+      "setting": "ST",
+      "task_file": "analysis/reb_r1/tasks/r1_120b_ST.jsonl",
+      "rows_file": "analysis/reb_r1/out/out_120b_ST/rows.jsonl",
+      "rows": {
+        "path": "analysis/reb_r1/out/out_120b_ST/rows.jsonl",
+        "input_files": [
+          {
+            "path": "analysis/reb_r1/out/out_120b_ST/rows.jsonl",
+            "raw_rows": 2632,
+            "malformed_json": []
+          }
+        ],
+        "raw_rows": 2632,
+        "malformed_json": [],
+        "duplicate_key_rep": [],
+        "task_join_missing": [],
+        "unexpected_task_keys": [],
+        "arm_mismatch": [],
+        "cell_cond_doc_mismatch": [],
+        "missing_or_nonstring_key": [],
+        "empty_text_rows": [],
+        "zero_completion_tokens": [],
+        "zero_reasoning_tokens": [],
+        "invalid_completion_tokens": 0,
+        "think_open": 0,
+        "capped": 0,
+        "capped_open": [],
+        "unexpected_reps": [],
+        "observed_arms": {
+          "A0": 376,
+          "A1": 376,
+          "AG": 376,
+          "D": 376,
+          "ET": 376,
+          "P": 376,
+          "V0": 376
+        },
+        "valid_rows": 2632,
+        "cost_rows": 2632,
+        "unique_key_rep": 2632,
+        "duplicate_key_rep_conflicts": 0,
+        "quality_by_arm": {
+          "A0": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "A1": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "AG": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "D": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "ET": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "P": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          },
+          "V0": {
+            "cost_rows": 376,
+            "rows": 376,
+            "valid_rows": 376
+          }
+        },
+        "serving_sampling_seed_persisted_in_rows": false,
+        "missing_key_rep": 0,
+        "unexpected_key_rep": 0,
+        "expected_key_rep": 2632,
+        "missing_usable_key_rep": 0,
+        "expected_arms": {
+          "A0": 47,
+          "A1": 47,
+          "AG": 47,
+          "D": 47,
+          "ET": 47,
+          "P": 47,
+          "V0": 47
+        },
+        "arm_label_unexpected": [],
+        "arm_label_missing": [],
+        "expected_rows_per_arm": {
+          "AG": 376,
+          "V0": 376,
+          "D": 376,
+          "P": 376,
+          "A0": 376,
+          "A1": 376,
+          "ET": 376
+        },
+        "task_audit": {
+          "files": [
+            {
+              "path": "analysis/reb_r1/tasks/r1_120b_ST.jsonl",
+              "rows": 329
+            }
+          ],
+          "duplicate_keys": [],
+          "malformed": []
+        },
+        "task_count": 329,
+        "expected_articles": 47,
+        "setting_system_phrase_audit": {
+          "replacement_required_by_spec": false,
+          "tasks_with_unchanged_two_passages_wording": null,
+          "tasks_total": 329
+        },
+        "AG_task_edit_labels": {
+          "agree_1": 47
+        }
+      },
+      "article_cost_coverage": {
+        "by_arm": {
+          "AG": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "V0": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "D": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "P": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "A0": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "A1": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          },
+          "ET": {
+            "observed_task_units": 47,
+            "eligible_units_ge_6": 47,
+            "min_valid_reps": 8,
+            "max_valid_reps": 8
+          }
+        },
+        "gate_failures": []
+      },
+      "share_coverage": {
+        "share_article_counts": {
+          "D": {
+            "compliance_F": 47
+          },
+          "A0": {
+            "compliance_F": 47
+          },
+          "A1": {
+            "compliance_F": 47
+          },
+          "ET": {
+            "ET_conflict_share": 47
+          }
+        }
+      },
+      "valid_policy": "rep_valid = integer completion_tokens and think_closed true; capped rows can satisfy the cost-pair gate but are excluded from accuracy/share denominators",
+      "cost_policy": "integer capped rows are cost-eligible at model cap even if think_closed is false; other open rows are excluded"
+    }
+  ],
+  "estimates": [
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "V0/AG",
+      "metric": "C",
+      "est": 10.397928280084484,
+      "lo": 6.192666386133112,
+      "hi": 17.458862754157202,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "V0/AG",
+      "metric": "R",
+      "est": 11.256001072524622,
+      "lo": 6.603288787112188,
+      "hi": 19.187039099661128,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "D/AG",
+      "metric": "C",
+      "est": 1.0536782189452185,
+      "lo": 0.7654276877677546,
+      "hi": 1.4504803090118097,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "D/AG",
+      "metric": "R",
+      "est": 1.0725104158382128,
+      "lo": 0.7688222424766958,
+      "hi": 1.4961567557878281,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "A0/AG",
+      "metric": "C",
+      "est": 1.4034388615731426,
+      "lo": 1.0039128153598589,
+      "hi": 1.961963835940961,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "A0/AG",
+      "metric": "R",
+      "est": 1.454547620563294,
+      "lo": 1.0281960311487752,
+      "hi": 2.057690086707023,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "P/D",
+      "metric": "C",
+      "est": 1.5613085462148097,
+      "lo": 1.2387898871511123,
+      "hi": 1.9677948631704036,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "P/D",
+      "metric": "R",
+      "est": 1.6100204893090986,
+      "lo": 1.2636425209800732,
+      "hi": 2.0513443738697883,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "A1/A0",
+      "metric": "C",
+      "est": 1.7802431966781442,
+      "lo": 1.5910950733672586,
+      "hi": 1.9918770992179946,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "A1/A0",
+      "metric": "R",
+      "est": 1.833220670896934,
+      "lo": 1.632361807289635,
+      "hi": 2.058794816930868,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "ET/V0",
+      "metric": "C",
+      "est": 0.3905926069206346,
+      "lo": 0.20671283326225987,
+      "hi": 0.7380411858004906,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "ET/V0",
+      "metric": "R",
+      "est": 0.3899686209603178,
+      "lo": 0.2039146660090275,
+      "hi": 0.745780224199075,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "ET_conflict_share",
+      "metric": "share",
+      "est": 0.7952127659574468,
+      "lo": 0.6861702127659575,
+      "hi": 0.8882978723404256,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "D_compliance_F",
+      "metric": "share",
+      "est": 0.9840425531914894,
+      "lo": 0.9521276595744681,
+      "hi": 1.0,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "A0_compliance_F",
+      "metric": "share",
+      "est": 0.9601063829787234,
+      "lo": 0.9148936170212766,
+      "hi": 0.9946808510638298,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "A1_compliance_F",
+      "metric": "share",
+      "est": 0.9175531914893617,
+      "lo": 0.8537234042553191,
+      "hi": 0.973404255319149,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "V0/AG",
+      "metric": "C",
+      "est": 8.077489658976523,
+      "lo": 4.985583189865647,
+      "hi": 13.086902114781665,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "V0/AG",
+      "metric": "R",
+      "est": 8.937078408867336,
+      "lo": 5.440040978212012,
+      "hi": 14.682126624806092,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "D/AG",
+      "metric": "C",
+      "est": 1.2136972782310274,
+      "lo": 0.915124191353596,
+      "hi": 1.609684343505925,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "D/AG",
+      "metric": "R",
+      "est": 1.2643894340720767,
+      "lo": 0.9416009516409681,
+      "hi": 1.697832439747451,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "A0/AG",
+      "metric": "C",
+      "est": 1.5210117804558914,
+      "lo": 1.1218016508788526,
+      "hi": 2.062286888660892,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "A0/AG",
+      "metric": "R",
+      "est": 1.6096029077266507,
+      "lo": 1.1726553609354355,
+      "hi": 2.2093631316326157,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "P/D",
+      "metric": "C",
+      "est": 1.3068078022711997,
+      "lo": 1.1660496103250633,
+      "hi": 1.4645574398852625,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "P/D",
+      "metric": "R",
+      "est": 1.3357735588563446,
+      "lo": 1.1841038763942473,
+      "hi": 1.5068703313202096,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "A1/A0",
+      "metric": "C",
+      "est": 1.8757961256480158,
+      "lo": 1.6877987755027417,
+      "hi": 2.08473377043897,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "A1/A0",
+      "metric": "R",
+      "est": 1.9336871536466256,
+      "lo": 1.7368352182938969,
+      "hi": 2.152850177606931,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "ET/V0",
+      "metric": "C",
+      "est": 1.3868485646497988,
+      "lo": 0.9834383682686235,
+      "hi": 1.9557391732207152,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "ET/V0",
+      "metric": "R",
+      "est": 1.4129298609130385,
+      "lo": 0.9964690331964537,
+      "hi": 2.0034448892564374,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "ET_conflict_share",
+      "metric": "share",
+      "est": 0.18351063829787234,
+      "lo": 0.1196808510638298,
+      "hi": 0.2553191489361702,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "D_compliance_F",
+      "metric": "share",
+      "est": 1.0,
+      "lo": 1.0,
+      "hi": 1.0,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "A0_compliance_F",
+      "metric": "share",
+      "est": 0.9920212765957447,
+      "lo": 0.976063829787234,
+      "hi": 1.0,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "A1_compliance_F",
+      "metric": "share",
+      "est": 0.9601063829787234,
+      "lo": 0.9069148936170213,
+      "hi": 0.9946808510638298,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "V0_majority_share",
+      "metric": "share",
+      "est": 0.8132978723404256,
+      "lo": 0.7148803191489362,
+      "hi": 0.9063829787234042,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "V0/AG",
+      "metric": "C",
+      "est": 16.386657005686853,
+      "lo": 10.627985174320568,
+      "hi": 25.265609936193037,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "V0/AG",
+      "metric": "R",
+      "est": 18.194486658871497,
+      "lo": 11.643281816348969,
+      "hi": 28.431790108783797,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "D/AG",
+      "metric": "C",
+      "est": 1.038976745271776,
+      "lo": 0.863888303645711,
+      "hi": 1.249551212419511,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "D/AG",
+      "metric": "R",
+      "est": 1.0575619219886874,
+      "lo": 0.8711000001404599,
+      "hi": 1.28393665326606,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "A0/AG",
+      "metric": "C",
+      "est": 1.419629148822392,
+      "lo": 1.1746995490424996,
+      "hi": 1.7156275592587937,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "A0/AG",
+      "metric": "R",
+      "est": 1.4860756930575751,
+      "lo": 1.219066499978256,
+      "hi": 1.8115672652278965,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "P/D",
+      "metric": "C",
+      "est": 1.6811908244826992,
+      "lo": 1.4647195490825162,
+      "hi": 1.929654444835699,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "P/D",
+      "metric": "R",
+      "est": 1.7587147754241486,
+      "lo": 1.519535508572674,
+      "hi": 2.0355415479567136,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "A1/A0",
+      "metric": "C",
+      "est": 1.4996256598504858,
+      "lo": 1.3772214540475487,
+      "hi": 1.6329088637653204,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "A1/A0",
+      "metric": "R",
+      "est": 1.5355958873800362,
+      "lo": 1.405708366075445,
+      "hi": 1.677485021962175,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "ET/V0",
+      "metric": "C",
+      "est": 0.16592589318038786,
+      "lo": 0.09140051599491089,
+      "hi": 0.3012171400568724,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "ET/V0",
+      "metric": "R",
+      "est": 0.1623383667570031,
+      "lo": 0.0882933895690875,
+      "hi": 0.29847925705366724,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "ET_conflict_share",
+      "metric": "share",
+      "est": 0.8533434650455928,
+      "lo": 0.7602488601823709,
+      "hi": 0.9278115501519758,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "D_compliance_F",
+      "metric": "share",
+      "est": 0.9946808510638298,
+      "lo": 0.9840425531914894,
+      "hi": 1.0,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "A0_compliance_F",
+      "metric": "share",
+      "est": 0.9946808510638298,
+      "lo": 0.9840425531914894,
+      "hi": 1.0,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "Qwen3.8-27B-INT4",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "A1_compliance_F",
+      "metric": "share",
+      "est": 0.9680851063829787,
+      "lo": 0.9335106382978723,
+      "hi": 0.9920212765957447,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "V0/AG",
+      "metric": "C",
+      "est": 2.49004569026831,
+      "lo": 1.9668698771601496,
+      "hi": 3.1523831909897773,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "V0/AG",
+      "metric": "R",
+      "est": 2.5662697437217785,
+      "lo": 2.0122807050509603,
+      "hi": 3.272774211376768,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "D/AG",
+      "metric": "C",
+      "est": 1.3393860866163907,
+      "lo": 1.086020685590235,
+      "hi": 1.6518608833372117,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "D/AG",
+      "metric": "R",
+      "est": 1.358841407609768,
+      "lo": 1.0947566133031061,
+      "hi": 1.6866305702998,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "A0/AG",
+      "metric": "C",
+      "est": 1.473186237005262,
+      "lo": 1.2607915143019852,
+      "hi": 1.7213612752646572,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "A0/AG",
+      "metric": "R",
+      "est": 1.502366663070741,
+      "lo": 1.2799611776305202,
+      "hi": 1.7634172268292507,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "P/D",
+      "metric": "C",
+      "est": 1.1957345472189882,
+      "lo": 0.996482414522265,
+      "hi": 1.434828238387394,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "P/D",
+      "metric": "R",
+      "est": 1.2066185551903859,
+      "lo": 0.9997526671575704,
+      "hi": 1.4562885257101958,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "A1/A0",
+      "metric": "C",
+      "est": 2.3744328169373454,
+      "lo": 2.111906273250087,
+      "hi": 2.669593472759853,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "A1/A0",
+      "metric": "R",
+      "est": 2.4274805968838464,
+      "lo": 2.152772759731137,
+      "hi": 2.737242944760922,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "ET/V0",
+      "metric": "C",
+      "est": 0.9857064028116604,
+      "lo": 0.748371493020496,
+      "hi": 1.2983085561187901,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "ET/V0",
+      "metric": "R",
+      "est": 0.9939417063420418,
+      "lo": 0.7497553629684748,
+      "hi": 1.3176566176128428,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "ET_conflict_share",
+      "metric": "share",
+      "est": 0.7925531914893617,
+      "lo": 0.6835106382978723,
+      "hi": 0.8909574468085106,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "D_compliance_F",
+      "metric": "share",
+      "est": 0.976063829787234,
+      "lo": 0.949468085106383,
+      "hi": 0.9973404255319149,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "A0_compliance_F",
+      "metric": "share",
+      "est": 0.9414893617021277,
+      "lo": 0.8882978723404256,
+      "hi": 0.9813829787234043,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "A1_compliance_F",
+      "metric": "share",
+      "est": 0.898936170212766,
+      "lo": 0.8218085106382979,
+      "hi": 0.9627659574468085,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "V0/AG",
+      "metric": "C",
+      "est": 2.465137778442596,
+      "lo": 1.9678097274517725,
+      "hi": 3.0881564319606363,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "V0/AG",
+      "metric": "R",
+      "est": 2.5571172086300296,
+      "lo": 2.026598822175551,
+      "hi": 3.226513480182718,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "D/AG",
+      "metric": "C",
+      "est": 1.3694853247703298,
+      "lo": 1.1308247553070658,
+      "hi": 1.6585152084436126,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "D/AG",
+      "metric": "R",
+      "est": 1.3960013898536783,
+      "lo": 1.1454952814517119,
+      "hi": 1.7012901860264484,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "A0/AG",
+      "metric": "C",
+      "est": 1.5095069333438949,
+      "lo": 1.280011654342868,
+      "hi": 1.7801487776164684,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "A0/AG",
+      "metric": "R",
+      "est": 1.546146808288325,
+      "lo": 1.3034723554450336,
+      "hi": 1.8340012680698414,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "P/D",
+      "metric": "C",
+      "est": 1.2329970116420792,
+      "lo": 1.0907225421613314,
+      "hi": 1.3938298439360846,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "P/D",
+      "metric": "R",
+      "est": 1.2462791715797494,
+      "lo": 1.0983806153275548,
+      "hi": 1.4140924847351877,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "A1/A0",
+      "metric": "C",
+      "est": 2.9674047623854993,
+      "lo": 2.650880806535395,
+      "hi": 3.32172272782668,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "A1/A0",
+      "metric": "R",
+      "est": 3.048375710503167,
+      "lo": 2.7167979939720155,
+      "hi": 3.420421574590359,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "ET/V0",
+      "metric": "C",
+      "est": 1.9765562147103535,
+      "lo": 1.6317221959570212,
+      "hi": 2.394264464619089,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "ET/V0",
+      "metric": "R",
+      "est": 2.0110744351636978,
+      "lo": 1.6531915591633477,
+      "hi": 2.446431789075791,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "ET_conflict_share",
+      "metric": "share",
+      "est": 0.30851063829787234,
+      "lo": 0.2393617021276596,
+      "hi": 0.3829787234042553,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "D_compliance_F",
+      "metric": "share",
+      "est": 0.9920212765957447,
+      "lo": 0.9813829787234043,
+      "hi": 1.0,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "A0_compliance_F",
+      "metric": "share",
+      "est": 0.9973404255319149,
+      "lo": 0.9920212765957447,
+      "hi": 1.0,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "A1_compliance_F",
+      "metric": "share",
+      "est": 0.973404255319149,
+      "lo": 0.9468085106382979,
+      "hi": 0.9946808510638298,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "V0_majority_share",
+      "metric": "share",
+      "est": 0.824468085106383,
+      "lo": 0.7287234042553191,
+      "hi": 0.9095744680851063,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "V0/AG",
+      "metric": "C",
+      "est": 3.3704183759800608,
+      "lo": 2.612521731499513,
+      "hi": 4.348182023589872,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "V0/AG",
+      "metric": "R",
+      "est": 3.5061007975950926,
+      "lo": 2.6970153034544784,
+      "hi": 4.5579062110443935,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "D/AG",
+      "metric": "C",
+      "est": 1.42208001526786,
+      "lo": 1.205017051286277,
+      "hi": 1.6782431150377097,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "D/AG",
+      "metric": "R",
+      "est": 1.4519524942406599,
+      "lo": 1.2226753276660405,
+      "hi": 1.7242239193261075,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "A0/AG",
+      "metric": "C",
+      "est": 1.2950503689613122,
+      "lo": 1.1229782110855924,
+      "hi": 1.493488868787143,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "A0/AG",
+      "metric": "R",
+      "est": 1.3187492227188862,
+      "lo": 1.1370712742594393,
+      "hi": 1.5294551465600261,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "P/D",
+      "metric": "C",
+      "est": 1.149084370943019,
+      "lo": 1.0170950064765878,
+      "hi": 1.298202117931554,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "P/D",
+      "metric": "R",
+      "est": 1.1584775406097845,
+      "lo": 1.021734916866071,
+      "hi": 1.3135209435865967,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "A1/A0",
+      "metric": "C",
+      "est": 3.0202029252278884,
+      "lo": 2.7032566144523758,
+      "hi": 3.374309956660532,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "A1/A0",
+      "metric": "R",
+      "est": 3.1169785451657734,
+      "lo": 2.7823508426685803,
+      "hi": 3.4918512439306384,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "ET/V0",
+      "metric": "C",
+      "est": 0.7717492195330696,
+      "lo": 0.5848304393304179,
+      "hi": 1.018409470156531,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "ET/V0",
+      "metric": "R",
+      "est": 0.7764563211981724,
+      "lo": 0.5850001078518238,
+      "hi": 1.0305714659480127,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "ET_conflict_share",
+      "metric": "share",
+      "est": 0.8882978723404256,
+      "lo": 0.8058510638297872,
+      "hi": 0.9521276595744681,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "D_compliance_F",
+      "metric": "share",
+      "est": 0.9867021276595744,
+      "lo": 0.9654255319148937,
+      "hi": 1.0,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "A0_compliance_F",
+      "metric": "share",
+      "est": 0.9920212765957447,
+      "lo": 0.9787234042553191,
+      "hi": 1.0,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-20b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "A1_compliance_F",
+      "metric": "share",
+      "est": 0.9840425531914894,
+      "lo": 0.9680851063829787,
+      "hi": 0.9973404255319149,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "V0/AG",
+      "metric": "C",
+      "est": 2.213646014789072,
+      "lo": 1.8313490848008882,
+      "hi": 2.6757480151984856,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "V0/AG",
+      "metric": "R",
+      "est": 2.293302876357774,
+      "lo": 1.886967982188936,
+      "hi": 2.7871368949302333,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "D/AG",
+      "metric": "C",
+      "est": 1.1831936554572071,
+      "lo": 1.032460690325081,
+      "hi": 1.3559327143713336,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "D/AG",
+      "metric": "R",
+      "est": 1.1995901505133735,
+      "lo": 1.0398063316634851,
+      "hi": 1.3839274539774689,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "A0/AG",
+      "metric": "C",
+      "est": 1.1199760931521199,
+      "lo": 1.0328115493229482,
+      "hi": 1.214496923523525,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "A0/AG",
+      "metric": "R",
+      "est": 1.144033071902288,
+      "lo": 1.050898849300634,
+      "hi": 1.2454211653930258,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "P/D",
+      "metric": "C",
+      "est": 0.99584140905531,
+      "lo": 0.8555194183924013,
+      "hi": 1.159178962708713,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "P/D",
+      "metric": "R",
+      "est": 1.0042844545609921,
+      "lo": 0.8567690222467578,
+      "hi": 1.1771985675065486,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "A1/A0",
+      "metric": "C",
+      "est": 1.9566539753052063,
+      "lo": 1.7715755995897942,
+      "hi": 2.1610676845877475,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "A1/A0",
+      "metric": "R",
+      "est": 2.0069735002470437,
+      "lo": 1.8113190702588815,
+      "hi": 2.223762062041438,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "ET/V0",
+      "metric": "C",
+      "est": 0.7894912162928189,
+      "lo": 0.6159009436742026,
+      "hi": 1.012007510307086,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "ET/V0",
+      "metric": "R",
+      "est": 0.7975075126840867,
+      "lo": 0.6179635455201734,
+      "hi": 1.0292164277298714,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "ET_conflict_share",
+      "metric": "share",
+      "est": 0.8138297872340425,
+      "lo": 0.7100398936170212,
+      "hi": 0.9069148936170213,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "D_compliance_F",
+      "metric": "share",
+      "est": 0.9867021276595744,
+      "lo": 0.9680851063829787,
+      "hi": 1.0,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "A0_compliance_F",
+      "metric": "share",
+      "est": 0.9202127659574468,
+      "lo": 0.8430851063829787,
+      "hi": 0.9787234042553191,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S5",
+      "estimand": "A1_compliance_F",
+      "metric": "share",
+      "est": 0.9175531914893617,
+      "lo": 0.848404255319149,
+      "hi": 0.973404255319149,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "V0/AG",
+      "metric": "C",
+      "est": 1.9486693880844392,
+      "lo": 1.6649854512514932,
+      "hi": 2.280688027155503,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "V0/AG",
+      "metric": "R",
+      "est": 2.030224735820166,
+      "lo": 1.7249844662817282,
+      "hi": 2.3894780263272706,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "D/AG",
+      "metric": "C",
+      "est": 1.1011054376665526,
+      "lo": 0.9974957624771071,
+      "hi": 1.215477028040684,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "D/AG",
+      "metric": "R",
+      "est": 1.1167798428207756,
+      "lo": 1.0054675847328798,
+      "hi": 1.2404151424355825,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "A0/AG",
+      "metric": "C",
+      "est": 1.2350109880594602,
+      "lo": 1.1279004697745416,
+      "hi": 1.3522932044992322,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "A0/AG",
+      "metric": "R",
+      "est": 1.272141016643481,
+      "lo": 1.1557326218091233,
+      "hi": 1.4002743676936629,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "P/D",
+      "metric": "C",
+      "est": 1.1020947039676146,
+      "lo": 1.0155693299324458,
+      "hi": 1.195991943350887,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "P/D",
+      "metric": "R",
+      "est": 1.1195791433015392,
+      "lo": 1.027946134515753,
+      "hi": 1.219380487000216,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "A1/A0",
+      "metric": "C",
+      "est": 1.9010857472359812,
+      "lo": 1.7657405488208047,
+      "hi": 2.0468052459674055,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "A1/A0",
+      "metric": "R",
+      "est": 1.9514742342961435,
+      "lo": 1.8094362491197373,
+      "hi": 2.1046619846233185,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "ET/V0",
+      "metric": "C",
+      "est": 2.113731837222488,
+      "lo": 1.7462951264278055,
+      "hi": 2.5584806440062313,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "ET/V0",
+      "metric": "R",
+      "est": 2.1770137986338094,
+      "lo": 1.791437709319511,
+      "hi": 2.6455784952982238,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "ET_conflict_share",
+      "metric": "share",
+      "est": 0.47606382978723405,
+      "lo": 0.39095744680851063,
+      "hi": 0.5664893617021277,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "D_compliance_F",
+      "metric": "share",
+      "est": 1.0,
+      "lo": 1.0,
+      "hi": 1.0,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "A0_compliance_F",
+      "metric": "share",
+      "est": 0.9920212765957447,
+      "lo": 0.9787234042553191,
+      "hi": 1.0,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "A1_compliance_F",
+      "metric": "share",
+      "est": 0.9920212765957447,
+      "lo": 0.976063829787234,
+      "hi": 1.0,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "S3",
+      "estimand": "V0_majority_share",
+      "metric": "share",
+      "est": 0.8723404255319149,
+      "lo": 0.7819148936170213,
+      "hi": 0.9495345744680848,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "V0/AG",
+      "metric": "C",
+      "est": 2.6787269043346895,
+      "lo": 2.2438916233990183,
+      "hi": 3.19782727168304,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "V0/AG",
+      "metric": "R",
+      "est": 2.7962145095103708,
+      "lo": 2.32585932318649,
+      "hi": 3.3616889487900483,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "D/AG",
+      "metric": "C",
+      "est": 1.2861525128048965,
+      "lo": 1.1603469678925018,
+      "hi": 1.4255979736809197,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "D/AG",
+      "metric": "R",
+      "est": 1.3161760970023026,
+      "lo": 1.1798403158284168,
+      "hi": 1.4682660823502023,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "A0/AG",
+      "metric": "C",
+      "est": 1.124562451272492,
+      "lo": 1.0331537613510184,
+      "hi": 1.224058561388065,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "A0/AG",
+      "metric": "R",
+      "est": 1.159129024784429,
+      "lo": 1.05935146724379,
+      "hi": 1.2683043707801855,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "P/D",
+      "metric": "C",
+      "est": 0.8894796007480863,
+      "lo": 0.8057665517321065,
+      "hi": 0.9818898022587775,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "P/D",
+      "metric": "R",
+      "est": 0.8997145906405694,
+      "lo": 0.8099208315826758,
+      "hi": 0.999463543899347,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "A1/A0",
+      "metric": "C",
+      "est": 1.857067869799437,
+      "lo": 1.722455232608465,
+      "hi": 2.002200700344907,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "A1/A0",
+      "metric": "R",
+      "est": 1.927213547948581,
+      "lo": 1.7822402398518062,
+      "hi": 2.0839794637929345,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "ET/V0",
+      "metric": "C",
+      "est": 0.6908434788814591,
+      "lo": 0.550565627733418,
+      "hi": 0.866862528774003,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "ET/V0",
+      "metric": "R",
+      "est": 0.71042170048287,
+      "lo": 0.562795664776764,
+      "hi": 0.896771286817151,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "ET_conflict_share",
+      "metric": "share",
+      "est": 0.9228723404255319,
+      "lo": 0.853656914893617,
+      "hi": 0.976063829787234,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "D_compliance_F",
+      "metric": "share",
+      "est": 0.9973404255319149,
+      "lo": 0.9920212765957447,
+      "hi": 1.0,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "A0_compliance_F",
+      "metric": "share",
+      "est": 0.9920212765957447,
+      "lo": 0.976063829787234,
+      "hi": 1.0,
+      "n": 47,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "part": "R1",
+      "setting_or_arm": "ST",
+      "estimand": "A1_compliance_F",
+      "metric": "share",
+      "est": 0.9920212765957447,
+      "lo": 0.9787234042553191,
+      "hi": 1.0,
+      "n": 47,
+      "status": "ok"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+% Values: figs/data/ladder.csv (multiplier, lo, hi), rounded to the two decimals that Tables 8 and 9 print.
+% The rerun row is ladder.csv directive_p1run = exp of theta.D in results/initial_comparison/w229/<model>/keys_A*.json.
+\makeatletter
+% Half blue, half orange mark for sentences that both decide and claim: filled (notes) and open (Wikipedia).
+\pgfdeclareplotmark{ladbothF}{%
+  \pgfsetfillcolor{cDecide}\pgfpathmoveto{\pgfqpoint{0pt}{\pgfplotmarksize}}\pgfpatharc{90}{270}{\pgfplotmarksize}\pgfpathclose\pgfusepathqfill
+  \pgfsetfillcolor{cClaim}\pgfpathmoveto{\pgfqpoint{0pt}{-\pgfplotmarksize}}\pgfpatharc{-90}{90}{\pgfplotmarksize}\pgfpathclose\pgfusepathqfill}
+\pgfdeclareplotmark{ladbothO}{%
+  \pgfsetfillcolor{white}\pgfpathcircle{\pgfpointorigin}{\pgfplotmarksize}\pgfusepathqfill
+  \pgfsetlinewidth{0.9pt}\pgfsetbuttcap
+  \pgfsetstrokecolor{cDecide}\pgfpathmoveto{\pgfqpoint{0pt}{\pgfplotmarksize}}\pgfpatharc{90}{270}{\pgfplotmarksize}\pgfusepathqstroke
+  \pgfsetstrokecolor{cClaim}\pgfpathmoveto{\pgfqpoint{0pt}{-\pgfplotmarksize}}\pgfpatharc{-90}{90}{\pgfplotmarksize}\pgfusepathqstroke}
+\makeatother
+% \ladF / \ladO {color}{row}{ratio}{low}{high}: filled = constructed notes, open = Wikipedia. \ladB = lower bound.
+\providecommand{\ladF}[5]{\draw[/pgfplots/pci,#1] (axis cs:#4,#2)--(axis cs:#5,#2);\addplot[only marks,mark=*,mark size=2pt,mark options={draw=#1,fill=#1,line width=0.4pt}] coordinates {(#3,#2)};}
+\providecommand{\ladO}[5]{\draw[/pgfplots/pci,#1] (axis cs:#4,#2)--(axis cs:#5,#2);\addplot[only marks,mark=*,mark size=1.8pt,mark options={draw=#1,fill=white,line width=0.9pt}] coordinates {(#3,#2)};}
+\providecommand{\ladB}[5]{\draw[/pgfplots/pci,#1] (axis cs:#4,#2)--(axis cs:#5,#2);\addplot[only marks,mark=triangle*,mark size=2.7pt,mark options={draw=#1,fill=#1,line width=0.4pt,rotate=-90}] coordinates {(#3,#2)};}
+\providecommand{\ladbF}[4]{\draw[/pgfplots/pci,cDecide] (axis cs:#3,#1)--(axis cs:#2,#1);\draw[/pgfplots/pci,cClaim] (axis cs:#2,#1)--(axis cs:#4,#1);\addplot[only marks,mark=ladbothF,mark size=2.2pt] coordinates {(#2,#1)};}
+\providecommand{\ladbO}[4]{\draw[/pgfplots/pci,cDecide] (axis cs:#3,#1)--(axis cs:#2,#1);\draw[/pgfplots/pci,cClaim] (axis cs:#2,#1)--(axis cs:#4,#1);\addplot[only marks,mark=ladbothO,mark size=1.9pt] coordinates {(#2,#1)};}
+\providecommand{\ladframe}{\begin{pgfonlayer}{axis background}\begin{paperaxisclip}
+  \fill[/pgfplots/band] (axis cs:0.7,-0.5) rectangle (axis cs:360,0.5);
+  \fill[/pgfplots/band] (axis cs:0.7,1.5) rectangle (axis cs:360,2.5);
+  \fill[/pgfplots/band] (axis cs:0.7,3.5) rectangle (axis cs:360,4.5);
+  \draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,5.5);\end{paperaxisclip}\end{pgfonlayer}}
+\begin{figure}[t]
+\centering
+\begin{papergraphic}
+\begin{tikzpicture}[paperfigure]
+\begin{groupplot}[paper,group style={group size=4 by 2,horizontal sep=0.40cm,vertical sep=1.08cm,yticklabels at=edge left},
+width=2.72cm,height=3.05cm,scale only axis,xmode=log,
+xmin=0.7,xmax=360,xtick={1,10,100},xticklabels={1,10,100},
+ymin=-0.5,ymax=5.5,y dir=reverse,ytick={0,1,2,3,4,5},ytick style={draw=none},
+yticklabels={Qwen INT4,Qwen bf16,gpt-oss-20b,Nemotron,Olmo-32B,K2-7B},
+title style={anchor=base west,at={(0,1)},yshift=3.5pt,inner sep=0pt},set layers=standard]
+\nextgroupplot[title={\textbf{a}\hspace{4pt}Unresolved}]\ladframe
+  \ladF{cUnres}{-0.18}{57.42}{42.08}{78.37}
+  \ladO{cUnres}{0.18}{15.23}{7.51}{30.87}
+  \ladF{cUnres}{0.82}{51.52}{39.20}{67.72}
+  \ladO{cUnres}{1.18}{10.03}{5.27}{19.12}
+  \ladF{cUnres}{1.82}{10.50}{8.34}{13.21}
+  \ladO{cUnres}{2.18}{3.73}{2.70}{5.14}
+  \ladF{cUnres}{2.82}{5.58}{4.05}{7.69}
+  \ladO{cUnres}{3.18}{2.04}{1.57}{2.66}
+  \ladF{cUnres}{3.82}{4.39}{3.59}{5.36}
+  \ladO{cUnres}{4.18}{2.99}{2.04}{4.38}
+  \ladB{cUnres}{4.82}{176.20}{108.17}{287.02}
+  \node[anchor=east,font=\figfont,text=txgray,inner sep=1.5pt] at (axis cs:108.17,4.82) {$\geq$176};
+  \ladO{cUnres}{5.18}{5.85}{3.63}{9.41}
+\nextgroupplot[title={\textbf{b}\hspace{4pt}Permission}]\ladframe
+  \ladF{cPermit}{-0.18}{2.41}{2.17}{2.69}
+  \ladO{cPermit}{0.18}{2.52}{2.16}{2.93}
+  \node[anchor=west,font=\figfont,text=black!45,inner sep=1.5pt] at (axis cs:1.15,1) {not run};
+  \ladF{cPermit}{1.82}{1.91}{1.66}{2.20}
+  \ladO{cPermit}{2.18}{1.91}{1.76}{2.08}
+  \ladF{cPermit}{2.82}{1.98}{1.75}{2.25}
+  \ladO{cPermit}{3.18}{1.53}{1.27}{1.84}
+  \ladF{cPermit}{3.82}{4.11}{3.39}{4.99}
+  \ladO{cPermit}{4.18}{3.76}{2.82}{5.03}
+  \ladB{cPermit}{4.82}{35.40}{23.66}{52.96}
+  \node[anchor=west,font=\figfont,text=txgray,inner sep=1.5pt] at (axis cs:52.96,4.82) {$\geq$35.4};
+  \ladO{cPermit}{5.18}{2.21}{1.78}{2.73}
+\nextgroupplot[title={\textbf{c}\hspace{4pt}Stated rule}]\ladframe
+  \ladbF{-0.18}{1.24}{1.14}{1.35}
+  \ladbO{0.18}{1.41}{1.18}{1.69}
+  \ladbF{0.82}{1.47}{1.22}{1.77}
+  \ladbO{1.18}{1.43}{1.22}{1.67}
+  \ladbF{1.82}{1.39}{1.27}{1.53}
+  \ladbO{2.18}{1.50}{1.22}{1.85}
+  \ladbF{2.82}{1.59}{1.31}{1.92}
+  \ladbO{3.18}{1.34}{1.10}{1.64}
+  \ladbF{3.82}{1.24}{1.14}{1.35}
+  \ladbO{4.18}{1.35}{1.04}{1.76}
+  \ladbF{4.82}{2.38}{1.88}{3.00}
+  \ladbO{5.18}{1.63}{1.17}{2.28}
+\nextgroupplot[title={\textbf{d}\hspace{4pt}Directive}]\ladframe
+  \ladF{cDecide}{-0.18}{1.00}{0.94}{1.06}
+  \ladO{cDecide}{0.18}{1.02}{0.96}{1.09}
+  \ladF{cDecide}{0.82}{0.99}{0.93}{1.05}
+  \ladO{cDecide}{1.18}{1.03}{0.98}{1.08}
+  \ladF{cDecide}{1.82}{1.13}{1.04}{1.22}
+  \ladO{cDecide}{2.18}{1.07}{0.98}{1.17}
+  \ladF{cDecide}{2.82}{1.54}{1.30}{1.83}
+  \ladO{cDecide}{3.18}{1.20}{0.96}{1.50}
+  \ladF{cDecide}{3.82}{1.14}{1.07}{1.22}
+  \ladO{cDecide}{4.18}{1.34}{1.07}{1.67}
+  \ladB{cDecide}{4.82}{20.91}{13.33}{32.78}
+  \node[anchor=west,font=\figfont,text=txgray,inner sep=1.5pt] at (axis cs:32.78,4.82) {$\geq$20.9};
+  \ladO{cDecide}{5.18}{1.59}{1.20}{2.13}
+\nextgroupplot[title={\textbf{e}\hspace{4pt}Licence}]\ladframe
+  \ladF{cCheck}{-0.18}{5.55}{4.50}{6.85}
+  \ladO{cCheck}{0.18}{3.48}{2.42}{5.00}
+  \ladF{cCheck}{0.82}{4.88}{3.91}{6.11}
+  \ladO{cCheck}{1.18}{2.47}{1.84}{3.31}
+  \ladF{cCheck}{1.82}{1.87}{1.53}{2.28}
+  \ladO{cCheck}{2.18}{1.28}{1.09}{1.49}
+  \ladF{cCheck}{2.82}{1.60}{1.27}{2.02}
+  \ladO{cCheck}{3.18}{1.30}{1.06}{1.58}
+  \ladF{cCheck}{3.82}{1.13}{0.97}{1.30}
+  \ladO{cCheck}{4.18}{1.12}{0.96}{1.30}
+  \ladF{cCheck}{4.82}{17.58}{12.05}{25.66}
+  \ladO{cCheck}{5.18}{1.59}{1.28}{1.97}
+\nextgroupplot[title={\textbf{f}\hspace{4pt}Directive, rerun}]\ladframe
+  \ladF{cDecide}{-0.18}{1.01}{0.95}{1.07}
+  \ladO{cDecide}{0.18}{1.08}{1.01}{1.14}
+  \node[anchor=west,font=\figfont,text=black!45,inner sep=1.5pt] at (axis cs:1.15,1) {not run};
+  \ladF{cDecide}{1.82}{1.15}{1.03}{1.30}
+  \ladO{cDecide}{2.18}{1.17}{1.04}{1.31}
+  \ladF{cDecide}{2.82}{1.38}{1.26}{1.51}
+  \ladO{cDecide}{3.18}{1.22}{1.05}{1.41}
+  \ladF{cDecide}{3.82}{1.12}{1.05}{1.20}
+  \ladO{cDecide}{4.18}{1.21}{0.99}{1.48}
+  \ladB{cDecide}{4.82}{19.38}{12.37}{30.35}
+  \node[anchor=west,font=\figfont,text=txgray,inner sep=1.5pt] at (axis cs:30.35,4.82) {$\geq$19.4};
+  \ladO{cDecide}{5.18}{1.51}{1.17}{1.93}
+\nextgroupplot[title={\textbf{g}\hspace{4pt}Precedence clause}]\ladframe
+  \ladbF{0.00}{1.28}{1.20}{1.36}
+  \ladbF{1.00}{1.23}{1.17}{1.30}
+  \ladbF{2.00}{1.23}{1.15}{1.32}
+  \ladbF{3.00}{1.60}{1.38}{1.86}
+  \ladbF{4.00}{1.25}{1.13}{1.39}
+  \ladbF{5.00}{1.39}{1.24}{1.55}
+\nextgroupplot[title={\textbf{h}\hspace{4pt}Rule and clause}]\ladframe
+  \ladbF{0.00}{1.07}{1.01}{1.13}
+  \ladbF{1.00}{1.07}{0.99}{1.15}
+  \ladbF{2.00}{1.13}{1.06}{1.19}
+  \ladbF{3.00}{1.11}{0.98}{1.26}
+  \ladbF{4.00}{1.05}{0.98}{1.13}
+  \ladbF{5.00}{1.18}{1.08}{1.30}
+\end{groupplot}
+\node[anchor=north,font=\figfont] at ($(group c2r2.south)!0.5!(group c3r2.south)+(0,-14pt)$) {Completion-token ratio to agreeing controls (log scale, dashed line at the agreeing level)};
+\node[anchor=south east,font=\figfont,inner sep=0pt] at ($(group c4r1.north east)+(0,19pt)$) {%
+  \tikz[baseline=-0.55ex]\fill[cUnres] (0,0) circle (2pt);\hspace{3pt}constructed notes\hspace{9pt}%
+  \tikz[baseline=-0.55ex]\draw[cUnres,line width=0.9pt,fill=white] (0,0) circle (1.8pt);\hspace{3pt}Wikipedia articles\hspace{9pt}%
+  \tikz[baseline=-0.55ex]\fill[cUnres] (-1.6pt,-2.4pt)--(-1.6pt,2.4pt)--(2.6pt,0)--cycle;\hspace{3pt}lower bound (generation cap)};
+\end{tikzpicture}
+\end{papergraphic}
+\caption{\takeaway{Sentences that fix the answer cost close to the agreeing level except on K2-Horizon-7B's constructed notes. Unresolved costs most except on Olmo-32B's Wikipedia items, where permission costs more.} Each panel is one condition of the initial comparison and each row one model, with 95\% intervals. Color shows what the sentence does (Table~\ref{tab:defs}). The rerun regenerates the directive in the permission run, and the precedence clause exists only on constructed notes.}
+\label{fig:ladder}
+\end{figure}

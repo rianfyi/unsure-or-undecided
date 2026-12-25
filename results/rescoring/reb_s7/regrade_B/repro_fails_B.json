@@ -1,0 +1,70 @@
+[
+ {
+  "key": "T31|olmo_3_7b_think|unsettleable_cost_vs_u|rule",
+  "printed": 1.16,
+  "printed_lo": 1.03,
+  "printed_hi": 1.32,
+  "printed_sim": [
+   null,
+   null
+  ],
+  "stored": 1.1624324437594866,
+  "stored_lo": 1.028072067903605,
+  "stored_hi": 1.3106239660119956,
+  "sim": [
+   null,
+   null
+  ]
+ },
+ {
+  "key": "T31|olmo_3_7b_think|check_line_present|ec",
+  "printed": 93,
+  "printed_lo": null,
+  "printed_hi": null,
+  "printed_sim": [
+   null,
+   null
+  ],
+  "stored": 93.55555555555556,
+  "stored_lo": null,
+  "stored_hi": null,
+  "sim": [
+   null,
+   null
+  ]
+ },
+ {
+  "key": "T31|olmo_3_7b_think|check_correct_settleable|ec",
+  "printed": 49,
+  "printed_lo": 45,
+  "printed_hi": 53,
+  "printed_sim": [
+   null,
+   null
+  ],
+  "stored": 49.46491228070175,
+  "stored_lo": 45.420833333333334,
+  "stored_hi": 53.63157894736842,
+  "sim": [
+   null,
+   null
+  ]
+ },
+ {
+  "key": "T26|gpt_oss_20b|u_cost_3_over_2|unsettleable",
+  "printed": 0.73,
+  "printed_lo": 0.66,
+  "printed_hi": 0.81,
+  "printed_sim": [
+   null,
+   null
+  ],
+  "stored": 0.7301860290816125,
+  "stored_lo": 0.654885693212465,
+  "stored_hi": 0.8119472277050572,
+  "sim": [
+   null,
+   null
+  ]
+ }
+]

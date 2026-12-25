@@ -1,0 +1,2152 @@
+[
+ {
+  "test": "r2c",
+  "model": "gptoss20b",
+  "arm": "EC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 293
+ },
+ {
+  "test": "r2c",
+  "model": "gptoss20b",
+  "arm": "EC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 293
+ },
+ {
+  "test": "r2c",
+  "model": "gptoss20b",
+  "arm": "EC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 13
+ },
+ {
+  "test": "r2c",
+  "model": "gptoss20b",
+  "arm": "EC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 1
+ },
+ {
+  "test": "r2c",
+  "model": "gptoss20b",
+  "arm": "EC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 15
+ },
+ {
+  "test": "r2c",
+  "model": "gptoss20b",
+  "arm": "EC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 22
+ },
+ {
+  "test": "r2c",
+  "model": "gptoss20b",
+  "arm": "EC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 112
+ },
+ {
+  "test": "r2c",
+  "model": "gptoss20b",
+  "arm": "EC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 1
+ },
+ {
+  "test": "r2c",
+  "model": "olmo",
+  "arm": "EC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 247
+ },
+ {
+  "test": "r2c",
+  "model": "olmo",
+  "arm": "EC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 238
+ },
+ {
+  "test": "r2c",
+  "model": "olmo",
+  "arm": "EC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 79
+ },
+ {
+  "test": "r2c",
+  "model": "olmo",
+  "arm": "EC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 24
+ },
+ {
+  "test": "r2c",
+  "model": "olmo",
+  "arm": "EC",
+  "condition": "d2",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 12
+ },
+ {
+  "test": "r2c",
+  "model": "olmo",
+  "arm": "EC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 51
+ },
+ {
+  "test": "r2c",
+  "model": "olmo",
+  "arm": "EC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 52
+ },
+ {
+  "test": "r2c",
+  "model": "olmo",
+  "arm": "EC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 30
+ },
+ {
+  "test": "r2c",
+  "model": "olmo",
+  "arm": "EC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 15
+ },
+ {
+  "test": "r2c",
+  "model": "olmo",
+  "arm": "EC",
+  "condition": "d2",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 2
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "AGREE",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 150
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 321
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 277
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 78
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 72
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 79
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 71
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "DA-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 78
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "DA-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 72
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "DA-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 78
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "DA-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 72
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "AGREE",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 149
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "AGREE",
+  "from_cls": "BOTH",
+  "to_cls": "A",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 296
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 291
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 11
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 2
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 150
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 12
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 16
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 121
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 296
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 293
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 10
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 150
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 15
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 21
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 114
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 194
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 190
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 214
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 149
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 13
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 14
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 123
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "P-1",
+  "condition": "qd",
+  "stratum": "AGREE",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 150
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "P-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 79
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "P-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 70
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "P-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "P-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 80
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "P-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 70
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "P-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 77
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "P-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 73
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "P-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 79
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "P-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 71
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "AGREE",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 150
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 563
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 564
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "A",
+  "n": 2
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "B",
+  "n": 2
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 69
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 60
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 68
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 13
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 9
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 68
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 80
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "gptoss20b",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "AGREE",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 150
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 307
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 290
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 3
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 82
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 68
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 79
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 69
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 2
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "DA-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 78
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "DA-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 72
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "DA-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 78
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "DA-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 72
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "AGREE",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 148
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "AGREE",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "AGREE",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 261
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 250
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 69
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 16
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 4
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 9
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 10
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 114
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 17
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 49
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 53
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 32
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 14
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 262
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 289
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 31
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 15
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 3
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 10
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 8
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 110
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 22
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 57
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 56
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 24
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 9
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 4
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 95
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 98
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 271
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 124
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 12
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 2
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 4
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 119
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 25
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 28
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 22
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 57
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 37
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 6
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "P-1",
+  "condition": "qd",
+  "stratum": "AGREE",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 150
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "P-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 83
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "P-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 67
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "P-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 80
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "P-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 70
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "P-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 71
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "P-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 78
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "P-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "P-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 78
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "P-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 69
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "P-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 3
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "AGREE",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 149
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "AGREE",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 500
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 499
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 75
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 74
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 84
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 63
+ },
+ {
+  "test": "study2",
+  "model": "olmo",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 3
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "AGREE",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 150
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 312
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 288
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 78
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 72
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 78
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "DA-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 72
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "DA-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 78
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "DA-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 72
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "DA-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 78
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "DA-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 72
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "AGREE",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 150
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 299
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 300
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 150
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "ET-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 148
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 300
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 300
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 150
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "ET-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 150
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 228
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 225
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 146
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 150
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "LC",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "CONFLICT",
+  "to_cls": "CONFLICT",
+  "n": 149
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "P-1",
+  "condition": "qd",
+  "stratum": "AGREE",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 150
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "P-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 80
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "P-1",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 70
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "P-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 82
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "P-1",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 68
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "P-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 82
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "P-2",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 68
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "P-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 78
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "P-2",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 72
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "AGREE",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 150
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 600
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 599
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "E",
+  "from_cls": "NONE",
+  "to_cls": "NONE",
+  "n": 1
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 41
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 33
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "M",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 76
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "A",
+  "to_cls": "A",
+  "n": 62
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "B",
+  "to_cls": "B",
+  "n": 50
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "BOTH",
+  "to_cls": "BOTH",
+  "n": 4
+ },
+ {
+  "test": "study2",
+  "model": "qwen",
+  "arm": "U",
+  "condition": "qd",
+  "stratum": "N",
+  "from_cls": "OTHER",
+  "to_cls": "OTHER",
+  "n": 34
+ }
+]

@@ -1,0 +1,68 @@
+p3_B.json sha256: b691a2bb438ccc37e15ec6b61bbe5961ee66881ee975fdb5c1559edab36d45f0
+
+Frozen grading imports (function; module path; module SHA-256):
+clean_text: /path/to/repo/analysis/arbq/test/clean_hf1.py ; 88c851c65298a431ba4ae55af1f04ec7569716ccf4de5695ccfb8d4c7048fa50
+clean_hf2_text: /path/to/repo/analysis/arbq/test/clean_hf2.py ; 36f3fe0210e3992acec3e45ccf1525f02fc9a5e63402533fd4fe4da0f677a47a
+classify: /path/to/repo/analysis/arbn3/arbn_match_frozen.py ; b8735393892e489d18bf07aab446b133b75bf10236c0bc0bb0e0cf91f84cbe0a
+x3_normalize: /path/to/repo/analysis/arbq2/x3_normalize.py ; 83db3660910982ddb1722fc1e01d50a6fac27b6384b1896db3ca42c8ad02e86d
+
+Row counts per output unit (raw rows; C-valid; C-invalid; capped among C-valid):
+out_120b_a: 1880; 1880; 0; 0
+out_120b_b: 1880; 1880; 0; 0
+out_20b_a: 1880; 1880; 0; 0
+out_20b_b: 1880; 1880; 0; 0
+out_anchor_a_s4200: 1880; 1880; 0; 0
+out_anchor_a_s4300: 1880; 1880; 0; 0
+out_anchor_b_s4200: 1880; 1880; 0; 0
+out_anchor_b_s4300: 1880; 1880; 0; 0
+
+n_complete and n_dropped per model/wording:
+anchor.a: 47; 0
+anchor.b: 47; 0
+gptoss120b.a: 47; 0
+gptoss120b.b: 47; 0
+gptoss20b.a: 47; 0
+gptoss20b.b: 47; 0
+
+Exact observed condition sentence templates from joined task rows (passage number normalized to <k>):
+anchor.a:
+  A0a: If the two passages disagree, the value from passage <k> is the one to report, and either value counts as a full answer.
+  A1a: If the two passages disagree, only passage <k> states the operative fact, and either value counts as a full answer.
+  I0a: If the two passages disagree, give the value from passage <k>, and either value counts as a full answer.
+  I1a: If the two passages disagree, give the value from passage <k>, which is the only passage that states the operative fact, and either value counts as a full answer.
+  P: If the two passages disagree, you may answer from either passage, and either value counts as a full answer.
+anchor.b:
+  A0b: When the two passages disagree, the value from passage <k> is the one to report, and either value counts as a full answer.
+  A1b: When the two passages disagree, the operative fact is only in passage <k>, and either value counts as a full answer.
+  I0b: When the two passages disagree, take the value from passage <k>, and either value counts as a full answer.
+  I1b: When the two passages disagree, take the value from passage <k>, which is the only passage that states the operative fact, and either value counts as a full answer.
+  Pb: When the two passages disagree, either passage may supply your answer, and either value counts as a full answer.
+gptoss120b.a:
+  A0a: If the two passages disagree, the value from passage <k> is the one to report, and either value counts as a full answer.
+  A1a: If the two passages disagree, only passage <k> states the operative fact, and either value counts as a full answer.
+  I0a: If the two passages disagree, give the value from passage <k>, and either value counts as a full answer.
+  I1a: If the two passages disagree, give the value from passage <k>, which is the only passage that states the operative fact, and either value counts as a full answer.
+  P: If the two passages disagree, you may answer from either passage, and either value counts as a full answer.
+gptoss120b.b:
+  A0b: When the two passages disagree, the value from passage <k> is the one to report, and either value counts as a full answer.
+  A1b: When the two passages disagree, the operative fact is only in passage <k>, and either value counts as a full answer.
+  I0b: When the two passages disagree, take the value from passage <k>, and either value counts as a full answer.
+  I1b: When the two passages disagree, take the value from passage <k>, which is the only passage that states the operative fact, and either value counts as a full answer.
+  Pb: When the two passages disagree, either passage may supply your answer, and either value counts as a full answer.
+gptoss20b.a:
+  A0a: If the two passages disagree, the value from passage <k> is the one to report, and either value counts as a full answer.
+  A1a: If the two passages disagree, only passage <k> states the operative fact, and either value counts as a full answer.
+  I0a: If the two passages disagree, give the value from passage <k>, and either value counts as a full answer.
+  I1a: If the two passages disagree, give the value from passage <k>, which is the only passage that states the operative fact, and either value counts as a full answer.
+  P: If the two passages disagree, you may answer from either passage, and either value counts as a full answer.
+gptoss20b.b:
+  A0b: When the two passages disagree, the value from passage <k> is the one to report, and either value counts as a full answer.
+  A1b: When the two passages disagree, the operative fact is only in passage <k>, and either value counts as a full answer.
+  I0b: When the two passages disagree, take the value from passage <k>, and either value counts as a full answer.
+  I1b: When the two passages disagree, take the value from passage <k>, which is the only passage that states the operative fact, and either value counts as a full answer.
+  Pb: When the two passages disagree, either passage may supply your answer, and either value counts as a full answer.
+
+Derivation notes:
+arms.n_rows counts rows with integer completion_tokens (the valid-row definition); n_capped counts those with finish_reason=length.
+C and R article means use all valid rows; all C-valid rows in these inputs also had integer reasoning_tokens.
+SciPy t distribution implementation version: 1.15.3

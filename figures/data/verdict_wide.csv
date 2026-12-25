@@ -1,0 +1,12 @@
+test,Qwen3.8-27B INT4|constructed,Qwen3.8-27B INT4|wikipedia,Qwen3.8-27B bf16|constructed,Qwen3.8-27B bf16|wikipedia,gpt-oss-20b|constructed,gpt-oss-20b|wikipedia,Nemotron-3-Nano-30B|constructed,Nemotron-3-Nano-30B|wikipedia,Olmo-3-32B-Think|constructed,Olmo-3-32B-Think|wikipedia,K2-Horizon-7B|constructed,K2-Horizon-7B|wikipedia
+commit,+,?,+,?,+,+,+,---,+,+,+,+
+comply.C0V1,+,---,+,---,+,---,+,---,+,---,+,---
+comply.C1V0,+,---,+,---,+,---,+,---,+,---,+,---
+comply.C1V1,+,---,+,---,+,---,+,---,+,---,+,---
+comply.D,+,NT,+,+,+,+,+,---,+,+,+,+
+manip,+,---,+,---,+,---,+,---,+,---,+,---
+spec,R,NT,R,R,R,NT,R,---,R,NT,NT,NT
+subst,+,---,?,---,?,---,?,---,+,---,R,---
+suff_C,+,---,+,---,+,---,+,---,+,---,+,---
+suff_V,+,+,+,+,+,?,+,---,+,?,+,NT
+uptake,+,+,+,+,+,+,+,---,+,+,+,+

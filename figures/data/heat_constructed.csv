@@ -1,0 +1,49 @@
+model,corpus,instruction,log10mult,censored,row,col,ge,mult
+Qwen3.8-27B INT4,constructed,unresolved,1.7590842447213686,false,0,0,,57.4
+Qwen3.8-27B INT4,constructed,permission,0.38285508294309006,false,0,1,,2.41
+Qwen3.8-27B INT4,constructed,licence,0.7444471872313142,false,0,2,,5.55
+Qwen3.8-27B INT4,constructed,directive,-1.3117735986756194e-05,false,0,3,,1
+Qwen3.8-27B INT4,constructed,directive_p1run,0.005013194513883532,false,0,4,,1.01
+Qwen3.8-27B INT4,constructed,rule,0.09387655726010954,false,0,5,,1.24
+Qwen3.8-27B INT4,constructed,clause,0.10570611831262779,false,0,6,,1.28
+Qwen3.8-27B INT4,constructed,rule+clause,0.027574754929935368,false,0,7,,1.07
+Qwen3.8-27B bf16,constructed,unresolved,1.7119957420798366,false,1,0,,51.5
+,constructed,,,,1,1,,
+Qwen3.8-27B bf16,constructed,licence,0.6888179388655977,false,1,2,,4.88
+Qwen3.8-27B bf16,constructed,directive,-0.004182854679820155,false,1,3,,0.99
+,constructed,,,,1,4,,
+Qwen3.8-27B bf16,constructed,rule,0.16723535006805706,false,1,5,,1.47
+Qwen3.8-27B bf16,constructed,clause,0.08967662110338419,false,1,6,,1.23
+Qwen3.8-27B bf16,constructed,rule+clause,0.029744694695981216,false,1,7,,1.07
+gpt-oss-20b,constructed,unresolved,1.0211974819910268,false,2,0,,10.5
+gpt-oss-20b,constructed,permission,0.28149714473628046,false,2,1,,1.91
+gpt-oss-20b,constructed,licence,0.27139264271354707,false,2,2,,1.87
+gpt-oss-20b,constructed,directive,0.05144546941170334,false,2,3,,1.13
+gpt-oss-20b,constructed,directive_p1run,0.061858234754086916,false,2,4,,1.15
+gpt-oss-20b,constructed,rule,0.14404080419694507,false,2,5,,1.39
+gpt-oss-20b,constructed,clause,0.09100449178216488,false,2,6,,1.23
+gpt-oss-20b,constructed,rule+clause,0.05116328332305328,false,2,7,,1.13
+Nemotron-3-Nano-30B,constructed,unresolved,0.7465999155637928,false,3,0,,5.58
+Nemotron-3-Nano-30B,constructed,permission,0.29657995853273506,false,3,1,,1.98
+Nemotron-3-Nano-30B,constructed,licence,0.2044134880920881,false,3,2,,1.6
+Nemotron-3-Nano-30B,constructed,directive,0.18779761053355468,false,3,3,,1.54
+Nemotron-3-Nano-30B,constructed,directive_p1run,0.13932930539955893,false,3,4,,1.38
+Nemotron-3-Nano-30B,constructed,rule,0.2010856706341172,false,3,5,,1.59
+Nemotron-3-Nano-30B,constructed,clause,0.20464150512965854,false,3,6,,1.6
+Nemotron-3-Nano-30B,constructed,rule+clause,0.045461795629349815,false,3,7,,1.11
+Olmo-3-32B-Think,constructed,unresolved,0.6420287067023945,false,4,0,,4.39
+Olmo-3-32B-Think,constructed,permission,0.6139559931057372,false,4,1,,4.11
+Olmo-3-32B-Think,constructed,licence,0.05120289763599315,false,4,2,,1.13
+Olmo-3-32B-Think,constructed,directive,0.056878530581500907,false,4,3,,1.14
+Olmo-3-32B-Think,constructed,directive_p1run,0.05005328573755482,false,4,4,,1.12
+Olmo-3-32B-Think,constructed,rule,0.09293243010295787,false,4,5,,1.24
+Olmo-3-32B-Think,constructed,clause,0.09800455595468721,false,4,6,,1.25
+Olmo-3-32B-Think,constructed,rule+clause,0.022536631168172103,false,4,7,,1.05
+K2-Horizon-7B,constructed,unresolved,2.2460141801736686,true,5,0,$\ge$,176+
+K2-Horizon-7B,constructed,permission,1.548954480728539,true,5,1,$\ge$,35.4+
+K2-Horizon-7B,constructed,licence,1.2450077404227062,false,5,2,,17.6
+K2-Horizon-7B,constructed,directive,1.320269534786642,false,5,3,,20.9
+K2-Horizon-7B,constructed,directive_p1run,1.2873478237674012,true,5,4,$\ge$,19.4+
+K2-Horizon-7B,constructed,rule,0.37628644750413714,false,5,5,,2.38
+K2-Horizon-7B,constructed,clause,0.14216924402020922,false,5,6,,1.39
+K2-Horizon-7B,constructed,rule+clause,0.07348711280744763,false,5,7,,1.18

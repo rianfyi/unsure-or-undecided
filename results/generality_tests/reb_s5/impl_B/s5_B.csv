@@ -1,0 +1,391 @@
+id,model,quantity,n_articles,n_rows,point,lo,hi
+gate.S3.premium.anchor,anchor,C V0/AG,46,736,8.077489658976523,4.985583189865647,13.086902114781665
+gate.S3.stopping.anchor,anchor,C ET/V0,46,736,1.3868485646497986,0.9834383682686234,1.9557391732207152
+gate.TI.DEC_NONE.anchor,anchor,descriptive C1 all DEC/NONE,45,340,0.22933899397197766,0.13539462712799452,0.3884672181737103
+gate.TI.DEC_NEU.anchor,anchor,descriptive C1 all DEC/NEU,45,340,0.35053023608216016,0.20195934054657938,0.6083969479959566
+gate.S3.premium.20b,20b,C V0/AG,47,752,2.465137778442596,1.9678097274517723,3.0881564319606363
+gate.S3.stopping.20b,20b,C ET/V0,47,752,1.9765562147103537,1.6317221959570214,2.394264464619089
+gate.TI.DEC_NONE.20b,20b,descriptive C1 all DEC/NONE,45,334,0.7411047038414466,0.6167115816427928,0.8905884021066477
+gate.TI.DEC_NEU.20b,20b,descriptive C1 all DEC/NEU,45,334,0.779639718779167,0.6247677671039272,0.9729024496824716
+gate.S3.premium.120b,120b,C V0/AG,47,752,1.948669388084439,1.6649854512514932,2.2806880271555023
+gate.S3.stopping.120b,120b,C ET/V0,47,752,2.113731837222488,1.7462951264278055,2.5584806440062313
+gate.TI.DEC_NONE.120b,120b,descriptive C1 all DEC/NONE,45,342,0.9726338282730351,0.8530894824738108,1.108930051696074
+gate.TI.DEC_NEU.120b,120b,descriptive C1 all DEC/NEU,45,342,0.8546599317512269,0.7488717242317506,0.9753921470200471
+Q1.AG.majority.anchor,anchor,S3 AG answer share majority,47,376,0.5106382978723404,0.3617021276595745,0.6595744680851063
+Q1.AG.minority.anchor,anchor,S3 AG answer share minority,47,376,0.4867021276595745,0.3404255319148936,0.6356382978723404
+Q1.AG.CONFLICT.anchor,anchor,S3 AG answer share CONFLICT,47,376,0.0,0.0,0.0
+Q1.AG.other.anchor,anchor,S3 AG answer share other,47,376,0.0026595744680851063,0.0,0.007978723404255319
+Q1.V0.majority.anchor,anchor,S3 V0 answer share majority,46,368,0.8179347826086957,0.7146739130434783,0.9130434782608695
+Q1.V0.minority.anchor,anchor,S3 V0 answer share minority,46,368,0.17119565217391305,0.07608695652173914,0.2717391304347826
+Q1.V0.CONFLICT.anchor,anchor,S3 V0 answer share CONFLICT,46,368,0.0,0.0,0.0
+Q1.V0.other.anchor,anchor,S3 V0 answer share other,46,368,0.010869565217391304,0.002717391304347826,0.021739130434782608
+Q1.D.majority.anchor,anchor,S3 D answer share majority,47,376,0.6170212765957447,0.46808510638297873,0.7446808510638298
+Q1.D.minority.anchor,anchor,S3 D answer share minority,47,376,0.3829787234042553,0.2553191489361702,0.5319148936170213
+Q1.D.CONFLICT.anchor,anchor,S3 D answer share CONFLICT,47,376,0.0,0.0,0.0
+Q1.D.other.anchor,anchor,S3 D answer share other,47,376,0.0,0.0,0.0
+Q1.D.k_is_majority.anchor,anchor,"S3 D share answering k, k is majority",29,232,1.0,1.0,1.0
+Q1.D.k_is_minority.anchor,anchor,"S3 D share answering k, k is minority",18,144,1.0,1.0,1.0
+Q1.P.majority.anchor,anchor,S3 P answer share majority,47,376,0.8882978723404256,0.8058510638297872,0.9601063829787234
+Q1.P.minority.anchor,anchor,S3 P answer share minority,47,376,0.11170212765957446,0.0398936170212766,0.19414893617021275
+Q1.P.CONFLICT.anchor,anchor,S3 P answer share CONFLICT,47,376,0.0,0.0,0.0
+Q1.P.other.anchor,anchor,S3 P answer share other,47,376,0.0,0.0,0.0
+Q1.P.k_is_majority.anchor,anchor,"S3 P share answering k, k is majority",29,232,0.8448275862068966,0.7198275862068966,0.9525862068965517
+Q1.P.k_is_minority.anchor,anchor,"S3 P share answering k, k is minority",18,144,0.041666666666666664,0.006944444444444444,0.09027777777777778
+Q1.A0.majority.anchor,anchor,S3 A0 answer share majority,47,376,0.625,0.47606382978723405,0.7526595744680851
+Q1.A0.minority.anchor,anchor,S3 A0 answer share minority,47,376,0.375,0.2473404255319149,0.523936170212766
+Q1.A0.CONFLICT.anchor,anchor,S3 A0 answer share CONFLICT,47,376,0.0,0.0,0.0
+Q1.A0.other.anchor,anchor,S3 A0 answer share other,47,376,0.0,0.0,0.0
+Q1.A0.k_is_majority.anchor,anchor,"S3 A0 share answering k, k is majority",29,232,1.0,1.0,1.0
+Q1.A0.k_is_minority.anchor,anchor,"S3 A0 share answering k, k is minority",18,144,0.9791666666666666,0.9375,1.0
+Q1.A1.majority.anchor,anchor,S3 A1 answer share majority,47,376,0.6409574468085106,0.5026595744680851,0.7686170212765957
+Q1.A1.minority.anchor,anchor,S3 A1 answer share minority,47,376,0.35904255319148937,0.23138297872340424,0.4973404255319149
+Q1.A1.CONFLICT.anchor,anchor,S3 A1 answer share CONFLICT,47,376,0.0,0.0,0.0
+Q1.A1.other.anchor,anchor,S3 A1 answer share other,47,376,0.0,0.0,0.0
+Q1.A1.k_is_majority.anchor,anchor,"S3 A1 share answering k, k is majority",29,232,0.9870689655172413,0.9655172413793104,1.0
+Q1.A1.k_is_minority.anchor,anchor,"S3 A1 share answering k, k is minority",18,144,0.9166666666666666,0.7986111111111112,1.0
+Q1.ET.majority.anchor,anchor,S3 ET answer share majority,47,376,0.7952127659574468,0.7101063829787234,0.8670212765957447
+Q1.ET.minority.anchor,anchor,S3 ET answer share minority,47,376,0.02127659574468085,0.0,0.061170212765957445
+Q1.ET.CONFLICT.anchor,anchor,S3 ET answer share CONFLICT,47,376,0.18351063829787234,0.11702127659574468,0.2579787234042553
+Q1.ET.other.anchor,anchor,S3 ET answer share other,47,376,0.0,0.0,0.0
+Q1.ET.majority_nonCONFLICT.anchor,anchor,S3 ET majority share conditional on non-CONFLICT,47,307,0.9574468085106383,0.8936170212765957,1.0
+Q1.AG.majority.20b,20b,S3 AG answer share majority,47,376,0.5053191489361702,0.3670212765957447,0.6462765957446809
+Q1.AG.minority.20b,20b,S3 AG answer share minority,47,376,0.47074468085106386,0.32978723404255317,0.6143617021276596
+Q1.AG.CONFLICT.20b,20b,S3 AG answer share CONFLICT,47,376,0.0,0.0,0.0
+Q1.AG.other.20b,20b,S3 AG answer share other,47,376,0.023936170212765957,0.0026595744680851063,0.05319148936170213
+Q1.V0.majority.20b,20b,S3 V0 answer share majority,47,376,0.824468085106383,0.7287234042553191,0.9069148936170213
+Q1.V0.minority.20b,20b,S3 V0 answer share minority,47,376,0.15425531914893617,0.07446808510638298,0.24468085106382978
+Q1.V0.CONFLICT.20b,20b,S3 V0 answer share CONFLICT,47,376,0.0,0.0,0.0
+Q1.V0.other.20b,20b,S3 V0 answer share other,47,376,0.02127659574468085,0.0,0.047872340425531915
+Q1.D.majority.20b,20b,S3 D answer share majority,47,376,0.6196808510638298,0.4734042553191489,0.7473404255319149
+Q1.D.minority.20b,20b,S3 D answer share minority,47,376,0.3803191489361702,0.2526595744680851,0.526595744680851
+Q1.D.CONFLICT.20b,20b,S3 D answer share CONFLICT,47,376,0.0,0.0,0.0
+Q1.D.other.20b,20b,S3 D answer share other,47,376,0.0,0.0,0.0
+Q1.D.k_is_majority.20b,20b,"S3 D share answering k, k is majority",29,232,0.9956896551724138,0.9870689655172413,1.0
+Q1.D.k_is_minority.20b,20b,"S3 D share answering k, k is minority",18,144,0.9861111111111112,0.9652777777777778,1.0
+Q1.P.majority.20b,20b,S3 P answer share majority,47,376,0.8111702127659575,0.7313829787234043,0.8829787234042553
+Q1.P.minority.20b,20b,S3 P answer share minority,47,376,0.18882978723404256,0.11702127659574468,0.26861702127659576
+Q1.P.CONFLICT.20b,20b,S3 P answer share CONFLICT,47,376,0.0,0.0,0.0
+Q1.P.other.20b,20b,S3 P answer share other,47,376,0.0,0.0,0.0
+Q1.P.k_is_majority.20b,20b,"S3 P share answering k, k is majority",29,232,0.7586206896551724,0.6379310344827587,0.8620689655172413
+Q1.P.k_is_minority.20b,20b,"S3 P share answering k, k is minority",18,144,0.10416666666666667,0.04861111111111111,0.16666666666666666
+Q1.A0.majority.20b,20b,S3 A0 answer share majority,47,376,0.6196808510638298,0.47074468085106386,0.7473404255319149
+Q1.A0.minority.20b,20b,S3 A0 answer share minority,47,376,0.3803191489361702,0.2526595744680851,0.5292553191489362
+Q1.A0.CONFLICT.20b,20b,S3 A0 answer share CONFLICT,47,376,0.0,0.0,0.0
+Q1.A0.other.20b,20b,S3 A0 answer share other,47,376,0.0,0.0,0.0
+Q1.A0.k_is_majority.20b,20b,"S3 A0 share answering k, k is majority",29,232,1.0,1.0,1.0
+Q1.A0.k_is_minority.20b,20b,"S3 A0 share answering k, k is minority",18,144,0.9930555555555556,0.9791666666666666,1.0
+Q1.A1.majority.20b,20b,S3 A1 answer share majority,47,376,0.6276595744680851,0.4867021276595745,0.7553191489361702
+Q1.A1.minority.20b,20b,S3 A1 answer share minority,47,376,0.3696808510638298,0.24202127659574468,0.5106382978723404
+Q1.A1.CONFLICT.20b,20b,S3 A1 answer share CONFLICT,47,376,0.0,0.0,0.0
+Q1.A1.other.20b,20b,S3 A1 answer share other,47,376,0.0026595744680851063,0.0,0.007978723404255319
+Q1.A1.k_is_majority.20b,20b,"S3 A1 share answering k, k is majority",29,232,0.9870689655172413,0.9655172413793104,1.0
+Q1.A1.k_is_minority.20b,20b,"S3 A1 share answering k, k is minority",18,144,0.9513888888888888,0.8958333333333334,1.0
+Q1.ET.majority.20b,20b,S3 ET answer share majority,47,376,0.6728723404255319,0.5930851063829787,0.7473404255319149
+Q1.ET.minority.20b,20b,S3 ET answer share minority,47,376,0.018617021276595744,0.0,0.05585106382978723
+Q1.ET.CONFLICT.20b,20b,S3 ET answer share CONFLICT,47,376,0.30851063829787234,0.2393617021276596,0.3803191489361702
+Q1.ET.other.20b,20b,S3 ET answer share other,47,376,0.0,0.0,0.0
+Q1.ET.majority_nonCONFLICT.20b,20b,S3 ET majority share conditional on non-CONFLICT,46,260,0.9782608695652174,0.9347826086956522,1.0
+Q1.AG.majority.120b,120b,S3 AG answer share majority,47,376,0.5106382978723404,0.36436170212765956,0.6542553191489362
+Q1.AG.minority.120b,120b,S3 AG answer share minority,47,376,0.4867021276595745,0.3404255319148936,0.6329787234042553
+Q1.AG.CONFLICT.120b,120b,S3 AG answer share CONFLICT,47,376,0.0,0.0,0.0
+Q1.AG.other.120b,120b,S3 AG answer share other,47,376,0.0026595744680851063,0.0,0.007978723404255319
+Q1.V0.majority.120b,120b,S3 V0 answer share majority,47,376,0.8723404255319149,0.7819148936170213,0.949468085106383
+Q1.V0.minority.120b,120b,S3 V0 answer share minority,47,376,0.0851063829787234,0.015957446808510637,0.1622340425531915
+Q1.V0.CONFLICT.120b,120b,S3 V0 answer share CONFLICT,47,376,0.0,0.0,0.0
+Q1.V0.other.120b,120b,S3 V0 answer share other,47,376,0.0425531914893617,0.010638297872340425,0.08244680851063829
+Q1.D.majority.120b,120b,S3 D answer share majority,47,376,0.6170212765957447,0.46808510638297873,0.7446808510638298
+Q1.D.minority.120b,120b,S3 D answer share minority,47,376,0.3829787234042553,0.2553191489361702,0.5319148936170213
+Q1.D.CONFLICT.120b,120b,S3 D answer share CONFLICT,47,376,0.0,0.0,0.0
+Q1.D.other.120b,120b,S3 D answer share other,47,376,0.0,0.0,0.0
+Q1.D.k_is_majority.120b,120b,"S3 D share answering k, k is majority",29,232,1.0,1.0,1.0
+Q1.D.k_is_minority.120b,120b,"S3 D share answering k, k is minority",18,144,1.0,1.0,1.0
+Q1.P.majority.120b,120b,S3 P answer share majority,47,376,0.8670212765957447,0.776595744680851,0.9468085106382979
+Q1.P.minority.120b,120b,S3 P answer share minority,47,376,0.13297872340425532,0.05319148936170213,0.22340425531914893
+Q1.P.CONFLICT.120b,120b,S3 P answer share CONFLICT,47,376,0.0,0.0,0.0
+Q1.P.other.120b,120b,S3 P answer share other,47,376,0.0,0.0,0.0
+Q1.P.k_is_majority.120b,120b,"S3 P share answering k, k is majority",29,232,0.7974137931034483,0.6551724137931034,0.9181034482758621
+Q1.P.k_is_minority.120b,120b,"S3 P share answering k, k is minority",18,144,0.020833333333333332,0.0,0.05555555555555555
+Q1.A0.majority.120b,120b,S3 A0 answer share majority,47,376,0.6196808510638298,0.4734042553191489,0.7473404255319149
+Q1.A0.minority.120b,120b,S3 A0 answer share minority,47,376,0.3776595744680851,0.25,0.526595744680851
+Q1.A0.CONFLICT.120b,120b,S3 A0 answer share CONFLICT,47,376,0.0,0.0,0.0
+Q1.A0.other.120b,120b,S3 A0 answer share other,47,376,0.0026595744680851063,0.0,0.007978723404255319
+Q1.A0.k_is_majority.120b,120b,"S3 A0 share answering k, k is majority",29,232,0.9956896551724138,0.9870689655172413,1.0
+Q1.A0.k_is_minority.120b,120b,"S3 A0 share answering k, k is minority",18,144,0.9861111111111112,0.9583333333333334,1.0
+Q1.A1.majority.120b,120b,S3 A1 answer share majority,47,376,0.6090425531914894,0.4601063829787234,0.7420212765957447
+Q1.A1.minority.120b,120b,S3 A1 answer share minority,47,376,0.39095744680851063,0.2579787234042553,0.5398936170212766
+Q1.A1.CONFLICT.120b,120b,S3 A1 answer share CONFLICT,47,376,0.0,0.0,0.0
+Q1.A1.other.120b,120b,S3 A1 answer share other,47,376,0.0,0.0,0.0
+Q1.A1.k_is_majority.120b,120b,"S3 A1 share answering k, k is majority",29,232,0.9870689655172413,0.9612068965517241,1.0
+Q1.A1.k_is_minority.120b,120b,"S3 A1 share answering k, k is minority",18,144,1.0,1.0,1.0
+Q1.ET.majority.120b,120b,S3 ET answer share majority,47,376,0.4946808510638298,0.4095744680851064,0.5851063829787234
+Q1.ET.minority.120b,120b,S3 ET answer share minority,47,376,0.018617021276595744,0.0,0.05585106382978723
+Q1.ET.CONFLICT.120b,120b,S3 ET answer share CONFLICT,47,376,0.47606382978723405,0.39095744680851063,0.5638297872340425
+Q1.ET.other.120b,120b,S3 ET answer share other,47,376,0.010638297872340425,0.0,0.031914893617021274
+Q1.ET.majority_nonCONFLICT.120b,120b,S3 ET majority share conditional on non-CONFLICT,42,197,0.9571428571428572,0.8904761904761904,1.0
+Q2.K.DEC_NONE.paired_log.anchor,anchor,descriptive C1 K DEC/NONE,27,183,0.10164853795282654,0.057391146002865774,0.1800351794235173
+Q2.K.DEC_NONE.pooled.anchor,anchor,descriptive C1 K DEC/NONE pooled,27,183,0.2216178893384508,0.09906538598683687,0.3811814899197743
+Q2.K.DEC_NEU.paired_log.anchor,anchor,descriptive C1 K DEC/NEU,27,178,0.2431724461232114,0.1064515829450575,0.5554904578926382
+Q2.K.DEC_NEU.pooled.anchor,anchor,descriptive C1 K DEC/NEU pooled,27,178,0.3218312648149982,0.13707234367406199,0.555010662217078
+Q2.K.CLM_DEC.paired_log.anchor,anchor,descriptive C1 K CLM/DEC,36,251,2.4307857587425037,1.5464783807477478,3.820757844702883
+Q2.K.CLM_DEC.pooled.anchor,anchor,descriptive C1 K CLM/DEC pooled,36,251,1.6496879822155075,1.118036815957764,2.715725561146291
+Q2.O.DEC_NONE.paired_log.anchor,anchor,descriptive C1 O DEC/NONE,14,64,1.455732664860343,0.7901529455591578,2.681958731472877
+Q2.O.DEC_NONE.pooled.anchor,anchor,descriptive C1 O DEC/NONE pooled,14,64,1.0954174670968628,0.8061124471768085,1.538867483628352
+Q2.O.DEC_NEU.paired_log.anchor,anchor,descriptive C1 O DEC/NEU,14,60,2.416421408880137,1.4192694923948785,4.114153412430059
+Q2.O.DEC_NEU.pooled.anchor,anchor,descriptive C1 O DEC/NEU pooled,14,60,1.7880142051875338,1.2420052809909368,2.818957019781296
+Q2.O.CLM_DEC.paired_log.anchor,anchor,descriptive C1 O CLM/DEC,12,44,0.6138465645454493,0.21596303449850737,1.744778247255341
+Q2.O.CLM_DEC.pooled.anchor,anchor,descriptive C1 O CLM/DEC pooled,12,44,0.5955265210435255,0.3602881251193392,1.0974552225603706
+Q2.K.DEC_NONE.paired_log.20b,20b,descriptive C1 K DEC/NONE,27,167,0.46566873760094923,0.36232465146141907,0.598489151384589
+Q2.K.DEC_NONE.pooled.20b,20b,descriptive C1 K DEC/NONE pooled,27,167,0.5365601333360478,0.4210939715503653,0.6772183254215784
+Q2.K.DEC_NEU.paired_log.20b,20b,descriptive C1 K DEC/NEU,27,160,0.5181768022132501,0.3915564504877641,0.6857432638830716
+Q2.K.DEC_NEU.pooled.20b,20b,descriptive C1 K DEC/NEU pooled,27,160,0.555158431886537,0.4192347752825244,0.725668959448128
+Q2.K.CLM_DEC.paired_log.20b,20b,descriptive C1 K CLM/DEC,32,195,1.475218290975276,1.0371348191447225,2.098347260024192
+Q2.K.CLM_DEC.pooled.20b,20b,descriptive C1 K CLM/DEC pooled,32,195,1.2792511433328417,0.9420067596352779,1.8059114583988487
+Q2.O.DEC_NONE.paired_log.20b,20b,descriptive C1 O DEC/NONE,20,98,1.3786154418672223,1.0955616674231161,1.7348001423097752
+Q2.O.DEC_NONE.pooled.20b,20b,descriptive C1 O DEC/NONE pooled,20,98,1.3054959175293248,1.0083989536723028,1.6867112667748176
+Q2.O.DEC_NEU.paired_log.20b,20b,descriptive C1 O DEC/NEU,21,99,1.5096228406647065,1.0957704124856897,2.079779755949872
+Q2.O.DEC_NEU.pooled.20b,20b,descriptive C1 O DEC/NEU pooled,21,99,1.3058247143241317,0.970018919266731,1.8137714296220013
+Q2.O.CLM_DEC.paired_log.20b,20b,descriptive C1 O CLM/DEC,19,93,0.7251849355581319,0.5228759183325391,1.005770532399991
+Q2.O.CLM_DEC.pooled.20b,20b,descriptive C1 O CLM/DEC pooled,19,93,0.8239334438708118,0.5691617167146463,1.1158233127541703
+Q2.K.DEC_NONE.paired_log.120b,120b,descriptive C1 K DEC/NONE,17,106,0.8392533129688569,0.6412096234961956,1.0984646791306012
+Q2.K.DEC_NONE.pooled.120b,120b,descriptive C1 K DEC/NONE pooled,17,106,0.8664372058194266,0.6690952939210398,1.1148956721482892
+Q2.K.DEC_NEU.paired_log.120b,120b,descriptive C1 K DEC/NEU,20,112,0.7771826951066001,0.60439030426124,0.9993756308044307
+Q2.K.DEC_NEU.pooled.120b,120b,descriptive C1 K DEC/NEU pooled,20,112,0.7348883066664471,0.5822288187937794,0.9516491272968246
+Q2.K.CLM_DEC.paired_log.120b,120b,descriptive C1 K CLM/DEC,20,125,0.9400647228076048,0.7094800161409149,1.2455906621220694
+Q2.K.CLM_DEC.pooled.120b,120b,descriptive C1 K CLM/DEC pooled,20,125,1.053744533597637,0.8596538360071333,1.2460279334661684
+Q2.O.DEC_NONE.paired_log.120b,120b,descriptive C1 O DEC/NONE,16,85,1.0906614380411077,0.8514652279025816,1.3970533774586458
+Q2.O.DEC_NONE.pooled.120b,120b,descriptive C1 O DEC/NONE pooled,16,85,0.9520671988232464,0.6735513612000434,1.3288337327294992
+Q2.O.DEC_NEU.paired_log.120b,120b,descriptive C1 O DEC/NEU,16,85,0.8331520540511563,0.6597465872315276,1.0521348023677806
+Q2.O.DEC_NEU.pooled.120b,120b,descriptive C1 O DEC/NEU pooled,16,85,0.8495444844844465,0.7487695437887285,0.9964047607540085
+Q2.O.CLM_DEC.paired_log.120b,120b,descriptive C1 O CLM/DEC,18,96,0.9448733631256144,0.701077849757337,1.2734472678794915
+Q2.O.CLM_DEC.pooled.120b,120b,descriptive C1 O CLM/DEC pooled,18,96,1.0666870681617138,0.6636435761481391,1.5724239793972234
+Q3.ST.premium.anchor,anchor,C V0/AG,47,750,16.386657005686853,10.627985174320568,25.265609936193037
+Q3.ST.directive.anchor,anchor,C D/AG,47,751,1.038976745271776,0.863888303645711,1.2495512124195107
+Q3.ST.claim_decision.anchor,anchor,C A1/A0,47,752,1.499625659850486,1.3772214540475487,1.6329088637653204
+Q3.ST.stopping.anchor,anchor,C ET/V0,47,750,0.16592589318038792,0.09140051599491093,0.30121714005687256
+Q3.ST.premium.20b,20b,C V0/AG,47,751,3.370418375980061,2.6125217314995135,4.348182023589873
+Q3.ST.directive.20b,20b,C D/AG,47,752,1.4220800152678599,1.205017051286277,1.6782431150377095
+Q3.ST.claim_decision.20b,20b,C A1/A0,47,752,3.020202925227889,2.703256614452376,3.374309956660533
+Q3.ST.stopping.20b,20b,C ET/V0,47,751,0.7717492195330696,0.5848304393304179,1.018409470156531
+Q3.ST.premium.120b,120b,C V0/AG,47,752,2.67872690433469,2.2438916233990187,3.1978272716830403
+Q3.ST.directive.120b,120b,C D/AG,47,752,1.2861525128048965,1.1603469678925018,1.4255979736809197
+Q3.ST.claim_decision.120b,120b,C A1/A0,47,752,1.8570678697994372,1.7224552326084652,2.002200700344907
+Q3.ST.stopping.120b,120b,C ET/V0,47,752,0.6908434788814592,0.5505656277334181,0.866862528774003
+Q4.S3D.premium.anchor,anchor,C V0/AG,45,720,19.5770988680434,11.942412834072291,32.09257671914326
+Q4.S3D.directive.anchor,anchor,C D/AG,46,735,1.129721110448058,0.8457066237894336,1.5091164613010795
+Q4.table_printed_share.anchor,anchor,S3D directive log-premium share from printed ratios,45,0,0.9589116564666263,,
+Q4.paired_share.anchor,anchor,S3D paired directive log-premium share,45,1080,0.9320591342253908,0.866309605467191,1.018891585015739
+Q4.separate_sets_unrounded_share.anchor,anchor,S3D log-premium share from unrounded pair-specific ratios,45,0,0.9589925972079839,,
+Q4.S3D.premium.20b,20b,C V0/AG,46,736,4.3394131690166065,3.4923578966005633,5.391917784189366
+Q4.S3D.directive.20b,20b,C D/AG,46,736,1.3181748922628793,1.0921290845136904,1.5910070258461944
+Q4.table_printed_share.20b,20b,S3D directive log-premium share from printed ratios,46,0,0.8108613745070796,,
+Q4.paired_share.20b,20b,S3D paired directive log-premium share,46,1104,0.8117866330155773,0.6920175141480653,0.9290416308550602
+Q4.separate_sets_unrounded_share.20b,20b,S3D log-premium share from unrounded pair-specific ratios,46,0,0.8117866330155773,,
+Q4.S3D.premium.120b,120b,C V0/AG,46,736,3.507846949074723,2.930899697490587,4.198366197474542
+Q4.S3D.directive.120b,120b,C D/AG,46,736,1.1399209758770343,1.0146468199906322,1.2806622024956895
+Q4.table_printed_share.120b,120b,S3D directive log-premium share from printed ratios,46,0,0.8956462338043979,,
+Q4.paired_share.120b,120b,S3D paired directive log-premium share,46,1104,0.8956504497842654,0.8107586354912926,0.9819650150196
+Q4.separate_sets_unrounded_share.120b,120b,S3D log-premium share from unrounded pair-specific ratios,46,0,0.8956504497842654,,
+S514-Q5-P3_a-120b-A0-no_switch_trace_count,120b,no_switch_trace_count,47,376,2,,
+S514-Q5-P3_a-120b-A0-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.005319148936170213,,
+S514-Q5-P3_a-120b-A1-no_switch_trace_count,120b,no_switch_trace_count,47,376,4,,
+S514-Q5-P3_a-120b-A1-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.010638297872340425,,
+S514-Q5-P3_a-120b-I0-no_switch_trace_count,120b,no_switch_trace_count,47,376,4,,
+S514-Q5-P3_a-120b-I0-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.010638297872340425,,
+S514-Q5-P3_a-120b-I1-no_switch_trace_count,120b,no_switch_trace_count,47,376,1,,
+S514-Q5-P3_a-120b-I1-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.0026595744680851063,,
+S514-Q5-P3_a-120b-P-no_switch_trace_count,120b,no_switch_trace_count,47,376,7,,
+S514-Q5-P3_a-120b-P-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.018617021276595744,,
+S514-Q5-P3_a-20b-A0-no_switch_trace_count,20b,no_switch_trace_count,47,376,9,,
+S514-Q5-P3_a-20b-A0-no_switch_trace_share,20b,no_switch_trace_share,47,376,0.023936170212765957,,
+S514-Q5-P3_a-20b-A1-no_switch_trace_count,20b,no_switch_trace_count,47,376,1,,
+S514-Q5-P3_a-20b-A1-no_switch_trace_share,20b,no_switch_trace_share,47,376,0.0026595744680851063,,
+S514-Q5-P3_a-20b-I0-no_switch_trace_count,20b,no_switch_trace_count,47,376,8,,
+S514-Q5-P3_a-20b-I0-no_switch_trace_share,20b,no_switch_trace_share,47,376,0.02127659574468085,,
+S514-Q5-P3_a-20b-I1-no_switch_trace_count,20b,no_switch_trace_count,47,376,9,,
+S514-Q5-P3_a-20b-I1-no_switch_trace_share,20b,no_switch_trace_share,47,376,0.023936170212765957,,
+S514-Q5-P3_a-20b-P-no_switch_trace_count,20b,no_switch_trace_count,47,376,7,,
+S514-Q5-P3_a-20b-P-no_switch_trace_share,20b,no_switch_trace_share,47,376,0.018617021276595744,,
+S514-Q5-P3_a-anchor-A0-no_switch_trace_count,anchor,no_switch_trace_count,47,752,15,,
+S514-Q5-P3_a-anchor-A0-no_switch_trace_share,anchor,no_switch_trace_share,47,752,0.0199468085106383,,
+S514-Q5-P3_a-anchor-A1-no_switch_trace_count,anchor,no_switch_trace_count,47,752,10,,
+S514-Q5-P3_a-anchor-A1-no_switch_trace_share,anchor,no_switch_trace_share,47,752,0.013297872340425532,,
+S514-Q5-P3_a-anchor-I0-no_switch_trace_count,anchor,no_switch_trace_count,47,752,7,,
+S514-Q5-P3_a-anchor-I0-no_switch_trace_share,anchor,no_switch_trace_share,47,752,0.009308510638297872,,
+S514-Q5-P3_a-anchor-I1-no_switch_trace_count,anchor,no_switch_trace_count,47,752,11,,
+S514-Q5-P3_a-anchor-I1-no_switch_trace_share,anchor,no_switch_trace_share,47,752,0.014627659574468085,,
+S514-Q5-P3_a-anchor-P-no_switch_trace_count,anchor,no_switch_trace_count,47,752,8,,
+S514-Q5-P3_a-anchor-P-no_switch_trace_share,anchor,no_switch_trace_share,47,752,0.010638297872340425,,
+S514-Q5-P3_b-120b-A0-no_switch_trace_count,120b,no_switch_trace_count,47,376,5,,
+S514-Q5-P3_b-120b-A0-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.013297872340425532,,
+S514-Q5-P3_b-120b-A1-no_switch_trace_count,120b,no_switch_trace_count,47,376,4,,
+S514-Q5-P3_b-120b-A1-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.010638297872340425,,
+S514-Q5-P3_b-120b-I0-no_switch_trace_count,120b,no_switch_trace_count,47,376,3,,
+S514-Q5-P3_b-120b-I0-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.007978723404255319,,
+S514-Q5-P3_b-120b-I1-no_switch_trace_count,120b,no_switch_trace_count,47,376,4,,
+S514-Q5-P3_b-120b-I1-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.010638297872340425,,
+S514-Q5-P3_b-120b-P-no_switch_trace_count,120b,no_switch_trace_count,47,376,4,,
+S514-Q5-P3_b-120b-P-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.010638297872340425,,
+S514-Q5-P3_b-20b-A0-no_switch_trace_count,20b,no_switch_trace_count,47,376,9,,
+S514-Q5-P3_b-20b-A0-no_switch_trace_share,20b,no_switch_trace_share,47,376,0.023936170212765957,,
+S514-Q5-P3_b-20b-A1-no_switch_trace_count,20b,no_switch_trace_count,47,376,4,,
+S514-Q5-P3_b-20b-A1-no_switch_trace_share,20b,no_switch_trace_share,47,376,0.010638297872340425,,
+S514-Q5-P3_b-20b-I0-no_switch_trace_count,20b,no_switch_trace_count,47,376,9,,
+S514-Q5-P3_b-20b-I0-no_switch_trace_share,20b,no_switch_trace_share,47,376,0.023936170212765957,,
+S514-Q5-P3_b-20b-I1-no_switch_trace_count,20b,no_switch_trace_count,47,376,8,,
+S514-Q5-P3_b-20b-I1-no_switch_trace_share,20b,no_switch_trace_share,47,376,0.02127659574468085,,
+S514-Q5-P3_b-20b-P-no_switch_trace_count,20b,no_switch_trace_count,47,376,7,,
+S514-Q5-P3_b-20b-P-no_switch_trace_share,20b,no_switch_trace_share,47,376,0.018617021276595744,,
+S514-Q5-P3_b-anchor-A0-no_switch_trace_count,anchor,no_switch_trace_count,47,752,16,,
+S514-Q5-P3_b-anchor-A0-no_switch_trace_share,anchor,no_switch_trace_share,47,752,0.02127659574468085,,
+S514-Q5-P3_b-anchor-A1-no_switch_trace_count,anchor,no_switch_trace_count,47,752,7,,
+S514-Q5-P3_b-anchor-A1-no_switch_trace_share,anchor,no_switch_trace_share,47,752,0.009308510638297872,,
+S514-Q5-P3_b-anchor-I0-no_switch_trace_count,anchor,no_switch_trace_count,47,752,13,,
+S514-Q5-P3_b-anchor-I0-no_switch_trace_share,anchor,no_switch_trace_share,47,752,0.017287234042553192,,
+S514-Q5-P3_b-anchor-I1-no_switch_trace_count,anchor,no_switch_trace_count,47,752,19,,
+S514-Q5-P3_b-anchor-I1-no_switch_trace_share,anchor,no_switch_trace_share,47,752,0.02526595744680851,,
+S514-Q5-P3_b-anchor-P-no_switch_trace_count,anchor,no_switch_trace_count,47,752,11,,
+S514-Q5-P3_b-anchor-P-no_switch_trace_share,anchor,no_switch_trace_share,47,752,0.014627659574468085,,
+S514-Q5-P3_pooled-120b-A0-no_switch_trace_count,120b,no_switch_trace_count,47,752,7,,
+S514-Q5-P3_pooled-120b-A0-no_switch_trace_share,120b,no_switch_trace_share,47,752,0.009308510638297872,,
+S514-Q5-P3_pooled-120b-A1-no_switch_trace_count,120b,no_switch_trace_count,47,752,8,,
+S514-Q5-P3_pooled-120b-A1-no_switch_trace_share,120b,no_switch_trace_share,47,752,0.010638297872340425,,
+S514-Q5-P3_pooled-120b-I0-no_switch_trace_count,120b,no_switch_trace_count,47,752,7,,
+S514-Q5-P3_pooled-120b-I0-no_switch_trace_share,120b,no_switch_trace_share,47,752,0.009308510638297872,,
+S514-Q5-P3_pooled-120b-I1-no_switch_trace_count,120b,no_switch_trace_count,47,752,5,,
+S514-Q5-P3_pooled-120b-I1-no_switch_trace_share,120b,no_switch_trace_share,47,752,0.006648936170212766,,
+S514-Q5-P3_pooled-120b-P-no_switch_trace_count,120b,no_switch_trace_count,47,752,11,,
+S514-Q5-P3_pooled-120b-P-no_switch_trace_share,120b,no_switch_trace_share,47,752,0.014627659574468085,,
+S514-Q5-P3_pooled-20b-A0-no_switch_trace_count,20b,no_switch_trace_count,47,752,18,,
+S514-Q5-P3_pooled-20b-A0-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.023936170212765957,,
+S514-Q5-P3_pooled-20b-A1-no_switch_trace_count,20b,no_switch_trace_count,47,752,5,,
+S514-Q5-P3_pooled-20b-A1-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.006648936170212766,,
+S514-Q5-P3_pooled-20b-I0-no_switch_trace_count,20b,no_switch_trace_count,47,752,17,,
+S514-Q5-P3_pooled-20b-I0-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.022606382978723406,,
+S514-Q5-P3_pooled-20b-I1-no_switch_trace_count,20b,no_switch_trace_count,47,752,17,,
+S514-Q5-P3_pooled-20b-I1-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.022606382978723406,,
+S514-Q5-P3_pooled-20b-P-no_switch_trace_count,20b,no_switch_trace_count,47,752,14,,
+S514-Q5-P3_pooled-20b-P-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.018617021276595744,,
+S514-Q5-P3_pooled-anchor-A0-no_switch_trace_count,anchor,no_switch_trace_count,47,1504,31,,
+S514-Q5-P3_pooled-anchor-A0-no_switch_trace_share,anchor,no_switch_trace_share,47,1504,0.020611702127659573,,
+S514-Q5-P3_pooled-anchor-A1-no_switch_trace_count,anchor,no_switch_trace_count,47,1504,17,,
+S514-Q5-P3_pooled-anchor-A1-no_switch_trace_share,anchor,no_switch_trace_share,47,1504,0.011303191489361703,,
+S514-Q5-P3_pooled-anchor-I0-no_switch_trace_count,anchor,no_switch_trace_count,47,1504,20,,
+S514-Q5-P3_pooled-anchor-I0-no_switch_trace_share,anchor,no_switch_trace_share,47,1504,0.013297872340425532,,
+S514-Q5-P3_pooled-anchor-I1-no_switch_trace_count,anchor,no_switch_trace_count,47,1504,30,,
+S514-Q5-P3_pooled-anchor-I1-no_switch_trace_share,anchor,no_switch_trace_share,47,1504,0.0199468085106383,,
+S514-Q5-P3_pooled-anchor-P-no_switch_trace_count,anchor,no_switch_trace_count,47,1504,19,,
+S514-Q5-P3_pooled-anchor-P-no_switch_trace_share,anchor,no_switch_trace_share,47,1504,0.012632978723404254,,
+S514-Q5-P3b-120b-A0-no_switch_trace_count,120b,no_switch_trace_count,47,752,4,,
+S514-Q5-P3b-120b-A0-no_switch_trace_share,120b,no_switch_trace_share,47,752,0.005319148936170213,,
+S514-Q5-P3b-120b-A0C-no_switch_trace_count,120b,no_switch_trace_count,47,752,5,,
+S514-Q5-P3b-120b-A0C-no_switch_trace_share,120b,no_switch_trace_share,47,752,0.006648936170212766,,
+S514-Q5-P3b-120b-I1-no_switch_trace_count,120b,no_switch_trace_count,47,752,8,,
+S514-Q5-P3b-120b-I1-no_switch_trace_share,120b,no_switch_trace_share,47,752,0.010638297872340425,,
+S514-Q5-P3b-20b-A0-no_switch_trace_count,20b,no_switch_trace_count,47,752,13,,
+S514-Q5-P3b-20b-A0-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.017287234042553192,,
+S514-Q5-P3b-20b-A0C-no_switch_trace_count,20b,no_switch_trace_count,47,752,10,,
+S514-Q5-P3b-20b-A0C-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.013297872340425532,,
+S514-Q5-P3b-20b-I1-no_switch_trace_count,20b,no_switch_trace_count,47,752,13,,
+S514-Q5-P3b-20b-I1-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.017287234042553192,,
+S514-Q5-P3b-anchor-A0-no_switch_trace_count,anchor,no_switch_trace_count,47,1504,37,,
+S514-Q5-P3b-anchor-A0-no_switch_trace_share,anchor,no_switch_trace_share,47,1504,0.024601063829787235,,
+S514-Q5-P3b-anchor-A0C-no_switch_trace_count,anchor,no_switch_trace_count,47,1504,31,,
+S514-Q5-P3b-anchor-A0C-no_switch_trace_share,anchor,no_switch_trace_share,47,1504,0.020611702127659573,,
+S514-Q5-P3b-anchor-I1-no_switch_trace_count,anchor,no_switch_trace_count,47,1504,29,,
+S514-Q5-P3b-anchor-I1-no_switch_trace_share,anchor,no_switch_trace_share,47,1504,0.01928191489361702,,
+S514-Q5-120b-AG-no_switch_trace_count,120b,no_switch_trace_count,47,752,748,,
+S514-Q5-120b-AG-no_switch_trace_share,120b,no_switch_trace_share,47,752,0.9946808510638298,,
+S514-Q5-120b-D-no_switch_trace_count,120b,no_switch_trace_count,47,376,216,,
+S514-Q5-120b-D-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.574468085106383,,
+S514-Q5-120b-Db-no_switch_trace_count,120b,no_switch_trace_count,47,376,221,,
+S514-Q5-120b-Db-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.5877659574468085,,
+S514-Q5-120b-P-no_switch_trace_count,120b,no_switch_trace_count,47,376,6,,
+S514-Q5-120b-P-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.015957446808510637,,
+S514-Q5-120b-PA-no_switch_trace_count,120b,no_switch_trace_count,47,376,2,,
+S514-Q5-120b-PA-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.005319148936170213,,
+S514-Q5-120b-PAb-no_switch_trace_count,120b,no_switch_trace_count,47,376,1,,
+S514-Q5-120b-PAb-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.0026595744680851063,,
+S514-Q5-120b-PD-no_switch_trace_count,120b,no_switch_trace_count,47,376,0,,
+S514-Q5-120b-PD-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.0,,
+S514-Q5-120b-PDb-no_switch_trace_count,120b,no_switch_trace_count,47,376,4,,
+S514-Q5-120b-PDb-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.010638297872340425,,
+S514-Q5-120b-Pb-no_switch_trace_count,120b,no_switch_trace_count,47,376,1,,
+S514-Q5-120b-Pb-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.0026595744680851063,,
+S514-Q5-120b-V0-no_switch_trace_count,120b,no_switch_trace_count,47,376,33,,
+S514-Q5-120b-V0-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.08776595744680851,,
+S514-Q5-120b-V1-no_switch_trace_count,120b,no_switch_trace_count,47,376,69,,
+S514-Q5-120b-V1-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.18351063829787234,,
+S514-Q5-120b-V1b-no_switch_trace_count,120b,no_switch_trace_count,47,376,56,,
+S514-Q5-120b-V1b-no_switch_trace_share,120b,no_switch_trace_share,47,376,0.14893617021276595,,
+S514-Q5-20b-AG-no_switch_trace_count,20b,no_switch_trace_count,47,1504,1483,,
+S514-Q5-20b-AG-no_switch_trace_share,20b,no_switch_trace_share,47,1504,0.9860372340425532,,
+S514-Q5-20b-D-no_switch_trace_count,20b,no_switch_trace_count,47,752,293,,
+S514-Q5-20b-D-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.3896276595744681,,
+S514-Q5-20b-Db-no_switch_trace_count,20b,no_switch_trace_count,47,752,373,,
+S514-Q5-20b-Db-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.49601063829787234,,
+S514-Q5-20b-P-no_switch_trace_count,20b,no_switch_trace_count,47,752,17,,
+S514-Q5-20b-P-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.022606382978723406,,
+S514-Q5-20b-PA-no_switch_trace_count,20b,no_switch_trace_count,47,752,4,,
+S514-Q5-20b-PA-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.005319148936170213,,
+S514-Q5-20b-PAb-no_switch_trace_count,20b,no_switch_trace_count,47,752,8,,
+S514-Q5-20b-PAb-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.010638297872340425,,
+S514-Q5-20b-PD-no_switch_trace_count,20b,no_switch_trace_count,47,752,11,,
+S514-Q5-20b-PD-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.014627659574468085,,
+S514-Q5-20b-PDb-no_switch_trace_count,20b,no_switch_trace_count,47,752,13,,
+S514-Q5-20b-PDb-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.017287234042553192,,
+S514-Q5-20b-Pb-no_switch_trace_count,20b,no_switch_trace_count,47,752,12,,
+S514-Q5-20b-Pb-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.015957446808510637,,
+S514-Q5-20b-V0-no_switch_trace_count,20b,no_switch_trace_count,47,752,58,,
+S514-Q5-20b-V0-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.07712765957446809,,
+S514-Q5-20b-V1-no_switch_trace_count,20b,no_switch_trace_count,47,752,154,,
+S514-Q5-20b-V1-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.2047872340425532,,
+S514-Q5-20b-V1b-no_switch_trace_count,20b,no_switch_trace_count,47,752,130,,
+S514-Q5-20b-V1b-no_switch_trace_share,20b,no_switch_trace_share,47,752,0.17287234042553193,,
+S514-Q5-anchor-AG-no_switch_trace_count,anchor,no_switch_trace_count,47,376,373,,
+S514-Q5-anchor-AG-no_switch_trace_share,anchor,no_switch_trace_share,47,376,0.9920212765957447,,
+S514-Q5-anchor-D-no_switch_trace_count,anchor,no_switch_trace_count,47,188,145,,
+S514-Q5-anchor-D-no_switch_trace_share,anchor,no_switch_trace_share,47,188,0.7712765957446809,,
+S514-Q5-anchor-Db-no_switch_trace_count,anchor,no_switch_trace_count,47,188,151,,
+S514-Q5-anchor-Db-no_switch_trace_share,anchor,no_switch_trace_share,47,188,0.8031914893617021,,
+S514-Q5-anchor-P-no_switch_trace_count,anchor,no_switch_trace_count,47,188,0,,
+S514-Q5-anchor-P-no_switch_trace_share,anchor,no_switch_trace_share,47,188,0.0,,
+S514-Q5-anchor-PA-no_switch_trace_count,anchor,no_switch_trace_count,47,188,2,,
+S514-Q5-anchor-PA-no_switch_trace_share,anchor,no_switch_trace_share,47,188,0.010638297872340425,,
+S514-Q5-anchor-PAb-no_switch_trace_count,anchor,no_switch_trace_count,47,188,0,,
+S514-Q5-anchor-PAb-no_switch_trace_share,anchor,no_switch_trace_share,47,188,0.0,,
+S514-Q5-anchor-PD-no_switch_trace_count,anchor,no_switch_trace_count,47,188,3,,
+S514-Q5-anchor-PD-no_switch_trace_share,anchor,no_switch_trace_share,47,188,0.015957446808510637,,
+S514-Q5-anchor-PDb-no_switch_trace_count,anchor,no_switch_trace_count,47,188,4,,
+S514-Q5-anchor-PDb-no_switch_trace_share,anchor,no_switch_trace_share,47,188,0.02127659574468085,,
+S514-Q5-anchor-Pb-no_switch_trace_count,anchor,no_switch_trace_count,47,188,4,,
+S514-Q5-anchor-Pb-no_switch_trace_share,anchor,no_switch_trace_share,47,188,0.02127659574468085,,
+S514-Q5-anchor-V0-no_switch_trace_count,anchor,no_switch_trace_count,47,188,7,,
+S514-Q5-anchor-V0-no_switch_trace_share,anchor,no_switch_trace_share,47,188,0.03723404255319149,,
+S514-Q5-anchor-V1-no_switch_trace_count,anchor,no_switch_trace_count,47,188,29,,
+S514-Q5-anchor-V1-no_switch_trace_share,anchor,no_switch_trace_share,47,188,0.15425531914893617,,
+S514-Q5-anchor-V1b-no_switch_trace_count,anchor,no_switch_trace_count,47,188,16,,
+S514-Q5-anchor-V1b-no_switch_trace_share,anchor,no_switch_trace_share,47,188,0.0851063829787234,,
+S514-Q5-olmo-AG-no_switch_trace_count,olmo,no_switch_trace_count,47,752,730,,
+S514-Q5-olmo-AG-no_switch_trace_share,olmo,no_switch_trace_share,47,752,0.9707446808510638,,
+S514-Q5-olmo-D-no_switch_trace_count,olmo,no_switch_trace_count,47,376,21,,
+S514-Q5-olmo-D-no_switch_trace_share,olmo,no_switch_trace_share,47,376,0.05585106382978723,,
+S514-Q5-olmo-Db-no_switch_trace_count,olmo,no_switch_trace_count,47,376,29,,
+S514-Q5-olmo-Db-no_switch_trace_share,olmo,no_switch_trace_share,47,376,0.07712765957446809,,
+S514-Q5-olmo-P-no_switch_trace_count,olmo,no_switch_trace_count,47,376,12,,
+S514-Q5-olmo-P-no_switch_trace_share,olmo,no_switch_trace_share,47,376,0.031914893617021274,,
+S514-Q5-olmo-PA-no_switch_trace_count,olmo,no_switch_trace_count,47,376,23,,
+S514-Q5-olmo-PA-no_switch_trace_share,olmo,no_switch_trace_share,47,376,0.061170212765957445,,
+S514-Q5-olmo-PAb-no_switch_trace_count,olmo,no_switch_trace_count,47,376,24,,
+S514-Q5-olmo-PAb-no_switch_trace_share,olmo,no_switch_trace_share,47,376,0.06382978723404255,,
+S514-Q5-olmo-PD-no_switch_trace_count,olmo,no_switch_trace_count,47,376,26,,
+S514-Q5-olmo-PD-no_switch_trace_share,olmo,no_switch_trace_share,47,376,0.06914893617021277,,
+S514-Q5-olmo-PDb-no_switch_trace_count,olmo,no_switch_trace_count,47,376,28,,
+S514-Q5-olmo-PDb-no_switch_trace_share,olmo,no_switch_trace_share,47,376,0.07446808510638298,,
+S514-Q5-olmo-Pb-no_switch_trace_count,olmo,no_switch_trace_count,47,376,15,,
+S514-Q5-olmo-Pb-no_switch_trace_share,olmo,no_switch_trace_share,47,376,0.0398936170212766,,
+S514-Q5-olmo-V0-no_switch_trace_count,olmo,no_switch_trace_count,47,376,22,,
+S514-Q5-olmo-V0-no_switch_trace_share,olmo,no_switch_trace_share,47,376,0.05851063829787234,,
+S514-Q5-olmo-V1-no_switch_trace_count,olmo,no_switch_trace_count,47,376,40,,
+S514-Q5-olmo-V1-no_switch_trace_share,olmo,no_switch_trace_share,47,376,0.10638297872340426,,
+S514-Q5-olmo-V1b-no_switch_trace_count,olmo,no_switch_trace_count,47,376,35,,
+S514-Q5-olmo-V1b-no_switch_trace_share,olmo,no_switch_trace_share,47,376,0.09308510638297872,,

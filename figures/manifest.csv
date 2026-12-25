@@ -1,0 +1,9 @@
+file,leaf/field,filter,transform
+analysis/v17/arms.csv,"model,corpus,instruction,theta,ci95_lo,ci95_hi,multiplier,lower_bound_flag,n_units","plot multiplier; exp(ci95_lo/hi)","log-x ladder (fig_ladder)"
+analysis/mech/w417_summary.json,"reads.arbc.<model>.<orig_A|rsn_A|ans_A>.leaves[theta.C0V0.multiplier,ci95_lo,ci95_hi]","ARBC completion/reasoning/answer","exp log intervals (fig_reasoning_split)"
+analysis/arbq/test/desc_qwen.json + desc_gptoss20b_hf2.json + desc_olmo7t.json,"N.<arm>.cost_ratio_vs_U.{point,lo95,hi95}; E.<arm>.world_failure.{point,lo95,hi95}","arms U,ET-1,ET-2,DA-1,LC","accuracy=1-failure, reverse interval (fig_stoprule)"
+P2 reconciled keys_A_<M>.json + keys_B_<M>.json + keys_A_panel.json + keys_B_panel.json,"Q.N.prim.C.d.CRQ1-DA1.{theta,lb,ub}; CRQ2-DA2; P1-PDQ1; N.all.prim.C.d.<contrast>.{mean,lb,ub}","N5-Q=CR-Q/DA (fix: not P1-PDQ1); N6-Q=P1/PD-Q-1; N6-W,N8-W,N9-W per spec","signed log-cost Delta (fig_p2_forest_slot)"
+row files per W415 inventory,"reasoning_tokens,think_closed,key + frozen task join","ARBC/ARBN/P1/ARB-Q complete derivations only","survival share>=t, stop at cap (fig_teaser_survival, fig_survival_grid)"
+analysis/v17/arms.csv,"model,corpus,instruction,multiplier,lower_bound_flag","constructed+Wikipedia panels","log10(multiplier) blue ramp (fig_heat_model_instr)"
+reconciled W220 JSONs,"two.art[<title>].V0.LRa per model file map","23 articles x 6 models, missing stays missing","diverging scale (fig_heat_article)"
+analysis/mech/w417_summary.json,"reads.arbc/arbn verdict leaves + A/B reconcile meta","PRIMARY + one/two verdicts","glyph grid (fig_verdict_grid)"

@@ -1,0 +1,50 @@
+[
+  {
+    "model": "claude-haiku-5-5",
+    "setting": "S3D",
+    "n": 147,
+    "min": 154,
+    "median": 312,
+    "max": 656
+  },
+  {
+    "model": "claude-haiku-5-5",
+    "setting": "ST",
+    "n": 161,
+    "min": 161,
+    "median": 283,
+    "max": 477
+  },
+  {
+    "model": "claude-opus-5-5",
+    "setting": "S3D",
+    "n": 147,
+    "min": 154,
+    "median": 312,
+    "max": 656
+  },
+  {
+    "model": "claude-opus-5-5",
+    "setting": "ST",
+    "n": 161,
+    "min": 161,
+    "median": 283,
+    "max": 477
+  },
+  {
+    "model": "claude-sonnet-5-5",
+    "setting": "S3D",
+    "n": 147,
+    "min": 154,
+    "median": 312,
+    "max": 656
+  },
+  {
+    "model": "claude-sonnet-5-5",
+    "setting": "ST",
+    "n": 161,
+    "min": 161,
+    "median": 283,
+    "max": 477
+  }
+]

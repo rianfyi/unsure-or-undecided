@@ -1,0 +1,26 @@
+[
+  {
+    "model": "claude-sonnet-5-5",
+    "setting": "N10",
+    "n": 141,
+    "min": 980,
+    "median": 1350,
+    "max": 1918
+  },
+  {
+    "model": "claude-sonnet-5-5",
+    "setting": "N20",
+    "n": 141,
+    "min": 1759,
+    "median": 2470,
+    "max": 3050
+  },
+  {
+    "model": "claude-sonnet-5-5",
+    "setting": "N40",
+    "n": 141,
+    "min": 3897,
+    "median": 4586,
+    "max": 5459
+  }
+]

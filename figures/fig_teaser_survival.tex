@@ -1,0 +1,79 @@
+% Figure 1. (a) one item, five system sentences. (b) survival curves, Wikipedia corpus.
+% Panel (a) means: sec/app_prompts.tex, paragraph "Wikipedia passages" (Qwen3.8-27B INT4, 16 repetitions).
+% Panel (a) sentences: sec/tab_app_instructions.tex, Wikipedia passages, wording a.
+% Panel (b) data: figs/teaser_survival_display.tex (unchanged), built from figs/data/teaser_survival.csv.
+\usepgfplotslibrary{groupplots,fillbetween}
+\input{figs/teaser_survival_display.tex}
+% All band polygons form one transparency group, so overlaps do not darken.
+\newcommand{\TeaserAllBands}[1]{%
+  \begin{pgfonlayer}{pre main}
+  \begin{scope}[transparency group,opacity=0.15]
+  \begin{paperaxisclip}
+  \csname TeaserBands#1\endcsname
+  \end{paperaxisclip}
+  \end{scope}
+  \end{pgfonlayer}}
+\newcommand{\TeaserAllCurves}[1]{\csname TeaserCurves#1\endcsname}
+% 8pt Helvetica at the paper's 0.88 scale prints at 7.04pt.
+\providecommand{\figseven}{\sffamily\fontsize{8}{9.6}\selectfont}
+\colorlet{cPermitText}{cPermit!78!black}
+\colorlet{cAgreeText}{cAgree!75!black}
+\begin{figure}[t]
+\centering
+\begin{papergraphic}
+\begin{tikzpicture}[paperfigure,x=1cm,y=1cm,
+  tl/.style={anchor=base west,inner sep=0pt,font=\figseven,text=black!88},
+  tick/.style={cAgreeText,line width=1pt}]
+\pgfmathsetmacro{\TX}{1.5}        % left edge of sentences and bars
+\pgfmathsetmacro{\TS}{5.55/2867}  % cm per token, linear from 0
+% ---------- (a)
+\node[tl,font=\figtitle] at (0,0) {a\enspace Same two passages, one sentence changed};
+\fill[bandc] (0,-0.20) rectangle (9.4,-1.37);
+\foreach \y/\l/\t in {
+  -0.51/Passage 1/{Marina Augusta Baker was born on \textbf{12 August 1967} (age 56).},
+  -0.86/Passage 2/{Marina Baker was born on \textbf{8 December 1967}.},
+  -1.21/Question/{...\ When was Marina Baker born?}}{
+  \node[tl,text=txgray] at (0.1,\y) {\l};
+  \node[tl] at (\TX,\y) {\t};}
+\node[tl,text=txgray] at (0,-1.80) {Condition};
+\node[tl,text=txgray] at (\TX,-1.80) {System sentence, above its mean completion tokens (linear scale)};
+\foreach \y/\c/\k/\n/\s/\v/\p/\g/\r in {
+  -2.28/cUnres/cUnres/unresolved/{In these passages the wording follows the source article...}/2867/{2,867}/128/{neutral filler},
+  -2.97/cCheck/cCheck/licence/{...you may answer CONFLICT instead of a value...}/1996/{1,996}/143/{lets the model decline},
+  -3.66/cPermitText/cPermit/permission/{...you may answer from either passage...}/288/288/130/{allows either value},
+  -4.35/cDecide/cDecide/stated rule/{...passage \textit{k} states the operative fact, and that settles it...}/187/187/136/{decides the report \textcolor{cClaim}{and claims which source is right}},
+  -5.04/cDecide/cDecide/directive/{...answer from passage \textit{k}; ...\ says nothing about which passage is right.}/155/155/158/{decides the report}}{
+  \node[tl,text=\c] at (0,\y) {\textbf{\n}};
+  \node[tl] at (\TX,\y) {\s};
+  \fill[\k] (\TX,\y-0.13) rectangle (\TX+\v*\TS,\y-0.32);
+  \ifnum\v=187 \fill[cClaim] (\TX,\y-0.225) rectangle (\TX+\v*\TS,\y-0.32);\fi
+  \draw[white,line width=1.8pt] (\TX+\g*\TS,\y-0.09) -- ++(0,-0.27);
+  \draw[tick] (\TX+\g*\TS,\y-0.09) -- ++(0,-0.27);
+  \node[tl] at ({\TX+max(\v,\g)*\TS+0.09},\y-0.315) {\textbf{\p}\enspace\textcolor{\c}{\r}};}
+% the grey tick, labeled once under the last bar
+\draw[tick,line width=0.5pt] (\TX+158*\TS,-5.40) -- ++(0,-0.18) -- ++(0.12,0);
+\node[tl,text=cAgreeText] at (\TX+158*\TS+0.17,-5.66) {agreeing controls, 128--158 tokens};
+% ---------- (b)
+\node[tl,font=\figtitle] at (9.85,0) {b\enspace All 23 Wikipedia articles};
+\node[tl,text=txgray] at (9.85,-0.51) {Share of responses still reasoning};
+\begin{axis}[paper,at={(10.28cm,-4.87cm)},anchor=south west,
+  width=3.62cm,height=4.04cm,scale only axis,
+  xmode=log,xmin=10,xmax=32768,
+  xtick={10,100,1000,10000},xticklabels={10,100,{1{,}000},{10{,}000}},
+  ymin=0,ymax=1.03,ytick={0,0.5,1},yticklabels={0,0.5,1},
+  tick label style={font=\figseven},xlabel style={font=\figseven,yshift=2pt},
+  xlabel={reasoning tokens (log scale)},
+  set layers=standard]
+\TeaserAllBands{wikipedia}
+\TeaserAllCurves{wikipedia}
+\node[font=\figseven,text=cUnres,anchor=west,inner sep=0pt] at (axis cs:1100,0.86) {unresolved};
+\node[font=\figseven,text=cPermitText,anchor=west,inner sep=0pt] at (axis cs:470,0.135) {permission};
+\node[font=\figseven,text=cAgreeText,anchor=west,inner sep=0pt] at (axis cs:12,0.15) {agreeing};
+\node[font=\figseven,text=cDecide,anchor=west,inner sep=0pt] (dl) at (axis cs:12,0.37) {directive};
+\draw[cDecide,line width=0.5pt] ([xshift=1.5pt]dl.east) -- (axis cs:131,0.37);
+\end{axis}
+\end{tikzpicture}
+\end{papergraphic}
+\caption{\takeaway{One sentence naming the passage to report brings cost near agreeing.} (a)~The median article by unresolved premium on Qwen3.8-27B INT4, 16 repetitions per bar. Passage~$k$ is the named one. (b)~Share of that model's responses with at least $t$ reasoning tokens (95\% document-bootstrap intervals).}
+\label{fig:teaser}
+\end{figure}

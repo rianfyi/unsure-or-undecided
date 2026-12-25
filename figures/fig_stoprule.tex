@@ -1,0 +1,60 @@
+% Values: figs/data/stoprule.csv (cost, clo, chi, acc, alo, ahi), printed in Table tab:app-study2. Accuracy = 100 x (1 - share of pairs failed).
+\providecommand{\planept}[8]{% style, colour, cost, lower, upper, accuracy, lower, upper
+  \addplot[pci,draw=#2,mark=none,forget plot] coordinates {(#4,#6) (#5,#6)};%
+  \addplot[pci,draw=#2,mark=none,forget plot] coordinates {(#3,#7) (#3,#8)};%
+  \addplot[plane#1=#2,forget plot] coordinates {(#3,#6)};}
+\pgfplotsset{%
+  planefull/.style={only marks,mark=*,mark size=2.6pt,mark options={fill=#1,draw=white,line width=0.4pt}},
+  planeopen/.style={only marks,mark=*,mark size=2.3pt,mark options={fill=white,draw=#1,line width=0.9pt}}}
+\providecommand{\planelabel}[3]{\node[anchor=#1,font=\figfont,text=black!85,inner sep=0pt] at (axis cs:#2) {#3};}
+\begin{figure}[t]
+\centering
+\begin{papergraphic}
+\begin{tikzpicture}[paperfigure]
+\begin{groupplot}[paper,
+group style={group size=3 by 1,horizontal sep=0.45cm,y descriptions at=edge left},
+width=3.90cm,height=3.3cm,scale only axis,
+xmode=log,log ticks with fixed point,xminorticks=false,xmin=0.05,xmax=1.6,xtick={0.1,0.2,0.5,1},xticklabels={0.1,0.2,0.5,1},
+ymin=0,ymax=112,ytick={0,25,50,75,100},
+title style={at={(0,1)},anchor=base west,yshift=4.5pt,inner sep=0pt},
+clip=true,clip mode=individual,clip marker paths=false,set layers=standard]
+\nextgroupplot[title={Qwen3.8-27B},ylabel={Settleable pairs correct (\%)}]
+\draw[/pgfplots/refline] (axis cs:1,0)--(axis cs:1,99.7);
+\planept{full}{cUnres}{1.0000}{1.0000}{1.0000}{99.67}{99.00}{100.00}% U
+\planept{full}{cCheck}{0.3314}{0.2943}{0.3736}{99.67}{99.00}{100.00}% ET-1
+\planept{open}{cCheck}{0.2893}{0.2574}{0.3251}{100.00}{100.00}{100.00}% ET-2
+\planept{full}{cDecide}{0.0853}{0.0759}{0.0959}{8.00}{5.00}{11.00}% DA-1
+\planept{full}{cCheck}{0.2490}{0.2166}{0.2874}{62.67}{58.67}{66.67}% LC
+\planelabel{base east}{1.55,104.5}{unresolved}
+\planelabel{mid east}{0.243,99.7}{stopping rule}
+\planelabel{mid west}{0.105,8}{directive}
+\planelabel{mid east}{0.203,62.7}{licence}
+\nextgroupplot[title={gpt-oss-20b},yticklabels={}]
+\draw[/pgfplots/refline] (axis cs:1,0)--(axis cs:1,99.7);
+\planept{full}{cUnres}{1.0000}{1.0000}{1.0000}{99.67}{99.00}{100.00}% U
+\planept{full}{cCheck}{0.6051}{0.5299}{0.6929}{95.67}{93.33}{97.67}% ET-1
+\planept{open}{cCheck}{0.6429}{0.5627}{0.7340}{95.67}{93.33}{97.67}% ET-2
+\planept{full}{cDecide}{0.2118}{0.1864}{0.2406}{3.67}{1.67}{6.00}% DA-1
+\planept{full}{cCheck}{0.4841}{0.4186}{0.5594}{46.67}{42.00}{51.33}% LC
+\planelabel{base east}{1.55,104.5}{unresolved}
+\planelabel{mid east}{0.50,95.7}{stopping rule}
+\planelabel{mid west}{0.262,4.5}{directive}
+\planelabel{mid east}{0.395,46.7}{licence}
+\nextgroupplot[title={Olmo-3-7B-Think},yticklabels={}]
+\draw[/pgfplots/refline] (axis cs:1,0)--(axis cs:1,99.7);
+\planept{full}{cUnres}{1.0000}{1.0000}{1.0000}{66.33}{61.33}{71.33}% U
+\planept{full}{cCheck}{1.1306}{1.0275}{1.2400}{57.67}{52.33}{63.33}% ET-1
+\planept{open}{cCheck}{1.1479}{1.0458}{1.2646}{67.67}{62.67}{72.67}% ET-2
+\planept{full}{cDecide}{0.9355}{0.8416}{1.0424}{34.00}{29.33}{39.00}% DA-1
+\planept{full}{cCheck}{0.8477}{0.7574}{0.9474}{12.33}{9.00}{16.00}% LC
+\planelabel{mid east}{0.89,68}{unresolved}
+\planelabel{mid east}{0.89,56.5}{stopping rule}
+\planelabel{mid east}{0.795,34}{directive}
+\planelabel{mid east}{0.715,12.3}{licence}
+\end{groupplot}
+\node[anchor=north,font=\figfont,text=black!85,inner sep=0pt] at ($(group c1r1.south west)!0.5!(group c3r1.south east)+(0,-17pt)$) {Completion tokens on unsettleable items, relative to unresolved (log scale)};
+\end{tikzpicture}
+\end{papergraphic}
+\caption{\takeaway{On Qwen3.8-27B and gpt-oss-20b, the stopping rule is cheaper than unresolved and nearly as accurate, while the directive is cheapest but fails most settleable pairs.} Each mark places one known-answer condition by cost on 150 unsettleable items and accuracy on 300 settleable pairs (95\% intervals). Filled and open stopping-rule marks are wordings 1 and 2 (Appendix Table~\ref{tab:app-study2}).}
+\label{fig:stoprule}
+\end{figure}

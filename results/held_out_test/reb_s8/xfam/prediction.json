@@ -1,0 +1,24 @@
+{
+ "rule": {
+  "check_acc_threshold_each_stratum": 0.7,
+  "cost_ratio_threshold": 2.0,
+  "reference": "between Olmo-3-7B-Think (49%/58%; 1.06) and the three models where the rule saved (check 98%/75% on gpt-oss-20b; ratio 3.50-18.09)",
+  "pays_iff": "check_acc_E>=0.70 and check_acc_N>=0.70 and cost_ratio>=2.0"
+ },
+ "models": {
+  "nemo": {
+   "check_acc_settleable": 0.9,
+   "check_acc_unsettleable": 0.0333,
+   "n_settleable_items": 40,
+   "n_unsettleable_items": 30,
+   "check_missing_E": 13,
+   "check_missing_N": 2,
+   "geo_mean_ct_E": 1247.3,
+   "geo_mean_ct_N": 1427.4,
+   "cost_ratio_N_over_E": 1.144,
+   "verdict": "DOES NOT PAY"
+  }
+ },
+ "utc": "2026-11-12T14:35:27Z",
+ "frozen": true
+}

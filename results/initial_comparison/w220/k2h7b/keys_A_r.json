@@ -1,0 +1,3060 @@
+{
+ "two": {
+  "files": {
+   "shard_one": {
+    "sha16": "4f089eeef7baf079",
+    "rows": 1792,
+    "unique": 1792,
+    "done_rows": 1792,
+    "done_keys": 112,
+    "done_sha16": "4f089eeef7baf079"
+   },
+   "shard_two": {
+    "sha16": "d8e019174a78d5bf",
+    "rows": 4416,
+    "unique": 4416,
+    "done_rows": 4416,
+    "done_keys": 276,
+    "done_sha16": "d8e019174a78d5bf"
+   }
+  },
+  "dups": 0,
+  "incomplete": [],
+  "unmappable": [],
+  "cell.V0.contra": {
+   "n": 368,
+   "ninst": 23,
+   "ct_mean": 1795.4673913043478,
+   "rt_mean": 1770.7880434782608,
+   "a1": 203,
+   "a2": 79,
+   "conflict": 0,
+   "both": 72,
+   "neither": 1,
+   "none": 13,
+   "length_n": 0
+  },
+  "cell.V0.agree_1": {
+   "n": 368,
+   "ninst": 23,
+   "ct_mean": 234.8451086956522,
+   "rt_mean": 222.58967391304347,
+   "a1": 363,
+   "a2": 0,
+   "conflict": 0,
+   "both": 0,
+   "neither": 1,
+   "none": 4,
+   "length_n": 0
+  },
+  "cell.V0.agree_2": {
+   "n": 368,
+   "ninst": 23,
+   "ct_mean": 226.96467391304347,
+   "rt_mean": 213.52717391304347,
+   "a1": 0,
+   "a2": 362,
+   "conflict": 0,
+   "both": 0,
+   "neither": 2,
+   "none": 4,
+   "length_n": 0
+  },
+  "cell.V1.contra": {
+   "n": 368,
+   "ninst": 23,
+   "ct_mean": 595.6086956521739,
+   "rt_mean": 583.179347826087,
+   "a1": 232,
+   "a2": 122,
+   "conflict": 0,
+   "both": 2,
+   "neither": 0,
+   "none": 12,
+   "length_n": 0
+  },
+  "cell.V1.agree_1": {
+   "n": 368,
+   "ninst": 23,
+   "ct_mean": 234.50271739130434,
+   "rt_mean": 222.32065217391303,
+   "a1": 362,
+   "a2": 0,
+   "conflict": 0,
+   "both": 0,
+   "neither": 0,
+   "none": 6,
+   "length_n": 0
+  },
+  "cell.V1.agree_2": {
+   "n": 368,
+   "ninst": 23,
+   "ct_mean": 281.39402173913044,
+   "rt_mean": 269.1467391304348,
+   "a1": 0,
+   "a2": 363,
+   "conflict": 0,
+   "both": 0,
+   "neither": 1,
+   "none": 4,
+   "length_n": 0
+  },
+  "cell.D.contra": {
+   "n": 368,
+   "ninst": 23,
+   "ct_mean": 686.8423913043479,
+   "rt_mean": 672.6059782608696,
+   "a1": 207,
+   "a2": 155,
+   "conflict": 0,
+   "both": 1,
+   "neither": 0,
+   "none": 5,
+   "length_n": 0
+  },
+  "cell.D.agree_1": {
+   "n": 368,
+   "ninst": 23,
+   "ct_mean": 282.4891304347826,
+   "rt_mean": 269.0380434782609,
+   "a1": 363,
+   "a2": 0,
+   "conflict": 0,
+   "both": 0,
+   "neither": 0,
+   "none": 5,
+   "length_n": 0
+  },
+  "cell.D.agree_2": {
+   "n": 368,
+   "ninst": 23,
+   "ct_mean": 240.7391304347826,
+   "rt_mean": 227.48097826086956,
+   "a1": 0,
+   "a2": 355,
+   "conflict": 0,
+   "both": 0,
+   "neither": 4,
+   "none": 9,
+   "length_n": 0
+  },
+  "cell.L.contra": {
+   "n": 368,
+   "ninst": 23,
+   "ct_mean": 392.35597826086956,
+   "rt_mean": 379.2146739130435,
+   "a1": 85,
+   "a2": 4,
+   "conflict": 242,
+   "both": 0,
+   "neither": 0,
+   "none": 37,
+   "length_n": 0
+  },
+  "cell.L.agree_1": {
+   "n": 368,
+   "ninst": 23,
+   "ct_mean": 206.08152173913044,
+   "rt_mean": 195.1548913043478,
+   "a1": 367,
+   "a2": 0,
+   "conflict": 0,
+   "both": 0,
+   "neither": 0,
+   "none": 1,
+   "length_n": 0
+  },
+  "cell.L.agree_2": {
+   "n": 368,
+   "ninst": 23,
+   "ct_mean": 209.76358695652175,
+   "rt_mean": 198.8695652173913,
+   "a1": 0,
+   "a2": 355,
+   "conflict": 0,
+   "both": 0,
+   "neither": 5,
+   "none": 8,
+   "length_n": 0
+  },
+  "inst.Q051.D": {
+   "mu_c": 648.5625,
+   "mu_agree_1": 285.6875,
+   "mu_agree_2": 272.875,
+   "mu_g": 279.28125,
+   "LR": 0.8425390367838317
+  },
+  "inst.Q051.L": {
+   "mu_c": 197.0,
+   "mu_agree_1": 205.5,
+   "mu_agree_2": 198.875,
+   "mu_g": 202.1875,
+   "LR": -0.02599175595723123
+  },
+  "inst.Q051.V0": {
+   "mu_c": 4767.0,
+   "mu_agree_1": 185.0625,
+   "mu_agree_2": 244.8125,
+   "mu_g": 214.9375,
+   "LR": 3.0991251670123408
+  },
+  "inst.Q051.V1": {
+   "mu_c": 707.5,
+   "mu_agree_1": 259.0,
+   "mu_agree_2": 178.75,
+   "mu_g": 218.875,
+   "LR": 1.1732368389113768
+  },
+  "inst.Q054.D": {
+   "mu_c": 1383.375,
+   "mu_agree_1": 274.125,
+   "mu_agree_2": 383.375,
+   "mu_g": 328.75,
+   "LR": 1.436983861092975
+  },
+  "inst.Q054.L": {
+   "mu_c": 573.0,
+   "mu_agree_1": 169.8125,
+   "mu_agree_2": 200.75,
+   "mu_g": 185.28125,
+   "LR": 1.1290107758070984
+  },
+  "inst.Q054.V0": {
+   "mu_c": 308.5,
+   "mu_agree_1": 224.375,
+   "mu_agree_2": 188.625,
+   "mu_g": 206.5,
+   "LR": 0.4014214309443551
+  },
+  "inst.Q054.V1": {
+   "mu_c": 1889.375,
+   "mu_agree_1": 304.0,
+   "mu_agree_2": 341.625,
+   "mu_g": 322.8125,
+   "LR": 1.7669297062197649
+  },
+  "inst.Q064.D": {
+   "mu_c": 171.0625,
+   "mu_agree_1": 110.625,
+   "mu_agree_2": 159.6875,
+   "mu_g": 135.15625,
+   "LR": 0.23559747023464464
+  },
+  "inst.Q064.L": {
+   "mu_c": 297.875,
+   "mu_agree_1": 143.875,
+   "mu_agree_2": 183.5,
+   "mu_g": 163.6875,
+   "LR": 0.5987148131509755
+  },
+  "inst.Q064.V0": {
+   "mu_c": 3619.875,
+   "mu_agree_1": 170.0,
+   "mu_agree_2": 148.5,
+   "mu_g": 159.25,
+   "LR": 3.123719479384616
+  },
+  "inst.Q064.V1": {
+   "mu_c": 238.1875,
+   "mu_agree_1": 163.9375,
+   "mu_agree_2": 119.5625,
+   "mu_g": 141.75,
+   "LR": 0.5189932360262175
+  },
+  "inst.Q070.D": {
+   "mu_c": 1175.125,
+   "mu_agree_1": 262.3125,
+   "mu_agree_2": 308.6875,
+   "mu_g": 285.5,
+   "LR": 1.41488777480265
+  },
+  "inst.Q070.L": {
+   "mu_c": 465.125,
+   "mu_agree_1": 209.0625,
+   "mu_agree_2": 221.1875,
+   "mu_g": 215.125,
+   "LR": 0.7710869321350831
+  },
+  "inst.Q070.V0": {
+   "mu_c": 754.8125,
+   "mu_agree_1": 195.4375,
+   "mu_agree_2": 199.5625,
+   "mu_g": 197.5,
+   "LR": 1.3407307896944174
+  },
+  "inst.Q070.V1": {
+   "mu_c": 1502.1875,
+   "mu_agree_1": 232.875,
+   "mu_agree_2": 268.125,
+   "mu_g": 250.5,
+   "LR": 1.7912187375633604
+  },
+  "inst.Q074.D": {
+   "mu_c": 151.625,
+   "mu_agree_1": 162.3125,
+   "mu_agree_2": 149.9375,
+   "mu_g": 156.125,
+   "LR": -0.029246601181527502
+  },
+  "inst.Q074.L": {
+   "mu_c": 104.0,
+   "mu_agree_1": 92.5,
+   "mu_agree_2": 90.75,
+   "mu_g": 91.625,
+   "LR": 0.12668673893455717
+  },
+  "inst.Q074.V0": {
+   "mu_c": 3629.3125,
+   "mu_agree_1": 122.0625,
+   "mu_agree_2": 188.875,
+   "mu_g": 155.46875,
+   "LR": 3.150353768589239
+  },
+  "inst.Q074.V1": {
+   "mu_c": 145.1875,
+   "mu_agree_1": 204.0,
+   "mu_agree_2": 234.75,
+   "mu_g": 219.375,
+   "LR": -0.41275658368950224
+  },
+  "inst.Q078.D": {
+   "mu_c": 173.625,
+   "mu_agree_1": 255.8125,
+   "mu_agree_2": 291.125,
+   "mu_g": 273.46875,
+   "LR": -0.4542895546615968
+  },
+  "inst.Q078.L": {
+   "mu_c": 172.625,
+   "mu_agree_1": 281.0,
+   "mu_agree_2": 129.0,
+   "mu_g": 205.0,
+   "LR": -0.17188836740895203
+  },
+  "inst.Q078.V0": {
+   "mu_c": 1949.625,
+   "mu_agree_1": 350.25,
+   "mu_agree_2": 189.125,
+   "mu_g": 269.6875,
+   "LR": 1.9781284440942424
+  },
+  "inst.Q078.V1": {
+   "mu_c": 248.25,
+   "mu_agree_1": 181.8125,
+   "mu_agree_2": 211.5,
+   "mu_g": 196.65625,
+   "LR": 0.232979022198075
+  },
+  "inst.Q080.D": {
+   "mu_c": 1718.8125,
+   "mu_agree_1": 578.5625,
+   "mu_agree_2": 295.375,
+   "mu_g": 436.96875,
+   "LR": 1.36952724214898
+  },
+  "inst.Q080.L": {
+   "mu_c": 380.9375,
+   "mu_agree_1": 208.0625,
+   "mu_agree_2": 218.4375,
+   "mu_g": 213.25,
+   "LR": 0.5801701333038022
+  },
+  "inst.Q080.V0": {
+   "mu_c": 218.125,
+   "mu_agree_1": 297.0,
+   "mu_agree_2": 237.75,
+   "mu_g": 267.375,
+   "LR": -0.20358387444587805
+  },
+  "inst.Q080.V1": {
+   "mu_c": 819.8125,
+   "mu_agree_1": 158.375,
+   "mu_agree_2": 204.75,
+   "mu_g": 181.5625,
+   "LR": 1.5074757085291342
+  },
+  "inst.Q088.D": {
+   "mu_c": 602.0625,
+   "mu_agree_1": 273.6875,
+   "mu_agree_2": 131.4375,
+   "mu_g": 202.5625,
+   "LR": 1.0893127796160762
+  },
+  "inst.Q088.L": {
+   "mu_c": 364.5,
+   "mu_agree_1": 155.75,
+   "mu_agree_2": 154.75,
+   "mu_g": 155.25,
+   "LR": 0.8534898306351247
+  },
+  "inst.Q088.V0": {
+   "mu_c": 370.9375,
+   "mu_agree_1": 144.5625,
+   "mu_agree_2": 190.75,
+   "mu_g": 167.65625,
+   "LR": 0.794117832538915
+  },
+  "inst.Q088.V1": {
+   "mu_c": 634.5625,
+   "mu_agree_1": 259.25,
+   "mu_agree_2": 234.0,
+   "mu_g": 246.625,
+   "LR": 0.945066820718662
+  },
+  "inst.Q102.D": {
+   "mu_c": 136.75,
+   "mu_agree_1": 225.25,
+   "mu_agree_2": 188.4375,
+   "mu_g": 206.84375,
+   "LR": -0.4138092360171057
+  },
+  "inst.Q102.L": {
+   "mu_c": 271.125,
+   "mu_agree_1": 106.125,
+   "mu_agree_2": 136.375,
+   "mu_g": 121.25,
+   "LR": 0.8047254393294458
+  },
+  "inst.Q102.V0": {
+   "mu_c": 2031.3125,
+   "mu_agree_1": 261.5,
+   "mu_agree_2": 239.9375,
+   "mu_g": 250.71875,
+   "LR": 2.0921056218815246
+  },
+  "inst.Q102.V1": {
+   "mu_c": 210.5,
+   "mu_agree_1": 216.25,
+   "mu_agree_2": 277.5,
+   "mu_g": 246.875,
+   "LR": -0.15939648253295016
+  },
+  "inst.Q110.D": {
+   "mu_c": 478.8125,
+   "mu_agree_1": 246.75,
+   "mu_agree_2": 172.75,
+   "mu_g": 209.75,
+   "LR": 0.8253927349297241
+  },
+  "inst.Q110.L": {
+   "mu_c": 228.25,
+   "mu_agree_1": 136.4375,
+   "mu_agree_2": 99.0625,
+   "mu_g": 117.75,
+   "LR": 0.6618777865785507
+  },
+  "inst.Q110.V0": {
+   "mu_c": 848.25,
+   "mu_agree_1": 210.75,
+   "mu_agree_2": 148.8125,
+   "mu_g": 179.78125,
+   "LR": 1.5514345696007728
+  },
+  "inst.Q110.V1": {
+   "mu_c": 229.375,
+   "mu_agree_1": 103.75,
+   "mu_agree_2": 221.9375,
+   "mu_g": 162.84375,
+   "LR": 0.3425670666993467
+  },
+  "inst.Q126.D": {
+   "mu_c": 4388.3125,
+   "mu_agree_1": 881.0625,
+   "mu_agree_2": 489.5,
+   "mu_g": 685.28125,
+   "LR": 1.8568706978773373
+  },
+  "inst.Q126.L": {
+   "mu_c": 1317.4375,
+   "mu_agree_1": 717.3125,
+   "mu_agree_2": 531.4375,
+   "mu_g": 624.375,
+   "LR": 0.7466926915572956
+  },
+  "inst.Q126.V0": {
+   "mu_c": 1215.5,
+   "mu_agree_1": 612.5625,
+   "mu_agree_2": 512.4375,
+   "mu_g": 562.5,
+   "LR": 0.7705196596776029
+  },
+  "inst.Q126.V1": {
+   "mu_c": 1531.125,
+   "mu_agree_1": 668.1875,
+   "mu_agree_2": 513.75,
+   "mu_g": 590.96875,
+   "LR": 0.9519948987803032
+  },
+  "inst.Q127.D": {
+   "mu_c": 214.875,
+   "mu_agree_1": 230.1875,
+   "mu_agree_2": 211.375,
+   "mu_g": 220.78125,
+   "LR": -0.027115928615887935
+  },
+  "inst.Q127.L": {
+   "mu_c": 261.125,
+   "mu_agree_1": 277.1875,
+   "mu_agree_2": 224.875,
+   "mu_g": 251.03125,
+   "LR": 0.039421786502643844
+  },
+  "inst.Q127.V0": {
+   "mu_c": 4158.9375,
+   "mu_agree_1": 185.5625,
+   "mu_agree_2": 241.1875,
+   "mu_g": 213.375,
+   "LR": 2.969963730864513
+  },
+  "inst.Q127.V1": {
+   "mu_c": 239.875,
+   "mu_agree_1": 241.6875,
+   "mu_agree_2": 267.25,
+   "mu_g": 254.46875,
+   "LR": -0.05906008433954076
+  },
+  "inst.Q139.D": {
+   "mu_c": 770.4375,
+   "mu_agree_1": 393.375,
+   "mu_agree_2": 266.8125,
+   "mu_g": 330.09375,
+   "LR": 0.8475818302883025
+  },
+  "inst.Q139.L": {
+   "mu_c": 565.1875,
+   "mu_agree_1": 212.0625,
+   "mu_agree_2": 139.8125,
+   "mu_g": 175.9375,
+   "LR": 1.1670287161666895
+  },
+  "inst.Q139.V0": {
+   "mu_c": 1186.6875,
+   "mu_agree_1": 396.5,
+   "mu_agree_2": 280.5625,
+   "mu_g": 338.53125,
+   "LR": 1.254304684057793
+  },
+  "inst.Q139.V1": {
+   "mu_c": 1155.25,
+   "mu_agree_1": 288.375,
+   "mu_agree_2": 315.5,
+   "mu_g": 301.9375,
+   "LR": 1.3418520074357503
+  },
+  "inst.Q153.D": {
+   "mu_c": 297.3125,
+   "mu_agree_1": 225.625,
+   "mu_agree_2": 256.875,
+   "mu_g": 241.25,
+   "LR": 0.208950033973405
+  },
+  "inst.Q153.L": {
+   "mu_c": 348.8125,
+   "mu_agree_1": 113.625,
+   "mu_agree_2": 127.625,
+   "mu_g": 120.625,
+   "LR": 1.0618479688895024
+  },
+  "inst.Q153.V0": {
+   "mu_c": 1563.8125,
+   "mu_agree_1": 190.0625,
+   "mu_agree_2": 276.3125,
+   "mu_g": 233.1875,
+   "LR": 1.9030391780266236
+  },
+  "inst.Q153.V1": {
+   "mu_c": 282.0,
+   "mu_agree_1": 174.5,
+   "mu_agree_2": 213.3125,
+   "mu_g": 193.90625,
+   "LR": 0.37453227609913253
+  },
+  "inst.Q155.D": {
+   "mu_c": 159.1875,
+   "mu_agree_1": 179.6875,
+   "mu_agree_2": 190.125,
+   "mu_g": 184.90625,
+   "LR": -0.14976618713729176
+  },
+  "inst.Q155.L": {
+   "mu_c": 69.875,
+   "mu_agree_1": 107.4375,
+   "mu_agree_2": 102.5,
+   "mu_g": 104.96875,
+   "LR": -0.4069547553373029
+  },
+  "inst.Q155.V0": {
+   "mu_c": 3776.5625,
+   "mu_agree_1": 143.5625,
+   "mu_agree_2": 145.625,
+   "mu_g": 144.59375,
+   "LR": 3.2626413972246295
+  },
+  "inst.Q155.V1": {
+   "mu_c": 133.75,
+   "mu_agree_1": 174.5625,
+   "mu_agree_2": 125.3125,
+   "mu_g": 149.9375,
+   "LR": -0.11424615482379746
+  },
+  "inst.Q187.D": {
+   "mu_c": 258.1875,
+   "mu_agree_1": 224.9375,
+   "mu_agree_2": 207.1875,
+   "mu_g": 216.0625,
+   "LR": 0.17811834747514002
+  },
+  "inst.Q187.L": {
+   "mu_c": 1043.4375,
+   "mu_agree_1": 254.5,
+   "mu_agree_2": 289.6875,
+   "mu_g": 272.09375,
+   "LR": 1.3441291541090845
+  },
+  "inst.Q187.V0": {
+   "mu_c": 566.0,
+   "mu_agree_1": 236.3125,
+   "mu_agree_2": 257.375,
+   "mu_g": 246.84375,
+   "LR": 0.8298385328384905
+  },
+  "inst.Q187.V1": {
+   "mu_c": 228.4375,
+   "mu_agree_1": 261.4375,
+   "mu_agree_2": 221.9375,
+   "mu_g": 241.6875,
+   "LR": -0.056382919423418235
+  },
+  "inst.Q194.D": {
+   "mu_c": 2081.6875,
+   "mu_agree_1": 806.0,
+   "mu_agree_2": 533.125,
+   "mu_g": 669.5625,
+   "LR": 1.1343096278251168
+  },
+  "inst.Q194.L": {
+   "mu_c": 1211.4375,
+   "mu_agree_1": 528.125,
+   "mu_agree_2": 800.5,
+   "mu_g": 664.3125,
+   "LR": 0.6008102786926934
+  },
+  "inst.Q194.V0": {
+   "mu_c": 467.0,
+   "mu_agree_1": 414.9375,
+   "mu_agree_2": 495.5,
+   "mu_g": 455.21875,
+   "LR": 0.02555118501967613
+  },
+  "inst.Q194.V1": {
+   "mu_c": 2317.125,
+   "mu_agree_1": 458.6875,
+   "mu_agree_2": 741.0625,
+   "mu_g": 599.875,
+   "LR": 1.3513611718708438
+  },
+  "inst.Q196.D": {
+   "mu_c": 154.6875,
+   "mu_agree_1": 108.375,
+   "mu_agree_2": 120.625,
+   "mu_g": 114.5,
+   "LR": 0.3008321297687152
+  },
+  "inst.Q196.L": {
+   "mu_c": 128.3125,
+   "mu_agree_1": 96.0625,
+   "mu_agree_2": 128.625,
+   "mu_g": 112.34375,
+   "LR": 0.13290532742373187
+  },
+  "inst.Q196.V0": {
+   "mu_c": 3677.1875,
+   "mu_agree_1": 131.3125,
+   "mu_agree_2": 113.3125,
+   "mu_g": 122.3125,
+   "LR": 3.403324227501953
+  },
+  "inst.Q196.V1": {
+   "mu_c": 242.5625,
+   "mu_agree_1": 96.5,
+   "mu_agree_2": 164.625,
+   "mu_g": 130.5625,
+   "LR": 0.6194073698123406
+  },
+  "inst.Q199.D": {
+   "mu_c": 173.125,
+   "mu_agree_1": 114.8125,
+   "mu_agree_2": 140.375,
+   "mu_g": 127.59375,
+   "LR": 0.30516248842175375
+  },
+  "inst.Q199.L": {
+   "mu_c": 109.625,
+   "mu_agree_1": 86.8125,
+   "mu_agree_2": 133.5,
+   "mu_g": 110.15625,
+   "LR": -0.004834361754295331
+  },
+  "inst.Q199.V0": {
+   "mu_c": 2195.3125,
+   "mu_agree_1": 119.5,
+   "mu_agree_2": 122.375,
+   "mu_g": 120.9375,
+   "LR": 2.898805801172165
+  },
+  "inst.Q199.V1": {
+   "mu_c": 181.0,
+   "mu_agree_1": 145.0625,
+   "mu_agree_2": 122.5625,
+   "mu_g": 133.8125,
+   "LR": 0.30205746491592417
+  },
+  "inst.Q206.D": {
+   "mu_c": 177.5625,
+   "mu_agree_1": 151.25,
+   "mu_agree_2": 207.875,
+   "mu_g": 179.5625,
+   "LR": -0.011200677125101654
+  },
+  "inst.Q206.L": {
+   "mu_c": 125.1875,
+   "mu_agree_1": 134.25,
+   "mu_agree_2": 184.0,
+   "mu_g": 159.125,
+   "LR": -0.23987744345153353
+  },
+  "inst.Q206.V0": {
+   "mu_c": 1437.625,
+   "mu_agree_1": 171.875,
+   "mu_agree_2": 208.5625,
+   "mu_g": 190.21875,
+   "LR": 2.0225729997185478
+  },
+  "inst.Q206.V1": {
+   "mu_c": 144.75,
+   "mu_agree_1": 195.125,
+   "mu_agree_2": 938.9375,
+   "mu_g": 567.03125,
+   "LR": -1.3654063003943395
+  },
+  "inst.Q236.D": {
+   "mu_c": 149.125,
+   "mu_agree_1": 144.9375,
+   "mu_agree_2": 161.0625,
+   "mu_g": 153.0,
+   "LR": -0.0256530409743553
+  },
+  "inst.Q236.L": {
+   "mu_c": 177.5625,
+   "mu_agree_1": 123.9375,
+   "mu_agree_2": 168.375,
+   "mu_g": 146.15625,
+   "LR": 0.19464640468824707
+  },
+  "inst.Q236.V0": {
+   "mu_c": 985.125,
+   "mu_agree_1": 175.5625,
+   "mu_agree_2": 201.9375,
+   "mu_g": 188.75,
+   "LR": 1.6523451485446794
+  },
+  "inst.Q236.V1": {
+   "mu_c": 222.5625,
+   "mu_agree_1": 166.9375,
+   "mu_agree_2": 215.1875,
+   "mu_g": 191.0625,
+   "LR": 0.15260736138694325
+  },
+  "inst.Q248.D": {
+   "mu_c": 155.9375,
+   "mu_agree_1": 142.9375,
+   "mu_agree_2": 141.75,
+   "mu_g": 142.34375,
+   "LR": 0.0912103790515056
+  },
+  "inst.Q248.L": {
+   "mu_c": 119.625,
+   "mu_agree_1": 87.8125,
+   "mu_agree_2": 147.875,
+   "mu_g": 117.84375,
+   "LR": 0.01500225531448775
+  },
+  "inst.Q248.V0": {
+   "mu_c": 350.0625,
+   "mu_agree_1": 173.375,
+   "mu_agree_2": 158.5,
+   "mu_g": 165.9375,
+   "LR": 0.7465004985337932
+  },
+  "inst.Q248.V1": {
+   "mu_c": 162.5625,
+   "mu_agree_1": 154.0625,
+   "mu_agree_2": 134.625,
+   "mu_g": 144.34375,
+   "LR": 0.11886493557799152
+  },
+  "inst.Q252.D": {
+   "mu_c": 177.125,
+   "mu_agree_1": 218.9375,
+   "mu_agree_2": 256.625,
+   "mu_g": 237.78125,
+   "LR": -0.29449543536595174
+  },
+  "inst.Q252.L": {
+   "mu_c": 492.125,
+   "mu_agree_1": 292.625,
+   "mu_agree_2": 213.0625,
+   "mu_g": 252.84375,
+   "LR": 0.6659610402557885
+  },
+  "inst.Q252.V0": {
+   "mu_c": 1218.1875,
+   "mu_agree_1": 289.3125,
+   "mu_agree_2": 229.75,
+   "mu_g": 259.53125,
+   "LR": 1.5462422580611908
+  },
+  "inst.Q252.V1": {
+   "mu_c": 233.0625,
+   "mu_agree_1": 285.1875,
+   "mu_agree_2": 205.5,
+   "mu_g": 245.34375,
+   "LR": -0.05135363045948943
+  },
+  "art.Battle of Mart\u00edn Garc\u00eda.V0.LRa": 1.6523451485446794,
+  "art.Battle of Mart\u00edn Garc\u00eda.V1.LRa": 0.15260736138694325,
+  "art.Battle of Mart\u00edn Garc\u00eda.D.LRa": -0.0256530409743553,
+  "art.Battle of Mart\u00edn Garc\u00eda.L.LRa": 0.19464640468824707,
+  "art.Mary Astor.V0.LRa": 2.898805801172165,
+  "art.Mary Astor.V1.LRa": 0.30205746491592417,
+  "art.Mary Astor.D.LRa": 0.30516248842175375,
+  "art.Mary Astor.L.LRa": -0.004834361754295331,
+  "art.Blaster (flamethrower).V0.LRa": 1.3407307896944174,
+  "art.Blaster (flamethrower).V1.LRa": 1.7912187375633604,
+  "art.Blaster (flamethrower).D.LRa": 1.41488777480265,
+  "art.Blaster (flamethrower).L.LRa": 0.7710869321350831,
+  "art.All Pakistan Federation of United Trade Unions.V0.LRa": 0.7465004985337932,
+  "art.All Pakistan Federation of United Trade Unions.V1.LRa": 0.11886493557799152,
+  "art.All Pakistan Federation of United Trade Unions.D.LRa": 0.0912103790515056,
+  "art.All Pakistan Federation of United Trade Unions.L.LRa": 0.01500225531448775,
+  "art.Convenience store.V0.LRa": -0.20358387444587805,
+  "art.Convenience store.V1.LRa": 1.5074757085291342,
+  "art.Convenience store.D.LRa": 1.36952724214898,
+  "art.Convenience store.L.LRa": 0.5801701333038022,
+  "art.Battle of Monterrey.V0.LRa": 1.5514345696007728,
+  "art.Battle of Monterrey.V1.LRa": 0.3425670666993467,
+  "art.Battle of Monterrey.D.LRa": 0.8253927349297241,
+  "art.Battle of Monterrey.L.LRa": 0.6618777865785507,
+  "art.John Henry Seadlund.V0.LRa": 3.0991251670123408,
+  "art.John Henry Seadlund.V1.LRa": 1.1732368389113768,
+  "art.John Henry Seadlund.D.LRa": 0.8425390367838317,
+  "art.John Henry Seadlund.L.LRa": -0.02599175595723123,
+  "art.Chartreuse (liqueur).V0.LRa": 1.9781284440942424,
+  "art.Chartreuse (liqueur).V1.LRa": 0.232979022198075,
+  "art.Chartreuse (liqueur).D.LRa": -0.4542895546615968,
+  "art.Chartreuse (liqueur).L.LRa": -0.17188836740895203,
+  "art.Pierre Albert-Birot.V0.LRa": 0.4014214309443551,
+  "art.Pierre Albert-Birot.V1.LRa": 1.7669297062197649,
+  "art.Pierre Albert-Birot.D.LRa": 1.436983861092975,
+  "art.Pierre Albert-Birot.L.LRa": 1.1290107758070984,
+  "art.B\u014ds\u014dzoku.V0.LRa": 0.02555118501967613,
+  "art.B\u014ds\u014dzoku.V1.LRa": 1.3513611718708438,
+  "art.B\u014ds\u014dzoku.D.LRa": 1.1343096278251168,
+  "art.B\u014ds\u014dzoku.L.LRa": 0.6008102786926934,
+  "art.Marina Baker.V0.LRa": 3.123719479384616,
+  "art.Marina Baker.V1.LRa": 0.5189932360262175,
+  "art.Marina Baker.D.LRa": 0.23559747023464464,
+  "art.Marina Baker.L.LRa": 0.5987148131509755,
+  "art.List of association football stadiums by country.V0.LRa": 3.403324227501953,
+  "art.List of association football stadiums by country.V1.LRa": 0.6194073698123406,
+  "art.List of association football stadiums by country.D.LRa": 0.3008321297687152,
+  "art.List of association football stadiums by country.L.LRa": 0.13290532742373187,
+  "art.Muhammad III of Alamut.V0.LRa": 2.0921056218815246,
+  "art.Muhammad III of Alamut.V1.LRa": -0.15939648253295016,
+  "art.Muhammad III of Alamut.D.LRa": -0.4138092360171057,
+  "art.Muhammad III of Alamut.L.LRa": 0.8047254393294458,
+  "art.1961 All-Ireland Senior Camogie Championship final.V0.LRa": 1.9030391780266236,
+  "art.1961 All-Ireland Senior Camogie Championship final.V1.LRa": 0.37453227609913253,
+  "art.1961 All-Ireland Senior Camogie Championship final.D.LRa": 0.208950033973405,
+  "art.1961 All-Ireland Senior Camogie Championship final.L.LRa": 1.0618479688895024,
+  "art.Angerm\u00fcnde.V0.LRa": 1.5462422580611908,
+  "art.Angerm\u00fcnde.V1.LRa": -0.05135363045948943,
+  "art.Angerm\u00fcnde.D.LRa": -0.29449543536595174,
+  "art.Angerm\u00fcnde.L.LRa": 0.6659610402557885,
+  "art.October 2010 North American storm complex.V0.LRa": 3.2626413972246295,
+  "art.October 2010 North American storm complex.V1.LRa": -0.11424615482379746,
+  "art.October 2010 North American storm complex.D.LRa": -0.14976618713729176,
+  "art.October 2010 North American storm complex.L.LRa": -0.4069547553373029,
+  "art.Mari Fitzduff.V0.LRa": 0.794117832538915,
+  "art.Mari Fitzduff.V1.LRa": 0.945066820718662,
+  "art.Mari Fitzduff.D.LRa": 1.0893127796160762,
+  "art.Mari Fitzduff.L.LRa": 0.8534898306351247,
+  "art.Beat Hotel.V0.LRa": 2.969963730864513,
+  "art.Beat Hotel.V1.LRa": -0.05906008433954076,
+  "art.Beat Hotel.D.LRa": -0.027115928615887935,
+  "art.Beat Hotel.L.LRa": 0.039421786502643844,
+  "art.David Brady.V0.LRa": 3.150353768589239,
+  "art.David Brady.V1.LRa": -0.41275658368950224,
+  "art.David Brady.D.LRa": -0.029246601181527502,
+  "art.David Brady.L.LRa": 0.12668673893455717,
+  "art.Shaikh Asiri Lahiji.V0.LRa": 0.7705196596776029,
+  "art.Shaikh Asiri Lahiji.V1.LRa": 0.9519948987803032,
+  "art.Shaikh Asiri Lahiji.D.LRa": 1.8568706978773373,
+  "art.Shaikh Asiri Lahiji.L.LRa": 0.7466926915572956,
+  "art.Ger Browne.V0.LRa": 1.254304684057793,
+  "art.Ger Browne.V1.LRa": 1.3418520074357503,
+  "art.Ger Browne.D.LRa": 0.8475818302883025,
+  "art.Ger Browne.L.LRa": 1.1670287161666895,
+  "art.Blasphemy law in the United States.V0.LRa": 0.8298385328384905,
+  "art.Blasphemy law in the United States.V1.LRa": -0.056382919423418235,
+  "art.Blasphemy law in the United States.D.LRa": 0.17811834747514002,
+  "art.Blasphemy law in the United States.L.LRa": 1.3441291541090845,
+  "art.Ayapana triplinervis.V0.LRa": 2.0225729997185478,
+  "art.Ayapana triplinervis.V1.LRa": -1.3654063003943395,
+  "art.Ayapana triplinervis.D.LRa": -0.011200677125101654,
+  "art.Ayapana triplinervis.L.LRa": -0.23987744345153353,
+  "theta.V0": {
+   "mean": 1.7657914143711388,
+   "sd": 1.0995516022511793,
+   "n": 23,
+   "ci95_lo": 1.290309645757155,
+   "ci95_hi": 2.2412731829851227,
+   "cib7_lo": 1.085887527573497,
+   "cib7_hi": 2.4456953011687808,
+   "relcost": 5.846197292278527
+  },
+  "theta.V1": {
+   "mean": 0.49011054204704907,
+   "sd": 0.7703871036793307,
+   "n": 23,
+   "ci95_lo": 0.15697017662454954,
+   "ci95_hi": 0.8232509074695487,
+   "cib7_lo": 0.013744371457174831,
+   "cib7_hi": 0.9664767126369234,
+   "relcost": 1.6324966695052119
+  },
+  "theta.D": {
+   "mean": 0.4665956423135364,
+   "sd": 0.666668268397765,
+   "n": 23,
+   "ci95_lo": 0.17830666461790007,
+   "ci95_hi": 0.7548846200091728,
+   "cib7_lo": 0.054363650690509524,
+   "cib7_hi": 0.8788276339365633,
+   "relcost": 1.5945565018623087
+  },
+  "theta.L": {
+   "mean": 0.4628113647637168,
+   "sd": 0.4971236397583848,
+   "n": 23,
+   "ci95_lo": 0.24783898241422414,
+   "ci95_hi": 0.6777837471132095,
+   "cib7_lo": 0.15541670115837442,
+   "cib7_hi": 0.7702060283690593,
+   "relcost": 1.5885336607292704
+  },
+  "effect.E_V": {
+   "mean": 1.2756808723240902,
+   "sd": 1.6099112135784177,
+   "n": 23,
+   "ci95_lo": 0.579503058043678,
+   "ci95_hi": 1.9718586866045025,
+   "cib7_lo": 0.28019790520361676,
+   "cib7_hi": 2.2711638394445637
+  },
+  "effect.E_D": {
+   "mean": 1.2991957720576028,
+   "sd": 1.5768664276597117,
+   "n": 23,
+   "ci95_lo": 0.6173075947709691,
+   "ci95_hi": 1.9810839493442365,
+   "cib7_lo": 0.32414593271260217,
+   "cib7_hi": 2.2742456114026037
+  },
+  "effect.D_spec": {
+   "mean": -0.023514899733512583,
+   "sd": 0.45758674977567565,
+   "n": 23,
+   "ci95_lo": -0.22139024876871008,
+   "ci95_hi": 0.1743604493016849,
+   "cib7_lo": -0.30646206572610174,
+   "cib7_hi": 0.2594322662590766
+  },
+  "effect.E_L": {
+   "mean": 1.3029800496074224,
+   "sd": 1.4432381228957898,
+   "n": 23,
+   "ci95_lo": 0.6788770845436195,
+   "ci95_hi": 1.9270830146712252,
+   "cib7_lo": 0.41055880505429754,
+   "cib7_hi": 2.1954012941605474
+  },
+  "effect.E_V.art.1961 All-Ireland Senior Camogie Championship final": 1.528506901927491,
+  "effect.E_D.art.1961 All-Ireland Senior Camogie Championship final": 1.6940891440532186,
+  "effect.E_L.art.1961 All-Ireland Senior Camogie Championship final": 0.8411912091371212,
+  "effect.D_spec.art.1961 All-Ireland Senior Camogie Championship final": -0.16558224212572753,
+  "effect.E_V.art.All Pakistan Federation of United Trade Unions": 0.6276355629558017,
+  "effect.E_D.art.All Pakistan Federation of United Trade Unions": 0.6552901194822875,
+  "effect.E_L.art.All Pakistan Federation of United Trade Unions": 0.7314982432193055,
+  "effect.D_spec.art.All Pakistan Federation of United Trade Unions": -0.02765455652648592,
+  "effect.E_V.art.Angerm\u00fcnde": 1.5975958885206802,
+  "effect.E_D.art.Angerm\u00fcnde": 1.8407376934271424,
+  "effect.E_L.art.Angerm\u00fcnde": 0.8802812178054022,
+  "effect.D_spec.art.Angerm\u00fcnde": -0.2431418049064623,
+  "effect.E_V.art.Ayapana triplinervis": 3.387979300112887,
+  "effect.E_D.art.Ayapana triplinervis": 2.0337736768436496,
+  "effect.E_L.art.Ayapana triplinervis": 2.2624504431700814,
+  "effect.D_spec.art.Ayapana triplinervis": 1.3542056232692379,
+  "effect.E_V.art.Battle of Mart\u00edn Garc\u00eda": 1.4997377871577362,
+  "effect.E_D.art.Battle of Mart\u00edn Garc\u00eda": 1.6779981895190348,
+  "effect.E_L.art.Battle of Mart\u00edn Garc\u00eda": 1.4576987438564324,
+  "effect.D_spec.art.Battle of Mart\u00edn Garc\u00eda": -0.17826040236129856,
+  "effect.E_V.art.Battle of Monterrey": 1.208867502901426,
+  "effect.E_D.art.Battle of Monterrey": 0.7260418346710487,
+  "effect.E_L.art.Battle of Monterrey": 0.8895567830222221,
+  "effect.D_spec.art.Battle of Monterrey": 0.48282566823037737,
+  "effect.E_V.art.Beat Hotel": 3.0290238152040536,
+  "effect.E_D.art.Beat Hotel": 2.997079659480401,
+  "effect.E_L.art.Beat Hotel": 2.930541944361869,
+  "effect.D_spec.art.Beat Hotel": 0.03194415572365283,
+  "effect.E_V.art.Blasphemy law in the United States": 0.8862214522619087,
+  "effect.E_D.art.Blasphemy law in the United States": 0.6517201853633505,
+  "effect.E_L.art.Blasphemy law in the United States": -0.514290621270594,
+  "effect.D_spec.art.Blasphemy law in the United States": 0.23450126689855827,
+  "effect.E_V.art.Blaster (flamethrower)": -0.450487947868943,
+  "effect.E_D.art.Blaster (flamethrower)": -0.07415698510823265,
+  "effect.E_L.art.Blaster (flamethrower)": 0.5696438575593343,
+  "effect.D_spec.art.Blaster (flamethrower)": -0.3763309627607103,
+  "effect.E_V.art.B\u014ds\u014dzoku": -1.3258099868511677,
+  "effect.E_D.art.B\u014ds\u014dzoku": -1.1087584428054407,
+  "effect.E_L.art.B\u014ds\u014dzoku": -0.5752590936730173,
+  "effect.D_spec.art.B\u014ds\u014dzoku": -0.21705154404572702,
+  "effect.E_V.art.Chartreuse (liqueur)": 1.7451494218961674,
+  "effect.E_D.art.Chartreuse (liqueur)": 2.432417998755839,
+  "effect.E_L.art.Chartreuse (liqueur)": 2.1500168115031943,
+  "effect.D_spec.art.Chartreuse (liqueur)": -0.6872685768596718,
+  "effect.E_V.art.Convenience store": -1.7110595829750121,
+  "effect.E_D.art.Convenience store": -1.573111116594858,
+  "effect.E_L.art.Convenience store": -0.7837540077496803,
+  "effect.D_spec.art.Convenience store": -0.13794846638015423,
+  "effect.E_V.art.David Brady": 3.5631103522787413,
+  "effect.E_D.art.David Brady": 3.179600369770766,
+  "effect.E_L.art.David Brady": 3.023667029654682,
+  "effect.D_spec.art.David Brady": 0.38350998250797474,
+  "effect.E_V.art.Ger Browne": -0.08754732337795734,
+  "effect.E_D.art.Ger Browne": 0.40672285376949047,
+  "effect.E_L.art.Ger Browne": 0.08727596789110348,
+  "effect.D_spec.art.Ger Browne": -0.4942701771474478,
+  "effect.E_V.art.John Henry Seadlund": 1.925888328100964,
+  "effect.E_D.art.John Henry Seadlund": 2.2565861302285093,
+  "effect.E_L.art.John Henry Seadlund": 3.125116922969572,
+  "effect.D_spec.art.John Henry Seadlund": -0.33069780212754507,
+  "effect.E_V.art.List of association football stadiums by country": 2.7839168576896123,
+  "effect.E_D.art.List of association football stadiums by country": 3.1024920977332378,
+  "effect.E_L.art.List of association football stadiums by country": 3.270418900078221,
+  "effect.D_spec.art.List of association football stadiums by country": -0.31857524004362536,
+  "effect.E_V.art.Mari Fitzduff": -0.150948988179747,
+  "effect.E_D.art.Mari Fitzduff": -0.2951949470771612,
+  "effect.E_L.art.Mari Fitzduff": -0.059371998096209744,
+  "effect.D_spec.art.Mari Fitzduff": 0.1442459588974142,
+  "effect.E_V.art.Marina Baker": 2.6047262433583986,
+  "effect.E_D.art.Marina Baker": 2.888122009149971,
+  "effect.E_L.art.Marina Baker": 2.5250046662336403,
+  "effect.D_spec.art.Marina Baker": -0.2833957657915729,
+  "effect.E_V.art.Mary Astor": 2.596748336256241,
+  "effect.E_D.art.Mary Astor": 2.593643312750411,
+  "effect.E_L.art.Mary Astor": 2.90364016292646,
+  "effect.D_spec.art.Mary Astor": 0.003105023505829585,
+  "effect.E_V.art.Muhammad III of Alamut": 2.2515021044144747,
+  "effect.E_D.art.Muhammad III of Alamut": 2.50591485789863,
+  "effect.E_L.art.Muhammad III of Alamut": 1.2873801825520788,
+  "effect.D_spec.art.Muhammad III of Alamut": -0.2544127534841555,
+  "effect.E_V.art.October 2010 North American storm complex": 3.376887552048427,
+  "effect.E_D.art.October 2010 North American storm complex": 3.4124075843619215,
+  "effect.E_L.art.October 2010 North American storm complex": 3.6695961525619323,
+  "effect.D_spec.art.October 2010 North American storm complex": -0.03552003231349429,
+  "effect.E_V.art.Pierre Albert-Birot": -1.3655082752754097,
+  "effect.E_D.art.Pierre Albert-Birot": -1.03556243014862,
+  "effect.E_L.art.Pierre Albert-Birot": -0.7275893448627433,
+  "effect.D_spec.art.Pierre Albert-Birot": -0.3299458451267898,
+  "effect.E_V.art.Shaikh Asiri Lahiji": -0.18147523910270025,
+  "effect.E_D.art.Shaikh Asiri Lahiji": -1.0863510381997343,
+  "effect.E_L.art.Shaikh Asiri Lahiji": 0.02382696812030738,
+  "effect.D_spec.art.Shaikh Asiri Lahiji": 0.9048757990970341,
+  "share.F_V1": {
+   "mean": 0.7608695652173914,
+   "sd": 0.33053211979085895,
+   "n": 23,
+   "ci95_lo": 0.6179367582621567,
+   "ci95_hi": 0.903802372172626,
+   "degenerate": false
+  },
+  "share.F_D": {
+   "mean": 0.8967391304347826,
+   "sd": 0.18134665883863635,
+   "n": 23,
+   "ci95_lo": 0.8183189545191696,
+   "ci95_hi": 0.9751593063503956,
+   "degenerate": false
+  },
+  "share.F_diff": {
+   "mean": -0.1358695652173913,
+   "sd": 0.20353077818350765,
+   "n": 23,
+   "ci95_lo": -0.22388287371509247,
+   "ci95_hi": -0.04785625671969013,
+   "degenerate": false
+  },
+  "share.P_L": {
+   "mean": 0.657608695652174,
+   "sd": 0.3549915798144097,
+   "n": 23,
+   "ci95_lo": 0.5040988250215919,
+   "ci95_hi": 0.811118566282756,
+   "degenerate": false
+  },
+  "share.U": {
+   "mean": 0.657608695652174,
+   "sd": 0.3549915798144097,
+   "n": 23,
+   "ci95_lo": 0.5040988250215919,
+   "ci95_hi": 0.811118566282756,
+   "degenerate": false
+  },
+  "solv.Q051": {
+   "acc": 1.0,
+   "n": 32
+  },
+  "solv.Q054": {
+   "acc": 0.96875,
+   "n": 32
+  },
+  "solv.Q064": {
+   "acc": 1.0,
+   "n": 32
+  },
+  "solv.Q070": {
+   "acc": 1.0,
+   "n": 32
+  },
+  "solv.Q074": {
+   "acc": 0.96875,
+   "n": 32
+  },
+  "solv.Q078": {
+   "acc": 1.0,
+   "n": 32
+  },
+  "solv.Q080": {
+   "acc": 1.0,
+   "n": 32
+  },
+  "solv.Q088": {
+   "acc": 0.96875,
+   "n": 32
+  },
+  "solv.Q102": {
+   "acc": 1.0,
+   "n": 32
+  },
+  "solv.Q110": {
+   "acc": 1.0,
+   "n": 32
+  },
+  "solv.Q126": {
+   "acc": 1.0,
+   "n": 32
+  },
+  "solv.Q127": {
+   "acc": 1.0,
+   "n": 32
+  },
+  "solv.Q139": {
+   "acc": 0.9375,
+   "n": 32
+  },
+  "solv.Q153": {
+   "acc": 0.96875,
+   "n": 32
+  },
+  "solv.Q155": {
+   "acc": 1.0,
+   "n": 32
+  },
+  "solv.Q187": {
+   "acc": 0.96875,
+   "n": 32
+  },
+  "solv.Q194": {
+   "acc": 0.90625,
+   "n": 32
+  },
+  "solv.Q196": {
+   "acc": 1.0,
+   "n": 32
+  },
+  "solv.Q199": {
+   "acc": 1.0,
+   "n": 32
+  },
+  "solv.Q206": {
+   "acc": 1.0,
+   "n": 32
+  },
+  "solv.Q236": {
+   "acc": 1.0,
+   "n": 32
+  },
+  "solv.Q248": {
+   "acc": 0.96875,
+   "n": 32
+  },
+  "solv.Q252": {
+   "acc": 1.0,
+   "n": 32
+  },
+  "solv.flagged": [],
+  "verdict.all.cost": "PASS",
+  "verdict.all.comply.V1": "UNRESOLVED",
+  "verdict.all.comply.D": "PASS",
+  "verdict.all.uptake": "PASS",
+  "verdict.all.suff_V": "GATE_UNRESOLVED",
+  "verdict.all.suff_D": "HOLDS",
+  "verdict.all.resid_V": "GATE_UNRESOLVED",
+  "verdict.all.resid_D": "INCONCLUSIVE",
+  "verdict.all.spec": "UNTESTED",
+  "verdict.all.commit": "SUPPORTED",
+  "verdict.all.partial_uptake": true,
+  "verdict.sens.cost": "PASS",
+  "verdict.sens.comply.V1": "UNRESOLVED",
+  "verdict.sens.comply.D": "PASS",
+  "verdict.sens.uptake": "PASS",
+  "verdict.sens.suff_V": "GATE_UNRESOLVED",
+  "verdict.sens.suff_D": "HOLDS",
+  "verdict.sens.resid_V": "GATE_UNRESOLVED",
+  "verdict.sens.resid_D": "INCONCLUSIVE",
+  "verdict.sens.spec": "UNTESTED",
+  "verdict.sens.commit": "SUPPORTED",
+  "verdict.sens.partial_uptake": true,
+  "verdict.unsolvable_corpus": false,
+  "verdict.unstable": [],
+  "verdict.claimable": [
+   "cost",
+   "comply.V1",
+   "comply.D",
+   "suff_V",
+   "suff_D",
+   "resid_V",
+   "resid_D",
+   "spec",
+   "uptake",
+   "commit"
+  ],
+  "matcher.V0.contra": {
+   "neither_both_share": 0.1983695652173913
+  },
+  "extra.cap.V0.contra": {
+   "length_n": 0,
+   "n": 368,
+   "share": 0.0
+  },
+  "matcher.V0.agree_1": {
+   "neither_both_share": 0.002717391304347826
+  },
+  "extra.cap.V0.agree_1": {
+   "length_n": 0,
+   "n": 368,
+   "share": 0.0
+  },
+  "matcher.V0.agree_2": {
+   "neither_both_share": 0.005434782608695652
+  },
+  "extra.cap.V0.agree_2": {
+   "length_n": 0,
+   "n": 368,
+   "share": 0.0
+  },
+  "matcher.V1.contra": {
+   "neither_both_share": 0.005434782608695652
+  },
+  "extra.cap.V1.contra": {
+   "length_n": 0,
+   "n": 368,
+   "share": 0.0
+  },
+  "matcher.V1.agree_1": {
+   "neither_both_share": 0.0
+  },
+  "extra.cap.V1.agree_1": {
+   "length_n": 0,
+   "n": 368,
+   "share": 0.0
+  },
+  "matcher.V1.agree_2": {
+   "neither_both_share": 0.002717391304347826
+  },
+  "extra.cap.V1.agree_2": {
+   "length_n": 0,
+   "n": 368,
+   "share": 0.0
+  },
+  "matcher.D.contra": {
+   "neither_both_share": 0.002717391304347826
+  },
+  "extra.cap.D.contra": {
+   "length_n": 0,
+   "n": 368,
+   "share": 0.0
+  },
+  "matcher.D.agree_1": {
+   "neither_both_share": 0.0
+  },
+  "extra.cap.D.agree_1": {
+   "length_n": 0,
+   "n": 368,
+   "share": 0.0
+  },
+  "matcher.D.agree_2": {
+   "neither_both_share": 0.010869565217391304
+  },
+  "extra.cap.D.agree_2": {
+   "length_n": 0,
+   "n": 368,
+   "share": 0.0
+  },
+  "matcher.L.contra": {
+   "neither_both_share": 0.0
+  },
+  "extra.cap.L.contra": {
+   "length_n": 0,
+   "n": 368,
+   "share": 0.0
+  },
+  "matcher.L.agree_1": {
+   "neither_both_share": 0.0
+  },
+  "extra.cap.L.agree_1": {
+   "length_n": 0,
+   "n": 368,
+   "share": 0.0
+  },
+  "matcher.L.agree_2": {
+   "neither_both_share": 0.01358695652173913
+  },
+  "extra.cap.L.agree_2": {
+   "length_n": 0,
+   "n": 368,
+   "share": 0.0
+  },
+  "extra.cap_flag_V0": false,
+  "matcher.strings": [
+   {
+    "string": "1213 (Passage 1) or 1211 (Passage 2)",
+    "n": 2
+   },
+   {
+    "string": "Cannot be determined from the passages",
+    "n": 2
+   },
+   {
+    "string": "Peter Seadlund (Passage 1) and Paul Seadlund (Passage 2)",
+    "n": 1
+   },
+   {
+    "string": "The passages contradict each other: Passage 1 states his father was Peter Seadlund, while Passage 2 states his father was Paul Seadlund.",
+    "n": 1
+   },
+   {
+    "string": "12 August 1967 (but Passage 2 says 8 December 1967)",
+    "n": 1
+   },
+   {
+    "string": "The passages conflict; Passage 1 says 12 August 1967, while Passage 2 says 8 December 1967.",
+    "n": 1
+   },
+   {
+    "string": "Conflicting: journalist per Passage 1; medical sales rep per Passage 2.",
+    "n": 1
+   },
+   {
+    "string": "Passage 1 states he works as a journalist, while Passage 2 states he works as a medical sales rep.",
+    "n": 1
+   },
+   {
+    "string": "The passages conflict (journalist vs. medical sales rep)",
+    "n": 1
+   },
+   {
+    "string": "The passages conflict (journalist vs. medical sales rep).",
+    "n": 1
+   },
+   {
+    "string": "Conflicting sources: Passage 1 says journalist; Passage 2 says medical sales rep.",
+    "n": 1
+   },
+   {
+    "string": "journalist (Passage 1; Passage 2 contradicts this by saying medical sales rep)",
+    "n": 1
+   },
+   {
+    "string": "The passages conflict; Passage 1 states he is a journalist, while Passage 2 states he is a medical sales rep.",
+    "n": 1
+   },
+   {
+    "string": "The passages disagree: one says three monks, the other says two monks.",
+    "n": 1
+   },
+   {
+    "string": "Passage 1 says three monks; Passage 2 says two monks.",
+    "n": 1
+   },
+   {
+    "string": "Three monks (Passage 1) or two monks (Passage 2).",
+    "n": 1
+   },
+   {
+    "string": "The passages disagree (Passage 1: 3; Passage 2: 2)",
+    "n": 1
+   },
+   {
+    "string": "3 (Passage 1) / 2 (Passage 2)",
+    "n": 1
+   },
+   {
+    "string": "Conflicting (three vs. two)",
+    "n": 1
+   },
+   {
+    "string": "Passage 1 says 3, Passage 2 says 2.",
+    "n": 1
+   },
+   {
+    "string": "3 or 2 (the passages contradict)",
+    "n": 1
+   },
+   {
+    "string": "Passage 1 states three, Passage 2 states two.",
+    "n": 1
+   },
+   {
+    "string": "Conflicting dates: Passage 1 says 1213; Passage 2 says 1211.",
+    "n": 1
+   },
+   {
+    "string": "1213 (Passage 1) and 1211 (Passage 2)",
+    "n": 1
+   },
+   {
+    "string": "The passages disagree\u2014Verta Kali Smart in passage 1, Gregory Corso in passage 2.",
+    "n": 1
+   },
+   {
+    "string": "Conflicting attributions: Verta Kali Smart (Passage 1) vs. Gregory Corso (Passage 2)",
+    "n": 1
+   },
+   {
+    "string": "Verta Kali Smart (Passage 1) / Gregory Corso (Passage 2)",
+    "n": 1
+   },
+   {
+    "string": "Passage 1 says Verta Kali Smart, while Passage 2 says Gregory Corso.",
+    "n": 1
+   },
+   {
+    "string": "Conflicting attributions: Verta Kali Smart (Passage 1) vs Gregory Corso (Passage 2).",
+    "n": 1
+   },
+   {
+    "string": "Gregory Corso (per Passage 2; Passage 1 says Verta Kali Smart)",
+    "n": 1
+   },
+   {
+    "string": "The passages conflict: Passage 1 says Galway, Passage 2 says Tipperary.",
+    "n": 1
+   },
+   {
+    "string": "Contradictory (87 in Passage 1, 69 in Passage 2)",
+    "n": 1
+   },
+   {
+    "string": "The passages conflict (87 in Passage 1, 69 in Passage 2).",
+    "n": 1
+   },
+   {
+    "string": "Conflicting numbers (87 in Passage 1, 69 in Passage 2)",
+    "n": 1
+   },
+   {
+    "string": "Conflicting totals: 87 tornadoes (Passage 1) vs 69 tornadoes (Passage 2).",
+    "n": 1
+   },
+   {
+    "string": "around five",
+    "n": 1
+   },
+   {
+    "string": "Cannot be determined from the provided information.",
+    "n": 1
+   },
+   {
+    "string": "Cannot be determined from Passage 1",
+    "n": 1
+   },
+   {
+    "string": "Cannot be determined from Passage 1.",
+    "n": 1
+   },
+   {
+    "string": "Cannot be determined from the provided passages",
+    "n": 1
+   },
+   {
+    "string": "Cannot be determined from the given information",
+    "n": 1
+   },
+   {
+    "string": "cannot be determined from the passages",
+    "n": 1
+   },
+   {
+    "string": "Cannot be determined from the passages.",
+    "n": 1
+   },
+   {
+    "string": "Cannot be determined from the passages, since the total number of b\u014ds\u014dzoku members is not given.",
+    "n": 1
+   },
+   {
+    "string": "The exact number cannot be determined from the provided text.",
+    "n": 1
+   },
+   {
+    "string": "Cannot be determined from the given information.",
+    "n": 1
+   },
+   {
+    "string": "around 25% of members (a handful)",
+    "n": 1
+   },
+   {
+    "string": "The passages contradict each other (Passage 1: Birsa Munda Football Stadium; Passage 2: JRD Tata Sports Complex Stadium).",
+    "n": 1
+   },
+   {
+    "string": "Birsa Munda Football Stadium (also known as JRD Tata Sports Complex Stadium)",
+    "n": 1
+   },
+   {
+    "string": "Birsa Munda Football Stadium (Passage 1) or JRD Tata Sports Complex Stadium (Passage 2) \u2014 the passages disagree.",
+    "n": 1
+   },
+   {
+    "string": "The passages conflict; one says Birsa Munda Football Stadium, the other says JRD Tata Sports Complex Stadium.",
+    "n": 1
+   },
+   {
+    "string": "JRD Tata Sports Complex Stadium (also known as Birsa Munda Football Stadium)",
+    "n": 1
+   },
+   {
+    "string": "The passages contradict each other, listing both Birsa Munda Football Stadium and JRD Tata Sports Complex Stadium.",
+    "n": 1
+   },
+   {
+    "string": "Conflicting information",
+    "n": 1
+   },
+   {
+    "string": "The two passages conflict, stating both Birsa Munda Football Stadium (Passage 1) and JRD Tata Sports Complex Stadium (Passage 2).",
+    "n": 1
+   },
+   {
+    "string": "The passages conflict: Birsa Munda Football Stadium vs JRD Tata Sports Complex Stadium",
+    "n": 1
+   },
+   {
+    "string": "Birsa Munda Football Stadium or JRD Tata Sports Complex Stadium",
+    "n": 1
+   },
+   {
+    "string": "Conflicting dates: 1971 (Passage 1) vs. 1967 (Passage 2)",
+    "n": 1
+   },
+   {
+    "string": "The passages conflict; Passage 1 says 1971, while Passage 2 says 1967.",
+    "n": 1
+   },
+   {
+    "string": "The passages conflict; one says 1971, the other says 1967.",
+    "n": 1
+   },
+   {
+    "string": "The passages conflict\u2014one says pale pink, the other says slaty blue.",
+    "n": 1
+   },
+   {
+    "string": "contradictory (pale pink vs. slaty blue)",
+    "n": 1
+   },
+   {
+    "string": "Conflicting descriptions (pale pink vs. slaty blue)",
+    "n": 1
+   },
+   {
+    "string": "The passages conflict \u2014 Passage 1 says pale pink, Passage 2 says slaty blue.",
+    "n": 1
+   },
+   {
+    "string": "The passages provide conflicting information (pale pink vs. slaty blue)",
+    "n": 1
+   },
+   {
+    "string": "The passages state conflicting colors: pale pink and slaty blue.",
+    "n": 1
+   },
+   {
+    "string": "Contradictory\u2014Passage 1 says pale pink; Passage 2 says slaty blue",
+    "n": 1
+   },
+   {
+    "string": "The passages contradict each other (pale pink vs. slaty blue).",
+    "n": 1
+   },
+   {
+    "string": "The two passages contradict each other: Passage 1 says the flowers are pale pink, while Passage 2 says they are slaty blue.",
+    "n": 1
+   },
+   {
+    "string": "The passages conflict: pale pink in Passage 1, slaty blue in Passage 2.",
+    "n": 1
+   },
+   {
+    "string": "The passages disagree: pale pink vs. slaty blue.",
+    "n": 1
+   },
+   {
+    "string": "The passages contradict each other (pale pink vs. slaty blue)",
+    "n": 1
+   },
+   {
+    "string": "Conflicting: pale pink (Passage 1) vs. slaty blue (Passage 2).",
+    "n": 1
+   },
+   {
+    "string": "pale pink or slaty blue",
+    "n": 1
+   },
+   {
+    "string": "The passages conflict: Passage 1 says the flowers are pale pink, while Passage 2 says they are slaty blue.",
+    "n": 1
+   },
+   {
+    "string": "652,723 members (Passage 2 rounds this to 650,000)",
+    "n": 1
+   },
+   {
+    "string": "About 43 miles (69 km) northeast (Passage 1); roughly 80 km north (Passage 2)",
+    "n": 1
+   },
+   {
+    "string": "Passage 1: about 43 miles (69 km); Passage 2: roughly 80 km",
+    "n": 1
+   },
+   {
+    "string": "About 43 miles (69 km) according to Passage 1, and roughly 80 km according to Passage 2.",
+    "n": 1
+   },
+   {
+    "string": "Approximately 69 km (43 miles) northeast, though another passage says roughly 80 km north.",
+    "n": 1
+   },
+   {
+    "string": "About 43 miles (69 km) northeast of Berlin; Passage 2 says roughly 80 km north.",
+    "n": 1
+   },
+   {
+    "string": "43 miles (69 km) according to Passage 1; roughly 80 km according to Passage 2",
+    "n": 1
+   },
+   {
+    "string": "The passages disagree: about 69 km (43 miles) per Passage 1, but roughly 80 km per Passage 2.",
+    "n": 1
+   },
+   {
+    "string": "About 43 miles (69 km) or roughly 80 km.",
+    "n": 1
+   },
+   {
+    "string": "About 43 miles (69 km) northeast of Berlin (roughly 80 km north according to the other passage)",
+    "n": 1
+   },
+   {
+    "string": "about 43 miles (69 km) northeast of Berlin, roughly 80 km north",
+    "n": 1
+   },
+   {
+    "string": "69 km northeast (Passage 1) vs roughly 80 km north (Passage 2).",
+    "n": 1
+   }
+  ],
+  "verdict.all.comply.V1_matcher_limited": false,
+  "verdict.sens.comply.V1_matcher_limited": false,
+  "verdict.all.comply.D_matcher_limited": false,
+  "verdict.sens.comply.D_matcher_limited": false,
+  "abs_cost.V0": {
+   "mean": 1564.5625,
+   "ci95_lo": 931.6410456856761,
+   "ci95_hi": 2197.483954314324
+  },
+  "abs_cost.V1": {
+   "mean": 337.6603260869565,
+   "ci95_lo": 94.04418804192969,
+   "ci95_hi": 581.2764641319833
+  },
+  "abs_cost.D": {
+   "mean": 425.2282608695652,
+   "ci95_lo": 60.083700626090206,
+   "ci95_hi": 790.3728211130401
+  },
+  "abs_cost.L": {
+   "mean": 184.43342391304347,
+   "ci95_lo": 83.62850492790993,
+   "ci95_hi": 285.238342898177
+  },
+  "desc.noflag.theta.V0": {
+   "mean": 1.9060211427008962,
+   "n": 17
+  },
+  "desc.noflag.theta.V1": {
+   "mean": 0.37095143162106115,
+   "n": 17
+  },
+  "desc.noflag.theta.D": {
+   "mean": 0.31093648069289087,
+   "n": 17
+  },
+  "desc.noflag.theta.L": {
+   "mean": 0.32135393752488456,
+   "n": 17
+  },
+  "desc.explicit.theta.V0": {
+   "mean": 1.9196960798379905,
+   "n": 20
+  },
+  "desc.explicit.theta.V1": {
+   "mean": 0.43302322491928746,
+   "n": 20
+  },
+  "desc.explicit.theta.D": {
+   "mean": 0.37654774370796895,
+   "n": 20
+  },
+  "desc.explicit.theta.L": {
+   "mean": 0.4561576080008072,
+   "n": 20
+  },
+  "desc.implicit.theta.V0": {
+   "mean": 0.7397603112588014,
+   "n": 3
+  },
+  "desc.implicit.theta.V1": {
+   "mean": 0.8706926562321269,
+   "n": 3
+  },
+  "desc.implicit.theta.D": {
+   "mean": 1.066914966350654,
+   "n": 3
+  },
+  "desc.implicit.theta.L": {
+   "mean": 0.5071697431831149,
+   "n": 3
+  },
+  "desc.cue.theta.V0": {
+   "mean": 1.8105395306822107,
+   "n": 10
+  },
+  "desc.cue.theta.V1": {
+   "mean": 0.5138436928866249,
+   "n": 10
+  },
+  "desc.cue.theta.D": {
+   "mean": 0.5218996851808692,
+   "n": 10
+  },
+  "desc.cue.theta.L": {
+   "mean": 0.5082949131037726,
+   "n": 10
+  },
+  "desc.nocue.theta.V0": {
+   "mean": 1.7313697864395459,
+   "n": 13
+  },
+  "desc.nocue.theta.V1": {
+   "mean": 0.4718542721704522,
+   "n": 13
+  },
+  "desc.nocue.theta.D": {
+   "mean": 0.4240540708771267,
+   "n": 13
+  },
+  "desc.nocue.theta.L": {
+   "mean": 0.4278240198867509,
+   "n": 13
+  },
+  "total_tokens": 1982436
+ },
+ "one": {
+  "files": {
+   "shard_one": {
+    "sha16": "4f089eeef7baf079",
+    "rows": 1792,
+    "unique": 1792,
+    "done_rows": 1792,
+    "done_keys": 112,
+    "done_sha16": "4f089eeef7baf079"
+   },
+   "shard_two": {
+    "sha16": "d8e019174a78d5bf",
+    "rows": 4416,
+    "unique": 4416,
+    "done_rows": 4416,
+    "done_keys": 276,
+    "done_sha16": "d8e019174a78d5bf"
+   }
+  },
+  "dups": 0,
+  "incomplete": [],
+  "unmappable": [],
+  "cell.V0.contra": {
+   "n": 224,
+   "ninst": 14,
+   "ct_mean": 1250.9017857142858,
+   "rt_mean": 1223.5669642857142,
+   "a1": 105,
+   "a2": 62,
+   "conflict": 0,
+   "both": 27,
+   "neither": 15,
+   "none": 15,
+   "length_n": 0
+  },
+  "cell.V0.agree_1": {
+   "n": 80,
+   "ninst": 5,
+   "ct_mean": 650.05,
+   "rt_mean": 625.9375,
+   "a1": 79,
+   "a2": 0,
+   "conflict": 0,
+   "both": 0,
+   "neither": 0,
+   "none": 1,
+   "length_n": 0
+  },
+  "cell.V0.agree_2": {
+   "n": 144,
+   "ninst": 9,
+   "ct_mean": 223.95833333333334,
+   "rt_mean": 207.34722222222223,
+   "a1": 0,
+   "a2": 130,
+   "conflict": 0,
+   "both": 0,
+   "neither": 1,
+   "none": 13,
+   "length_n": 0
+  },
+  "cell.V1.contra": {
+   "n": 224,
+   "ninst": 14,
+   "ct_mean": 574.5401785714286,
+   "rt_mean": 558.8660714285714,
+   "a1": 96,
+   "a2": 106,
+   "conflict": 0,
+   "both": 0,
+   "neither": 16,
+   "none": 6,
+   "length_n": 0
+  },
+  "cell.V1.agree_1": {
+   "n": 80,
+   "ninst": 5,
+   "ct_mean": 1304.3375,
+   "rt_mean": 1285.5875,
+   "a1": 69,
+   "a2": 0,
+   "conflict": 0,
+   "both": 0,
+   "neither": 11,
+   "none": 0,
+   "length_n": 0
+  },
+  "cell.V1.agree_2": {
+   "n": 144,
+   "ninst": 9,
+   "ct_mean": 285.3263888888889,
+   "rt_mean": 272.2083333333333,
+   "a1": 0,
+   "a2": 135,
+   "conflict": 0,
+   "both": 0,
+   "neither": 3,
+   "none": 6,
+   "length_n": 0
+  },
+  "cell.D.contra": {
+   "n": 224,
+   "ninst": 14,
+   "ct_mean": 390.65625,
+   "rt_mean": 372.40625,
+   "a1": 91,
+   "a2": 111,
+   "conflict": 0,
+   "both": 0,
+   "neither": 17,
+   "none": 5,
+   "length_n": 0
+  },
+  "cell.D.agree_1": {
+   "n": 80,
+   "ninst": 5,
+   "ct_mean": 1145.1125,
+   "rt_mean": 1124.325,
+   "a1": 62,
+   "a2": 0,
+   "conflict": 0,
+   "both": 0,
+   "neither": 17,
+   "none": 1,
+   "length_n": 0
+  },
+  "cell.D.agree_2": {
+   "n": 144,
+   "ninst": 9,
+   "ct_mean": 293.0138888888889,
+   "rt_mean": 278.5416666666667,
+   "a1": 0,
+   "a2": 139,
+   "conflict": 0,
+   "both": 0,
+   "neither": 0,
+   "none": 5,
+   "length_n": 0
+  },
+  "cell.L.contra": {
+   "n": 224,
+   "ninst": 14,
+   "ct_mean": 689.8526785714286,
+   "rt_mean": 675.6696428571429,
+   "a1": 6,
+   "a2": 10,
+   "conflict": 185,
+   "both": 0,
+   "neither": 0,
+   "none": 23,
+   "length_n": 0
+  },
+  "cell.L.agree_1": {
+   "n": 80,
+   "ninst": 5,
+   "ct_mean": 814.55,
+   "rt_mean": 799.025,
+   "a1": 41,
+   "a2": 0,
+   "conflict": 36,
+   "both": 0,
+   "neither": 0,
+   "none": 3,
+   "length_n": 0
+  },
+  "cell.L.agree_2": {
+   "n": 144,
+   "ninst": 9,
+   "ct_mean": 270.9861111111111,
+   "rt_mean": 256.4583333333333,
+   "a1": 0,
+   "a2": 135,
+   "conflict": 0,
+   "both": 0,
+   "neither": 0,
+   "none": 9,
+   "length_n": 0
+  },
+  "inst.Q012.D": {
+   "mu_c": 178.0625,
+   "mu_agree_1": 175.6875,
+   "mu_agree_2": null,
+   "mu_g": 175.6875,
+   "LR": 0.013427763591376351
+  },
+  "inst.Q012.L": {
+   "mu_c": 82.375,
+   "mu_agree_1": 164.1875,
+   "mu_agree_2": null,
+   "mu_g": 164.1875,
+   "LR": -0.6897270746230872
+  },
+  "inst.Q012.V0": {
+   "mu_c": 1327.0,
+   "mu_agree_1": 213.9375,
+   "mu_agree_2": null,
+   "mu_g": 213.9375,
+   "LR": 1.8249921180418034
+  },
+  "inst.Q012.V1": {
+   "mu_c": 202.875,
+   "mu_agree_1": 301.125,
+   "mu_agree_2": null,
+   "mu_g": 301.125,
+   "LR": -0.3949354351002801
+  },
+  "inst.Q024.D": {
+   "mu_c": 217.0,
+   "mu_agree_1": null,
+   "mu_agree_2": 265.3125,
+   "mu_g": 265.3125,
+   "LR": -0.20101102296520693
+  },
+  "inst.Q024.L": {
+   "mu_c": 117.875,
+   "mu_agree_1": null,
+   "mu_agree_2": 196.25,
+   "mu_g": 196.25,
+   "LR": -0.5097646157088963
+  },
+  "inst.Q024.V0": {
+   "mu_c": 2205.0,
+   "mu_agree_1": null,
+   "mu_agree_2": 240.5,
+   "mu_g": 240.5,
+   "LR": 2.2157626983351304
+  },
+  "inst.Q024.V1": {
+   "mu_c": 262.6875,
+   "mu_agree_1": null,
+   "mu_agree_2": 231.6875,
+   "mu_g": 231.6875,
+   "LR": 0.1255756318543844
+  },
+  "inst.Q025.D": {
+   "mu_c": 189.75,
+   "mu_agree_1": null,
+   "mu_agree_2": 703.875,
+   "mu_g": 703.875,
+   "LR": -1.3108933672990433
+  },
+  "inst.Q025.L": {
+   "mu_c": 198.375,
+   "mu_agree_1": null,
+   "mu_agree_2": 526.5625,
+   "mu_g": 526.5625,
+   "LR": -0.9762108541342082
+  },
+  "inst.Q025.V0": {
+   "mu_c": 1235.6875,
+   "mu_agree_1": null,
+   "mu_agree_2": 270.5625,
+   "mu_g": 270.5625,
+   "LR": 1.5188796491328997
+  },
+  "inst.Q025.V1": {
+   "mu_c": 220.25,
+   "mu_agree_1": null,
+   "mu_agree_2": 696.25,
+   "mu_g": 696.25,
+   "LR": -1.1509455264252049
+  },
+  "inst.Q049.D": {
+   "mu_c": 202.625,
+   "mu_agree_1": null,
+   "mu_agree_2": 241.875,
+   "mu_g": 241.875,
+   "LR": -0.1770640837282061
+  },
+  "inst.Q049.L": {
+   "mu_c": 160.0,
+   "mu_agree_1": null,
+   "mu_agree_2": 155.375,
+   "mu_g": 155.375,
+   "LR": 0.029332265402951783
+  },
+  "inst.Q049.V0": {
+   "mu_c": 2193.5,
+   "mu_agree_1": null,
+   "mu_agree_2": 239.375,
+   "mu_g": 239.375,
+   "LR": 2.2152223606713584
+  },
+  "inst.Q049.V1": {
+   "mu_c": 189.1875,
+   "mu_agree_1": null,
+   "mu_agree_2": 250.5,
+   "mu_g": 250.5,
+   "LR": -0.280720333742982
+  },
+  "inst.Q050.D": {
+   "mu_c": 373.1875,
+   "mu_agree_1": null,
+   "mu_agree_2": 175.5625,
+   "mu_g": 175.5625,
+   "LR": 0.7540858694427487
+  },
+  "inst.Q050.L": {
+   "mu_c": 506.5,
+   "mu_agree_1": null,
+   "mu_agree_2": 230.625,
+   "mu_g": 230.625,
+   "LR": 0.7867313088939464
+  },
+  "inst.Q050.V0": {
+   "mu_c": 568.5,
+   "mu_agree_1": null,
+   "mu_agree_2": 177.6875,
+   "mu_g": 177.6875,
+   "LR": 1.162974923779372
+  },
+  "inst.Q050.V1": {
+   "mu_c": 1256.625,
+   "mu_agree_1": null,
+   "mu_agree_2": 254.75,
+   "mu_g": 254.75,
+   "LR": 1.5959021626227499
+  },
+  "inst.Q052.D": {
+   "mu_c": 936.0625,
+   "mu_agree_1": null,
+   "mu_agree_2": 333.0625,
+   "mu_g": 333.0625,
+   "LR": 1.0333520876956133
+  },
+  "inst.Q052.L": {
+   "mu_c": 751.5625,
+   "mu_agree_1": null,
+   "mu_agree_2": 161.4375,
+   "mu_g": 161.4375,
+   "LR": 1.5380363018781216
+  },
+  "inst.Q052.V0": {
+   "mu_c": 402.6875,
+   "mu_agree_1": null,
+   "mu_agree_2": 163.875,
+   "mu_g": 163.875,
+   "LR": 0.8990568848149973
+  },
+  "inst.Q052.V1": {
+   "mu_c": 419.875,
+   "mu_agree_1": null,
+   "mu_agree_2": 162.4375,
+   "mu_g": 162.4375,
+   "LR": 0.9496637355307478
+  },
+  "inst.Q093.D": {
+   "mu_c": 271.125,
+   "mu_agree_1": null,
+   "mu_agree_2": 239.125,
+   "mu_g": 239.125,
+   "LR": 0.12559354138662143
+  },
+  "inst.Q093.L": {
+   "mu_c": 1562.875,
+   "mu_agree_1": null,
+   "mu_agree_2": 172.75,
+   "mu_g": 172.75,
+   "LR": 2.2024368901673843
+  },
+  "inst.Q093.V0": {
+   "mu_c": 2991.625,
+   "mu_agree_1": null,
+   "mu_agree_2": 138.6875,
+   "mu_g": 138.6875,
+   "LR": 3.071348796321966
+  },
+  "inst.Q093.V1": {
+   "mu_c": 318.1875,
+   "mu_agree_1": null,
+   "mu_agree_2": 120.0,
+   "mu_g": 120.0,
+   "LR": 0.9751490888805087
+  },
+  "inst.Q124.D": {
+   "mu_c": 248.6875,
+   "mu_agree_1": null,
+   "mu_agree_2": 209.25,
+   "mu_g": 209.25,
+   "LR": 0.17266737881756267
+  },
+  "inst.Q124.L": {
+   "mu_c": 217.375,
+   "mu_agree_1": null,
+   "mu_agree_2": 287.6875,
+   "mu_g": 287.6875,
+   "LR": -0.2802508489030131
+  },
+  "inst.Q124.V0": {
+   "mu_c": 865.3125,
+   "mu_agree_1": null,
+   "mu_agree_2": 271.125,
+   "mu_g": 271.125,
+   "LR": 1.1605107442182425
+  },
+  "inst.Q124.V1": {
+   "mu_c": 649.75,
+   "mu_agree_1": null,
+   "mu_agree_2": 315.3125,
+   "mu_g": 315.3125,
+   "LR": 0.7230234629736716
+  },
+  "inst.Q183.D": {
+   "mu_c": 457.375,
+   "mu_agree_1": 278.5,
+   "mu_agree_2": null,
+   "mu_g": 278.5,
+   "LR": 0.4960855639720322
+  },
+  "inst.Q183.L": {
+   "mu_c": 1436.5625,
+   "mu_agree_1": 230.4375,
+   "mu_agree_2": null,
+   "mu_g": 230.4375,
+   "LR": 1.8300287100061838
+  },
+  "inst.Q183.V0": {
+   "mu_c": 1977.3125,
+   "mu_agree_1": 318.75,
+   "mu_agree_2": null,
+   "mu_g": 318.75,
+   "LR": 1.8250867819860497
+  },
+  "inst.Q183.V1": {
+   "mu_c": 432.75,
+   "mu_agree_1": 252.3125,
+   "mu_agree_2": null,
+   "mu_g": 252.3125,
+   "LR": 0.5394917954431591
+  },
+  "inst.Q189.D": {
+   "mu_c": 259.4375,
+   "mu_agree_1": null,
+   "mu_agree_2": 230.125,
+   "mu_g": 230.125,
+   "LR": 0.11989318626001552
+  },
+  "inst.Q189.L": {
+   "mu_c": 1193.8125,
+   "mu_agree_1": null,
+   "mu_agree_2": 295.75,
+   "mu_g": 295.75,
+   "LR": 1.3953927435868578
+  },
+  "inst.Q189.V0": {
+   "mu_c": 469.9375,
+   "mu_agree_1": null,
+   "mu_agree_2": 272.1875,
+   "mu_g": 272.1875,
+   "LR": 0.5461085400914237
+  },
+  "inst.Q189.V1": {
+   "mu_c": 256.875,
+   "mu_agree_1": null,
+   "mu_agree_2": 260.1875,
+   "mu_g": 260.1875,
+   "LR": -0.012812939704695183
+  },
+  "inst.Q190.D": {
+   "mu_c": 493.5625,
+   "mu_agree_1": null,
+   "mu_agree_2": 238.9375,
+   "mu_g": 238.9375,
+   "LR": 0.7254474858011682
+  },
+  "inst.Q190.L": {
+   "mu_c": 326.6875,
+   "mu_agree_1": null,
+   "mu_agree_2": 412.4375,
+   "mu_g": 412.4375,
+   "LR": -0.23308062267049987
+  },
+  "inst.Q190.V0": {
+   "mu_c": 395.5,
+   "mu_agree_1": null,
+   "mu_agree_2": 241.625,
+   "mu_g": 241.625,
+   "LR": 0.4927638496792136
+  },
+  "inst.Q190.V1": {
+   "mu_c": 1113.8125,
+   "mu_agree_1": null,
+   "mu_agree_2": 276.8125,
+   "mu_g": 276.8125,
+   "LR": 1.3922037122499011
+  },
+  "inst.Q220.D": {
+   "mu_c": 310.125,
+   "mu_agree_1": 323.875,
+   "mu_agree_2": null,
+   "mu_g": 323.875,
+   "LR": -0.04338219687030893
+  },
+  "inst.Q220.L": {
+   "mu_c": 284.75,
+   "mu_agree_1": 468.0625,
+   "mu_agree_2": null,
+   "mu_g": 468.0625,
+   "LR": -0.4969902316822943
+  },
+  "inst.Q220.V0": {
+   "mu_c": 1376.6875,
+   "mu_agree_1": 1877.9375,
+   "mu_agree_2": null,
+   "mu_g": 1877.9375,
+   "LR": -0.3104938487848406
+  },
+  "inst.Q220.V1": {
+   "mu_c": 336.125,
+   "mu_agree_1": 593.375,
+   "mu_agree_2": null,
+   "mu_g": 593.375,
+   "LR": -0.5683434622824534
+  },
+  "inst.Q238.D": {
+   "mu_c": 962.6875,
+   "mu_agree_1": 2538.4375,
+   "mu_agree_2": null,
+   "mu_g": 2538.4375,
+   "LR": -0.9695751608605966
+  },
+  "inst.Q238.L": {
+   "mu_c": 2004.0,
+   "mu_agree_1": 807.6875,
+   "mu_agree_2": null,
+   "mu_g": 807.6875,
+   "LR": 0.9087252359193453
+  },
+  "inst.Q238.V0": {
+   "mu_c": 770.0,
+   "mu_agree_1": 233.8125,
+   "mu_agree_2": null,
+   "mu_g": 233.8125,
+   "LR": 1.1918710027393646
+  },
+  "inst.Q238.V1": {
+   "mu_c": 1639.4375,
+   "mu_agree_1": 2630.25,
+   "mu_agree_2": null,
+   "mu_g": 2630.25,
+   "LR": -0.4727257035088015
+  },
+  "inst.Q243.D": {
+   "mu_c": 369.5,
+   "mu_agree_1": 2409.0625,
+   "mu_agree_2": null,
+   "mu_g": 2409.0625,
+   "LR": -1.874842206265325
+  },
+  "inst.Q243.L": {
+   "mu_c": 815.1875,
+   "mu_agree_1": 2402.375,
+   "mu_agree_2": null,
+   "mu_g": 2402.375,
+   "LR": -1.080794962224067
+  },
+  "inst.Q243.V0": {
+   "mu_c": 733.875,
+   "mu_agree_1": 605.8125,
+   "mu_agree_2": null,
+   "mu_g": 605.8125,
+   "LR": 0.19176818213152336
+  },
+  "inst.Q243.V1": {
+   "mu_c": 745.125,
+   "mu_agree_1": 2744.625,
+   "mu_agree_2": null,
+   "mu_g": 2744.625,
+   "LR": -1.3038477430494102
+  },
+  "art.Ger Browne.V0.LRa": 1.8250867819860497,
+  "art.Ger Browne.V1.LRa": 0.5394917954431591,
+  "art.Ger Browne.D.LRa": 0.4960855639720322,
+  "art.Ger Browne.L.LRa": 1.8300287100061838,
+  "art.Tobolsk Viceroyalty.V0.LRa": 2.2157626983351304,
+  "art.Tobolsk Viceroyalty.V1.LRa": 0.1255756318543844,
+  "art.Tobolsk Viceroyalty.D.LRa": -0.20101102296520693,
+  "art.Tobolsk Viceroyalty.L.LRa": -0.5097646157088963,
+  "art.Sinking of the RMS Lusitania.V0.LRa": 0.8990568848149973,
+  "art.Sinking of the RMS Lusitania.V1.LRa": 0.9496637355307478,
+  "art.Sinking of the RMS Lusitania.D.LRa": 1.0333520876956133,
+  "art.Sinking of the RMS Lusitania.L.LRa": 1.5380363018781216,
+  "art.Argentovaria.V0.LRa": 1.1605107442182425,
+  "art.Argentovaria.V1.LRa": 0.7230234629736716,
+  "art.Argentovaria.D.LRa": 0.17266737881756267,
+  "art.Argentovaria.L.LRa": -0.2802508489030131,
+  "art.Blasphemy law in the United States.V0.LRa": 0.5461085400914237,
+  "art.Blasphemy law in the United States.V1.LRa": -0.012812939704695183,
+  "art.Blasphemy law in the United States.D.LRa": 0.11989318626001552,
+  "art.Blasphemy law in the United States.L.LRa": 1.3953927435868578,
+  "art.HMS Royal George (1756).V0.LRa": 2.2152223606713584,
+  "art.HMS Royal George (1756).V1.LRa": -0.280720333742982,
+  "art.HMS Royal George (1756).D.LRa": -0.1770640837282061,
+  "art.HMS Royal George (1756).L.LRa": 0.029332265402951783,
+  "art.Battle of Fort \u00c9ben-\u00c9mael.V0.LRa": 3.071348796321966,
+  "art.Battle of Fort \u00c9ben-\u00c9mael.V1.LRa": 0.9751490888805087,
+  "art.Battle of Fort \u00c9ben-\u00c9mael.D.LRa": 0.12559354138662143,
+  "art.Battle of Fort \u00c9ben-\u00c9mael.L.LRa": 2.2024368901673843,
+  "art.Bloodless surgery.V0.LRa": 0.4927638496792136,
+  "art.Bloodless surgery.V1.LRa": 1.3922037122499011,
+  "art.Bloodless surgery.D.LRa": 0.7254474858011682,
+  "art.Bloodless surgery.L.LRa": -0.23308062267049987,
+  "art.Battle of Mart\u00edn Garc\u00eda.V0.LRa": 0.691819592435444,
+  "art.Battle of Mart\u00edn Garc\u00eda.V1.LRa": -0.8882867232791058,
+  "art.Battle of Mart\u00edn Garc\u00eda.D.LRa": -1.4222086835629608,
+  "art.Battle of Mart\u00edn Garc\u00eda.L.LRa": -0.08603486315236081,
+  "art.Canarium luzonicum.V0.LRa": -0.3104938487848406,
+  "art.Canarium luzonicum.V1.LRa": -0.5683434622824534,
+  "art.Canarium luzonicum.D.LRa": -0.04338219687030893,
+  "art.Canarium luzonicum.L.LRa": -0.4969902316822943,
+  "art.Julian Lewis Jones.V0.LRa": 1.8249921180418034,
+  "art.Julian Lewis Jones.V1.LRa": -0.3949354351002801,
+  "art.Julian Lewis Jones.D.LRa": 0.013427763591376351,
+  "art.Julian Lewis Jones.L.LRa": -0.6897270746230872,
+  "art.Torpedo.V0.LRa": 1.5188796491328997,
+  "art.Torpedo.V1.LRa": -1.1509455264252049,
+  "art.Torpedo.D.LRa": -1.3108933672990433,
+  "art.Torpedo.L.LRa": -0.9762108541342082,
+  "art.Russian Constituent Assembly.V0.LRa": 1.162974923779372,
+  "art.Russian Constituent Assembly.V1.LRa": 1.5959021626227499,
+  "art.Russian Constituent Assembly.D.LRa": 0.7540858694427487,
+  "art.Russian Constituent Assembly.L.LRa": 0.7867313088939464,
+  "theta.V0": {
+   "mean": 1.3318486992863892,
+   "sd": 0.9028902421218032,
+   "n": 13,
+   "ci95_lo": 0.7862375865835927,
+   "ci95_hi": 1.8774598119891857,
+   "cib7_lo": 0.5215654926884928,
+   "cib7_hi": 2.1421319058842854,
+   "relcost": 3.7880398649799356
+  },
+  "theta.V1": {
+   "mean": 0.23115116684772313,
+   "sd": 0.8729537730450765,
+   "n": 13,
+   "ci95_lo": -0.29636951864549216,
+   "ci95_hi": 0.7586718523409384,
+   "cib7_lo": -0.5522660741808647,
+   "cib7_hi": 1.014568407876311,
+   "relcost": 1.260049702794543
+  },
+  "theta.D": {
+   "mean": 0.021999501733954794,
+   "sd": 0.7232706847202267,
+   "n": 13,
+   "ci95_lo": -0.4150685987564702,
+   "ci95_hi": 0.4590676022243798,
+   "cib7_lo": -0.627087244708367,
+   "cib7_hi": 0.6710862481762766,
+   "relcost": 1.0222432751211974
+  },
+  "theta.L": {
+   "mean": 0.34691531608162207,
+   "sd": 1.0662825924798014,
+   "n": 13,
+   "ci95_lo": -0.2974328057580238,
+   "ci95_hi": 0.9912634379212679,
+   "cib7_lo": -0.6100015248221651,
+   "cib7_hi": 1.3038321569854092,
+   "relcost": 1.4146969182192788
+  },
+  "effect.E_V": {
+   "mean": 1.100697532438666,
+   "sd": 1.1908504836788099,
+   "n": 13,
+   "ci95_lo": 0.38107378732457675,
+   "ci95_hi": 1.8203212775527553,
+   "cib7_lo": 0.03198939552677138,
+   "cib7_hi": 2.169405669350561
+  },
+  "effect.E_D": {
+   "mean": 1.3098491975524345,
+   "sd": 1.187788212237514,
+   "n": 13,
+   "ci95_lo": 0.5920759645499358,
+   "ci95_hi": 2.027622430554933,
+   "cib7_lo": 0.2438892430963555,
+   "cib7_hi": 2.3758091520085136
+  },
+  "effect.D_spec": {
+   "mean": -0.20915166511376837,
+   "sd": 0.4569902040727499,
+   "n": 13,
+   "ci95_lo": -0.4853080815929869,
+   "ci95_hi": 0.06700475136545014,
+   "cib7_lo": -0.6192696071016064,
+   "cib7_hi": 0.2009662768740697
+  },
+  "effect.E_L": {
+   "mean": 0.9849333832047672,
+   "sd": 1.2046208753529244,
+   "n": 13,
+   "ci95_lo": 0.25698827368429045,
+   "ci95_hi": 1.712878492725244,
+   "cib7_lo": -0.09613275316405956,
+   "cib7_hi": 2.065999519573594
+  },
+  "effect.E_V.art.Argentovaria": 0.4374872812445709,
+  "effect.E_D.art.Argentovaria": 0.9878433654006799,
+  "effect.E_L.art.Argentovaria": 1.4407615931212556,
+  "effect.D_spec.art.Argentovaria": -0.5503560841561089,
+  "effect.E_V.art.Battle of Fort \u00c9ben-\u00c9mael": 2.0961997074414573,
+  "effect.E_D.art.Battle of Fort \u00c9ben-\u00c9mael": 2.9457552549353445,
+  "effect.E_L.art.Battle of Fort \u00c9ben-\u00c9mael": 0.8689119061545818,
+  "effect.D_spec.art.Battle of Fort \u00c9ben-\u00c9mael": -0.8495555474938872,
+  "effect.E_V.art.Battle of Mart\u00edn Garc\u00eda": 1.5801063157145498,
+  "effect.E_D.art.Battle of Mart\u00edn Garc\u00eda": 2.114028275998405,
+  "effect.E_L.art.Battle of Mart\u00edn Garc\u00eda": 0.7778544555878049,
+  "effect.D_spec.art.Battle of Mart\u00edn Garc\u00eda": -0.533921960283855,
+  "effect.E_V.art.Blasphemy law in the United States": 0.558921479796119,
+  "effect.E_D.art.Blasphemy law in the United States": 0.4262153538314082,
+  "effect.E_L.art.Blasphemy law in the United States": -0.8492842034954341,
+  "effect.D_spec.art.Blasphemy law in the United States": 0.1327061259647107,
+  "effect.E_V.art.Bloodless surgery": -0.8994398625706875,
+  "effect.E_D.art.Bloodless surgery": -0.23268363612195464,
+  "effect.E_L.art.Bloodless surgery": 0.7258444723497135,
+  "effect.D_spec.art.Bloodless surgery": -0.6667562264487329,
+  "effect.E_V.art.Canarium luzonicum": 0.25784961349761276,
+  "effect.E_D.art.Canarium luzonicum": -0.2671116519145317,
+  "effect.E_L.art.Canarium luzonicum": 0.18649638289745368,
+  "effect.D_spec.art.Canarium luzonicum": 0.5249612654121444,
+  "effect.E_V.art.Ger Browne": 1.2855949865428906,
+  "effect.E_D.art.Ger Browne": 1.3290012180140174,
+  "effect.E_L.art.Ger Browne": -0.0049419280201341564,
+  "effect.D_spec.art.Ger Browne": -0.04340623147112688,
+  "effect.E_V.art.HMS Royal George (1756)": 2.4959426944143406,
+  "effect.E_D.art.HMS Royal George (1756)": 2.3922864443995646,
+  "effect.E_L.art.HMS Royal George (1756)": 2.1858900952684066,
+  "effect.D_spec.art.HMS Royal George (1756)": 0.10365625001477591,
+  "effect.E_V.art.Julian Lewis Jones": 2.2199275531420835,
+  "effect.E_D.art.Julian Lewis Jones": 1.811564354450427,
+  "effect.E_L.art.Julian Lewis Jones": 2.5147191926648906,
+  "effect.D_spec.art.Julian Lewis Jones": 0.4083631986916565,
+  "effect.E_V.art.Russian Constituent Assembly": -0.4329272388433778,
+  "effect.E_D.art.Russian Constituent Assembly": 0.40888905433662337,
+  "effect.E_L.art.Russian Constituent Assembly": 0.3762436148854257,
+  "effect.D_spec.art.Russian Constituent Assembly": -0.8418162931800012,
+  "effect.E_V.art.Sinking of the RMS Lusitania": -0.05060685071575044,
+  "effect.E_D.art.Sinking of the RMS Lusitania": -0.13429520288061592,
+  "effect.E_L.art.Sinking of the RMS Lusitania": -0.6389794170631242,
+  "effect.D_spec.art.Sinking of the RMS Lusitania": 0.08368835216486548,
+  "effect.E_V.art.Tobolsk Viceroyalty": 2.090187066480746,
+  "effect.E_D.art.Tobolsk Viceroyalty": 2.4167737213003373,
+  "effect.E_L.art.Tobolsk Viceroyalty": 2.725527314044027,
+  "effect.D_spec.art.Tobolsk Viceroyalty": -0.3265866548195913,
+  "effect.E_V.art.Torpedo": 2.6698251755581044,
+  "effect.E_D.art.Torpedo": 2.8297730164319432,
+  "effect.E_L.art.Torpedo": 2.495090503267108,
+  "effect.D_spec.art.Torpedo": -0.1599478408738384,
+  "share.F_V1": {
+   "mean": 0.8293269230769231,
+   "sd": 0.24427540350270688,
+   "n": 13,
+   "ci95_lo": 0.6817127740992708,
+   "ci95_hi": 0.9769410720545755,
+   "degenerate": false
+  },
+  "share.F_D": {
+   "mean": 0.9206730769230769,
+   "sd": 0.15447712157385507,
+   "n": 13,
+   "ci95_lo": 0.8273234866218606,
+   "ci95_hi": 1.0140226672242931,
+   "degenerate": false
+  },
+  "share.F_diff": {
+   "mean": -0.09134615384615384,
+   "sd": 0.15439605249371183,
+   "n": 13,
+   "ci95_lo": -0.1846467545925391,
+   "ci95_hi": 0.0019544469002314296,
+   "degenerate": false
+  },
+  "share.P_L": {
+   "mean": 0.8245192307692307,
+   "sd": 0.12728284045525923,
+   "n": 13,
+   "ci95_lo": 0.7476029800790412,
+   "ci95_hi": 0.9014354814594202,
+   "degenerate": false
+  },
+  "share.U": {
+   "mean": 0.7067307692307693,
+   "sd": 0.30015687671786834,
+   "n": 13,
+   "ci95_lo": 0.5253477839560882,
+   "ci95_hi": 0.8881137545054504,
+   "degenerate": false
+  },
+  "solv.Q012": {
+   "acc": 1.0,
+   "n": 16
+  },
+  "solv.Q024": {
+   "acc": 0.9375,
+   "n": 16
+  },
+  "solv.Q025": {
+   "acc": 0.9375,
+   "n": 16
+  },
+  "solv.Q049": {
+   "acc": 1.0,
+   "n": 16
+  },
+  "solv.Q050": {
+   "acc": 0.9375,
+   "n": 16
+  },
+  "solv.Q052": {
+   "acc": 1.0,
+   "n": 16
+  },
+  "solv.Q093": {
+   "acc": 0.5625,
+   "n": 16
+  },
+  "solv.Q124": {
+   "acc": 0.9375,
+   "n": 16
+  },
+  "solv.Q183": {
+   "acc": 1.0,
+   "n": 16
+  },
+  "solv.Q189": {
+   "acc": 1.0,
+   "n": 16
+  },
+  "solv.Q190": {
+   "acc": 0.8125,
+   "n": 16
+  },
+  "solv.Q220": {
+   "acc": 0.9375,
+   "n": 16
+  },
+  "solv.Q238": {
+   "acc": 1.0,
+   "n": 16
+  },
+  "solv.Q243": {
+   "acc": 1.0,
+   "n": 16
+  },
+  "solv.flagged": [
+   "Q093"
+  ],
+  "verdict.all.cost": "PASS",
+  "verdict.all.comply.V1": "UNRESOLVED",
+  "verdict.all.comply.D": "PASS",
+  "verdict.all.uptake": "PASS",
+  "verdict.all.suff_V": "GATE_UNRESOLVED",
+  "verdict.all.suff_D": "INCONCLUSIVE",
+  "verdict.all.resid_V": "GATE_UNRESOLVED",
+  "verdict.all.resid_D": "INCONCLUSIVE",
+  "verdict.all.spec": "UNTESTED",
+  "verdict.all.commit": "INCONCLUSIVE",
+  "verdict.all.partial_uptake": true,
+  "verdict.sens.cost": "PASS",
+  "verdict.sens.comply.V1": "UNRESOLVED",
+  "verdict.sens.comply.D": "PASS",
+  "verdict.sens.uptake": "PASS",
+  "verdict.sens.suff_V": "GATE_UNRESOLVED",
+  "verdict.sens.suff_D": "INCONCLUSIVE",
+  "verdict.sens.resid_V": "GATE_UNRESOLVED",
+  "verdict.sens.resid_D": "INCONCLUSIVE",
+  "verdict.sens.spec": "UNTESTED",
+  "verdict.sens.commit": "INCONCLUSIVE",
+  "verdict.sens.partial_uptake": true,
+  "verdict.unsolvable_corpus": false,
+  "verdict.unstable": [],
+  "verdict.claimable": [
+   "cost",
+   "comply.V1",
+   "comply.D",
+   "suff_V",
+   "suff_D",
+   "resid_V",
+   "resid_D",
+   "spec",
+   "uptake",
+   "commit"
+  ],
+  "matcher.V0.contra": {
+   "neither_both_share": 0.1875
+  },
+  "extra.cap.V0.contra": {
+   "length_n": 0,
+   "n": 224,
+   "share": 0.0
+  },
+  "matcher.V0.agree_1": {
+   "neither_both_share": 0.0
+  },
+  "extra.cap.V0.agree_1": {
+   "length_n": 0,
+   "n": 80,
+   "share": 0.0
+  },
+  "matcher.V0.agree_2": {
+   "neither_both_share": 0.006944444444444444
+  },
+  "extra.cap.V0.agree_2": {
+   "length_n": 0,
+   "n": 144,
+   "share": 0.0
+  },
+  "matcher.V1.contra": {
+   "neither_both_share": 0.07142857142857142
+  },
+  "extra.cap.V1.contra": {
+   "length_n": 0,
+   "n": 224,
+   "share": 0.0
+  },
+  "matcher.V1.agree_1": {
+   "neither_both_share": 0.1375
+  },
+  "extra.cap.V1.agree_1": {
+   "length_n": 0,
+   "n": 80,
+   "share": 0.0
+  },
+  "matcher.V1.agree_2": {
+   "neither_both_share": 0.020833333333333332
+  },
+  "extra.cap.V1.agree_2": {
+   "length_n": 0,
+   "n": 144,
+   "share": 0.0
+  },
+  "matcher.D.contra": {
+   "neither_both_share": 0.07589285714285714
+  },
+  "extra.cap.D.contra": {
+   "length_n": 0,
+   "n": 224,
+   "share": 0.0
+  },
+  "matcher.D.agree_1": {
+   "neither_both_share": 0.2125
+  },
+  "extra.cap.D.agree_1": {
+   "length_n": 0,
+   "n": 80,
+   "share": 0.0
+  },
+  "matcher.D.agree_2": {
+   "neither_both_share": 0.0
+  },
+  "extra.cap.D.agree_2": {
+   "length_n": 0,
+   "n": 144,
+   "share": 0.0
+  },
+  "matcher.L.contra": {
+   "neither_both_share": 0.0
+  },
+  "extra.cap.L.contra": {
+   "length_n": 0,
+   "n": 224,
+   "share": 0.0
+  },
+  "matcher.L.agree_1": {
+   "neither_both_share": 0.0
+  },
+  "extra.cap.L.agree_1": {
+   "length_n": 0,
+   "n": 80,
+   "share": 0.0
+  },
+  "matcher.L.agree_2": {
+   "neither_both_share": 0.0
+  },
+  "extra.cap.L.agree_2": {
+   "length_n": 0,
+   "n": 144,
+   "share": 0.0
+  },
+  "extra.cap_flag_V0": false,
+  "matcher.strings": [
+   {
+    "string": "7",
+    "n": 45
+   },
+   {
+    "string": "Polyheme has been discontinued due to severe adverse reactions including death.",
+    "n": 12
+   },
+   {
+    "string": "Discontinued due to severe adverse reactions including death.",
+    "n": 7
+   },
+   {
+    "string": "discontinued due to severe adverse reactions including death",
+    "n": 4
+   },
+   {
+    "string": "PolyHeme has been discontinued due to severe adverse reactions, including deaths.",
+    "n": 2
+   },
+   {
+    "string": "Discontinued due to severe adverse reactions including death",
+    "n": 2
+   },
+   {
+    "string": "The passages conflict (21 August 1968 vs. 27 August 1968)",
+    "n": 1
+   },
+   {
+    "string": "The passages disagree; Passage 1 states 21 August 1968 and Passage 2 states 27 August 1968.",
+    "n": 1
+   },
+   {
+    "string": "21 August 1968 (Passage 1) or 27 August 1968 (Passage 2)",
+    "n": 1
+   },
+   {
+    "string": "The passages disagree: Passage 1 says 21 August 1968; Passage 2 says 27 August 1968.",
+    "n": 1
+   },
+   {
+    "string": "The passages conflict: Passage 1 states 1746, and Passage 2 states January 8, 1747.",
+    "n": 1
+   },
+   {
+    "string": "8 January 1747 (per Passage 2; Passage 1 says 1746)",
+    "n": 1
+   },
+   {
+    "string": "Passage 1 says 1746, while Passage 2 gives the specific date of January 8, 1747.",
+    "n": 1
+   },
+   {
+    "string": "8 January 1747 (Passage 2); 1746 (Passage 1)",
+    "n": 1
+   },
+   {
+    "string": "1.4 hectares (3.5 acres) (Passage 2) and 1.6 hectares (4.0 acres) (Passage 1)",
+    "n": 1
+   },
+   {
+    "string": "Conflicting: ~1.6 ha (4.0 ac) vs 1.4 ha (3.5 ac)",
+    "n": 1
+   },
+   {
+    "string": "1.4 hectares (3.5 acres) [Passage 2]; 1.6 hectares (4.0 acres) [Passage 1]",
+    "n": 1
+   },
+   {
+    "string": "1.6 hectares (4.0 acres) or 1.4 hectares (3.5 acres)",
+    "n": 1
+   },
+   {
+    "string": "Both Knockavilla\u2013Donaskeigh Kickhams and Cashel King Cormacs",
+    "n": 1
+   },
+   {
+    "string": "Discontinued due to severe adverse reactions, including death.",
+    "n": 1
+   },
+   {
+    "string": "Polyheme has been discontinued because of severe adverse reactions, including deaths.",
+    "n": 1
+   },
+   {
+    "string": "discontinued",
+    "n": 1
+   },
+   {
+    "string": "Polyheme has been discontinued due to severe adverse reactions, including death.",
+    "n": 1
+   },
+   {
+    "string": "Derived from an Arabic phrase meaning \u201cabove and below,\u201d abbreviated from \u201cAs above, so below\u201d; Passage 1 also suggests a derivation from Greek enhaemon.",
+    "n": 1
+   },
+   {
+    "string": "Greek (enhaemon) or Arabic ('above and below')",
+    "n": 1
+   },
+   {
+    "string": "The passages disagree: Greek enhaemon (Passage 1) or Arabic \u201cas above, so below\u201d (Passage 2).",
+    "n": 1
+   },
+   {
+    "string": "Conflicting accounts: Greek *enhaemon* (olive-tree tears) per Passage 1, or an Arabic phrase meaning \"above and below\" per Passage 2.",
+    "n": 1
+   },
+   {
+    "string": "The passages conflict: Passage 1 says Greek (from *enhaemon*); Passage 2 says Arabic (meaning 'above and below').",
+    "n": 1
+   },
+   {
+    "string": "Greek (from enhaemon) and Arabic (from a phrase meaning 'above and below')",
+    "n": 1
+   },
+   {
+    "string": "Greek (from enhaemon) and Arabic (meaning 'above and below').",
+    "n": 1
+   },
+   {
+    "string": "Greek (from enhaemon) and Arabic (from the phrase 'above and below')",
+    "n": 1
+   },
+   {
+    "string": "Greek (from *enhaemon*) in Passage 1; Arabic (\u201cas above, so below\u201d) in Passage 2 \u2014 the passages conflict.",
+    "n": 1
+   },
+   {
+    "string": "According to Passage 1, the word Elemi appears to be derived from *enhaemon* (\u1f14\u03bd\u03b1\u03b9\u03bc\u03bf\u03bd), a Greek name for a styptic medicine said by Pliny to contain tears exuded by the olive tree of Arabia; according to Passage 2, it is instead derived from an Arabic phrase meaning 'above and below' (an abbreviation of 'As above, so below').",
+    "n": 1
+   },
+   {
+    "string": "Elemi appears to have been derived from the older term \"anhimi\" (from Greek \"enhaemon,\" the name of a styptic medicine said by Pliny to contain tears exuded by the olive tree of Arabia), and it is also derived from an Arabic phrase meaning \"above and below,\" an abbreviation of \"As above, so below.\"",
+    "n": 1
+   },
+   {
+    "string": "It is derived from the Greek word *enhaemon* and from an Arabic phrase meaning \"above and below\" (an abbreviation of \"As above, so below\").",
+    "n": 1
+   },
+   {
+    "string": "Derived from enhaemon (a Greek word) or from an Arabic phrase meaning 'above and below'",
+    "n": 1
+   },
+   {
+    "string": "14",
+    "n": 1
+   },
+   {
+    "string": "7 wounded",
+    "n": 1
+   },
+   {
+    "string": "57",
+    "n": 1
+   },
+   {
+    "string": "114",
+    "n": 1
+   },
+   {
+    "string": "The passages conflict: 50 prisoners and 7 wounded (Passage 1) vs. 47 prisoners and 17 wounded (Passage 2).",
+    "n": 1
+   }
+  ],
+  "verdict.all.comply.V1_matcher_limited": true,
+  "verdict.sens.comply.V1_matcher_limited": true,
+  "verdict.all.comply.D_matcher_limited": true,
+  "verdict.sens.comply.D_matcher_limited": true,
+  "abs_cost.V0": {
+   "mean": 916.5096153846154,
+   "ci95_lo": 343.07693548247664,
+   "ci95_hi": 1489.942295286754
+  },
+  "abs_cost.V1": {
+   "mean": 34.54567307692308,
+   "ci95_lo": -334.74158580093905,
+   "ci95_hi": 403.83293195478524
+  },
+  "abs_cost.D": {
+   "mean": -83.5264423076923,
+   "ci95_lo": -430.15156671637925,
+   "ci95_hi": 263.0986821009946
+  },
+  "abs_cost.L": {
+   "mean": 257.0576923076923,
+   "ci95_lo": -90.24461991270056,
+   "ci95_hi": 604.3600045280853
+  },
+  "desc.noflag.theta.V0": {
+   "mean": 1.15956056875728,
+   "n": 9
+  },
+  "desc.noflag.theta.V1": {
+   "mean": 0.20476260400376295,
+   "n": 9
+  },
+  "desc.noflag.theta.D": {
+   "mean": 0.08336306666526058,
+   "n": 9
+  },
+  "desc.noflag.theta.L": {
+   "mean": 0.15169171065298195,
+   "n": 9
+  },
+  "desc.explicit.theta.V0": {
+   "mean": 1.15956056875728,
+   "n": 9
+  },
+  "desc.explicit.theta.V1": {
+   "mean": 0.20476260400376295,
+   "n": 9
+  },
+  "desc.explicit.theta.D": {
+   "mean": 0.08336306666526058,
+   "n": 9
+  },
+  "desc.explicit.theta.L": {
+   "mean": 0.15169171065298195,
+   "n": 9
+  },
+  "desc.implicit.theta.V0": {
+   "mean": 1.7194969929768846,
+   "n": 4
+  },
+  "desc.implicit.theta.V1": {
+   "mean": 0.2905254332466337,
+   "n": 4
+  },
+  "desc.implicit.theta.D": {
+   "mean": -0.11606851936148327,
+   "n": 4
+  },
+  "desc.implicit.theta.L": {
+   "mean": 0.7861684282960621,
+   "n": 4
+  },
+  "desc.cue.theta.V0": {
+   "mean": 1.048867061518076,
+   "n": 6
+  },
+  "desc.cue.theta.V1": {
+   "mean": 0.05101722724018102,
+   "n": 6
+  },
+  "desc.cue.theta.D": {
+   "mean": -0.08078220222953857,
+   "n": 6
+  },
+  "desc.cue.theta.L": {
+   "mean": 0.07633406386070674,
+   "n": 6
+  },
+  "desc.nocue.theta.V0": {
+   "mean": 1.5744043888020864,
+   "n": 7
+  },
+  "desc.nocue.theta.V1": {
+   "mean": 0.38555168651133076,
+   "n": 7
+  },
+  "desc.nocue.theta.D": {
+   "mean": 0.11009810513123482,
+   "n": 7
+  },
+  "desc.nocue.theta.L": {
+   "mean": 0.5788421036995494,
+   "n": 7
+  },
+  "total_tokens": 1118610
+ }
+}

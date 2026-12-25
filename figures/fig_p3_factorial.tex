@@ -1,0 +1,55 @@
+% Values: figs/data/p3_factorial.csv (results/p3_A_simple.json), printed in Table tab:p3.
+\providecommand{\condpt}[6]{% style (full|half), color, row, estimate, 95% lower, 95% upper
+  \addplot[pci,draw=#2,mark=none,forget plot] coordinates {(#5,#3) (#6,#3)};%
+  \addplot[cond#1=#2,forget plot] coordinates {(#4,#3)};}
+\pgfplotsset{%
+  condfull/.style={only marks,mark=*,mark size=2.2pt,mark options={fill=#1,draw=white,line width=0.4pt}},
+  condhalf/.style={only marks,mark=halfcircle*,mark size=2.2pt,mark options={fill=cDecide,mark color=cClaim,draw=white,line width=0.4pt}}}
+\begin{figure}[t]
+\centering
+\begin{papergraphic}
+\begin{tikzpicture}[paperfigure]
+\begin{groupplot}[paper,
+group style={group size=3 by 1,horizontal sep=0.35cm,y descriptions at=edge left},
+width=2.95cm,height=2.1cm,scale only axis,
+xmode=log,log ticks with fixed point,xminorticks=false,xmin=0.8,xmax=4.6,xtick={1,2,3,4},xticklabels={1,2,3,4},
+ymin=-0.5,ymax=2.5,y dir=reverse,ytick={0,1,2},
+yticklabels={declarative decision / command,command with claim / command,claim alone / declarative decision},
+yticklabel style={text=black!85,anchor=mid east},ytick style={draw=none},y axis line style={draw=none},
+title style={at={(0,1)},anchor=base west,yshift=4.5pt,inner sep=0pt},
+clip=true,clip mode=individual,clip marker paths=false,set layers=standard]
+\nextgroupplot[title={Qwen3.8-27B}]
+\draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,2.5);
+\begin{pgfonlayer}{axis background}\draw[gridc,line width=0.5pt] (axis cs:0.8,0.5)--(axis cs:4.6,0.5) (axis cs:0.8,1.5)--(axis cs:4.6,1.5);\end{pgfonlayer}
+\node[anchor=mid west,font=\figfont,text=txgray,inner sep=0pt] at (axis cs:1.2,0) {same cost};
+\condpt{full}{cDecide}{-0.19}{1.0546}{1.0272}{1.0828}% a
+\condpt{full}{cDecide}{0.19}{1.0174}{0.9770}{1.0594}% b
+\condpt{half}{cDecide}{0.81}{1.2668}{1.1900}{1.3486}% a
+\condpt{half}{cDecide}{1.19}{1.1861}{1.1275}{1.2477}% b
+\condpt{full}{cClaim}{1.81}{1.5476}{1.4519}{1.6496}% a
+\condpt{full}{cClaim}{2.19}{1.9271}{1.7463}{2.1268}% b
+\nextgroupplot[title={gpt-oss-20b}]
+\draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,2.5);
+\begin{pgfonlayer}{axis background}\draw[gridc,line width=0.5pt] (axis cs:0.8,0.5)--(axis cs:4.6,0.5) (axis cs:0.8,1.5)--(axis cs:4.6,1.5);\end{pgfonlayer}
+\condpt{full}{cDecide}{-0.19}{0.9979}{0.9473}{1.0512}% a
+\condpt{full}{cDecide}{0.19}{0.9257}{0.8682}{0.9870}% b
+\condpt{half}{cDecide}{0.81}{1.1081}{1.0299}{1.1922}% a
+\condpt{half}{cDecide}{1.19}{1.1066}{1.0266}{1.1930}% b
+\condpt{full}{cClaim}{1.81}{3.2774}{2.9854}{3.5979}% a
+\condpt{full}{cClaim}{2.19}{3.7096}{3.3325}{4.1295}% b
+\nextgroupplot[title={gpt-oss-120b}]
+\draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,2.5);
+\begin{pgfonlayer}{axis background}\draw[gridc,line width=0.5pt] (axis cs:0.8,0.5)--(axis cs:4.6,0.5) (axis cs:0.8,1.5)--(axis cs:4.6,1.5);\end{pgfonlayer}
+\condpt{full}{cDecide}{-0.19}{1.0259}{0.9712}{1.0838}% a
+\condpt{full}{cDecide}{0.19}{1.0140}{0.9637}{1.0670}% b
+\condpt{half}{cDecide}{0.81}{0.9590}{0.9086}{1.0121}% a
+\condpt{half}{cDecide}{1.19}{1.0223}{0.9600}{1.0887}% b
+\condpt{full}{cClaim}{1.81}{1.9191}{1.7902}{2.0572}% a
+\condpt{full}{cClaim}{2.19}{1.6299}{1.5105}{1.7588}% b
+\end{groupplot}
+\node[anchor=north,font=\figfont,text=black!85,inner sep=0pt] at ($(group c1r1.south west)!0.5!(group c3r1.south east)+(0,-17pt)$) {Completion-token ratio A / B (log scale)};
+\end{tikzpicture}
+\end{papergraphic}
+\caption{\takeaway{Replacing a decision with a source claim costs 1.55--3.71 times as much, and a decision costs about the same in either grammatical form.} Marks are cost ratios between factorial cells on the 47 articles, with 95\% intervals, wording a above wording b. Point estimates span 0.93--1.05 in the first row and 0.96--1.27 in the second. The last row both adds the operative-source claim and removes the reporting decision, and every interval there lies above 1. The factorial has no agreeing or unresolved arm (Table~\ref{tab:p3}).}
+\label{fig:p3}
+\end{figure}

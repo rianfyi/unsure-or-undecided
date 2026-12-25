@@ -1,0 +1,74 @@
+% Figure 2. All values and intervals from unchanged figs/data/reasoning_split.csv (printed in Appendix Table tab:app-split).
+\providecommand{\figseven}{\sffamily\fontsize{8}{9.6}\selectfont}
+\providecommand{\figgeq}{\raisebox{0.7pt}{\scalebox{0.88}{$\geq$}}\kern0.6pt}
+\begin{figure}[t]
+\centering
+\begin{papergraphic}
+\begin{tikzpicture}[paperfigure]
+\begin{groupplot}[paper,group style={group size=3 by 1,horizontal sep=0.42cm},
+  width=3.78cm,height=3.45cm,scale only axis,xmode=log,
+  xmin=0.5,xmax=420,xtick={1,10,100},xticklabels={1,10,100},
+  ymin=-0.95,ymax=5.5,y dir=reverse,ytick={0,1,2,3,4,5},yticklabels={},
+  y axis line style={draw=none},ytick style={draw=none},
+  tick label style={font=\figseven},yticklabel style={text=black!85},
+  title style={anchor=base west,at={(0,1)},yshift=3pt,inner sep=0pt},set layers=standard,
+  split/.style={/pgfplots/pdot,color=cUnres},
+  splitw/.style={/pgfplots/pdothollow,color=cUnres,mark options={fill=white,draw=cUnres,line width=0.8pt}},
+  bound/.style={only marks,mark=triangle*,mark size=3.1pt,color=cUnres,mark options={rotate=-90,draw=white,line width=0.3pt}}]
+\nextgroupplot[title={a\enspace Answer tokens},yticklabels={Qwen INT4,Qwen bf16,gpt-oss-20b,Nemotron,Olmo-32B,K2}]
+\begin{pgfonlayer}{axis background}\draw[gridc,line width=0.5pt] (axis cs:0.5,0.5)--(axis cs:420,0.5) (axis cs:0.5,1.5)--(axis cs:420,1.5) (axis cs:0.5,2.5)--(axis cs:420,2.5) (axis cs:0.5,3.5)--(axis cs:420,3.5) (axis cs:0.5,4.5)--(axis cs:420,4.5);\end{pgfonlayer}
+\draw[/pgfplots/refline] (axis cs:1,-0.62)--(axis cs:1,5.5);
+\node[font=\figseven,text=txgray,anchor=base,inner sep=0pt] at (axis cs:1,-0.68) {agreeing};
+\addplot[split,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(2.1118,-0.2) += (0.289,0) -= (0.2542,0)};
+\addplot[splitw,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.3604,0.2) += (0.2522,0) -= (0.2127,0)};
+\addplot[split,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(2.2711,0.8) += (0.2927,0) -= (0.2592,0)};
+\addplot[splitw,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.4131,1.2) += (0.2988,0) -= (0.2466,0)};
+\addplot[split,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(0.9274,1.8) += (0.1284,0) -= (0.1128,0)};
+\addplot[splitw,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.3902,2.2) += (0.2923,0) -= (0.2415,0)};
+\addplot[split,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(0.7297,2.8) += (0.1007,0) -= (0.0885,0)};
+\addplot[splitw,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(0.9028,3.2) += (0.1292,0) -= (0.113,0)};
+\addplot[split,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(0.9838,3.8) += (0.0306,0) -= (0.0297,0)};
+\addplot[splitw,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.0066,4.2) += (0.0376,0) -= (0.0362,0)};
+\addplot[split,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(0.8679,4.8) += (0.219,0) -= (0.1749,0)};
+\addplot[splitw,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(1.726,5.2) += (0.5416,0) -= (0.4123,0)};
+\node[font=\figseven,text=cUnres,anchor=west,inner sep=0pt] at (axis cs:3.6,-0.23) {constructed notes};
+\node[font=\figseven,text=cUnres,anchor=west,inner sep=0pt] at (axis cs:3.6,0.27) {Wikipedia};
+\nextgroupplot[title={b\enspace Reasoning tokens}]
+\begin{pgfonlayer}{axis background}\draw[gridc,line width=0.5pt] (axis cs:0.5,0.5)--(axis cs:420,0.5) (axis cs:0.5,1.5)--(axis cs:420,1.5) (axis cs:0.5,2.5)--(axis cs:420,2.5) (axis cs:0.5,3.5)--(axis cs:420,3.5) (axis cs:0.5,4.5)--(axis cs:420,4.5);\end{pgfonlayer}
+\draw[/pgfplots/refline] (axis cs:1,-0.62)--(axis cs:1,5.5);
+\addplot[split,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(61.4905,-0.2) += (23.3224,0) -= (16.9091,0)};
+\addplot[splitw,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(16.6223,0.2) += (17.7353,0) -= (8.5804,0)};
+\addplot[split,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(55.2638,0.8) += (18.0172,0) -= (13.5874,0)};
+\addplot[splitw,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(10.8886,1.2) += (10.201,0) -= (5.2668,0)};
+\addplot[split,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(10.8158,1.8) += (2.8424,0) -= (2.2509,0)};
+\addplot[splitw,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(3.8755,2.2) += (1.5108,0) -= (1.0871,0)};
+\addplot[split,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(5.9139,2.8) += (2.2704,0) -= (1.6406,0)};
+\addplot[splitw,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(2.1854,3.2) += (0.737,0) -= (0.5511,0)};
+\addplot[split,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(4.432,3.8) += (0.9955,0) -= (0.8129,0)};
+\addplot[splitw,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(3.0457,4.2) += (1.4417,0) -= (0.9785,0)};
+\addplot[bound,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(187.0103,4.8) += (120.9932,0) -= (73.4634,0)};
+\node[font=\figseven,text=cUnres,anchor=east,inner sep=0pt] at (axis cs:99.9213,4.8) {\figgeq187};
+\addplot[splitw,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(6.0733,5.2) += (3.7818,0) -= (2.3306,0)};
+\nextgroupplot[title={c\enspace All completion tokens}]
+\begin{pgfonlayer}{axis background}\draw[gridc,line width=0.5pt] (axis cs:0.5,0.5)--(axis cs:420,0.5) (axis cs:0.5,1.5)--(axis cs:420,1.5) (axis cs:0.5,2.5)--(axis cs:420,2.5) (axis cs:0.5,3.5)--(axis cs:420,3.5) (axis cs:0.5,4.5)--(axis cs:420,4.5);\end{pgfonlayer}
+\draw[/pgfplots/refline] (axis cs:1,-0.62)--(axis cs:1,5.5);
+\addplot[split,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(57.4228,-0.2) += (20.9426,0) -= (15.3458,0)};
+\addplot[splitw,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(15.2283,0.2) += (15.6403,0) -= (7.7158,0)};
+\addplot[split,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(51.5224,0.8) += (16.2009,0) -= (12.3253,0)};
+\addplot[splitw,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(10.0334,1.2) += (9.0821,0) -= (4.767,0)};
+\addplot[split,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(10.5002,1.8) += (2.7147,0) -= (2.1571,0)};
+\addplot[splitw,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(3.7264,2.2) += (1.4089,0) -= (1.0224,0)};
+\addplot[split,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(5.5796,2.8) += (2.1083,0) -= (1.5301,0)};
+\addplot[splitw,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(2.0425,3.2) += (0.6209,0) -= (0.4762,0)};
+\addplot[split,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(4.3856,3.8) += (0.976,0) -= (0.7983,0)};
+\addplot[splitw,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(2.9902,4.2) += (1.3891,0) -= (0.9485,0)};
+\addplot[bound,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(176.2034,4.8) += (110.8207,0) -= (68.0325,0)};
+\node[font=\figseven,text=cUnres,anchor=east,inner sep=0pt] at (axis cs:95.1903,4.8) {\figgeq176};
+\addplot[splitw,error bars/.cd,x dir=both,x explicit,error bar style={/pgfplots/pci},error mark={}] coordinates {(5.8462,5.2) += (3.5591,0) -= (2.2123,0)};
+\end{groupplot}
+\node[anchor=north,font=\figseven,inner sep=0pt] at ($(group c2r1.south)+(0,-15.5pt)$) {Tokens on conflicting items, relative to agreeing controls (log scale)};
+\end{tikzpicture}
+\end{papergraphic}
+\caption{\takeaway{The conflict premium sits in reasoning, while answer-token ratios stay within 0.73--2.27.} Points are unresolved ratios to agreeing controls (32 notes, 23 articles), with 95\% intervals. Triangles mark censored K2 lower bounds.}
+\label{fig:reasoning-split}
+\end{figure}

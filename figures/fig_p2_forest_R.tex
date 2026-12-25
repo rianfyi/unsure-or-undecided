@@ -1,0 +1,126 @@
+\definecolor{ForestQwen}{HTML}{0072B2}
+\definecolor{ForestOSS20}{HTML}{E69F00}
+\definecolor{ForestOlmo}{HTML}{D55E00}
+\definecolor{ForestOSS120}{HTML}{882255}
+
+% Keep source rows intact. Only the N8 display coordinates are reversed to
+% present permission / assertion rather than assertion / permission.
+\newcommand{\ForestSeriesForward}[6]{%
+  \addplot+[
+    only marks,mark=#3,mark size=2.8pt,color=#4,
+    mark options={fill=#4,draw=black!70,line width=0.5pt},
+    forget plot,
+    error bars/.cd,x dir=both,x explicit,
+    error bar style={draw=black!65,line width=0.7pt},
+    error mark=|,error mark options={mark size=1.5pt,line width=0.7pt}
+  ] table[
+    col sep=comma,x=theta,
+    y expr={5-\thisrow{ypos}-#2},
+    x error plus expr={\thisrow{ub}-\thisrow{theta}},
+    x error minus expr={\thisrow{theta}-\thisrow{lb}},
+    restrict expr to domain={\thisrow{ypos}}{#5:#6}
+  ]{#1};%
+}
+\newcommand{\ForestSeriesReverse}[6]{%
+  \addplot+[
+    only marks,mark=#3,mark size=2.8pt,color=#4,
+    mark options={fill=#4,draw=black!70,line width=0.5pt},
+    forget plot,
+    error bars/.cd,x dir=both,x explicit,
+    error bar style={draw=black!65,line width=0.7pt},
+    error mark=|,error mark options={mark size=1.5pt,line width=0.7pt}
+  ] table[
+    col sep=comma,
+    x expr={-\thisrow{theta}},
+    y expr={5-\thisrow{ypos}-#2},
+    x error plus expr={\thisrow{theta}-\thisrow{lb}},
+    x error minus expr={\thisrow{ub}-\thisrow{theta}},
+    restrict expr to domain={\thisrow{ypos}}{#5:#6}
+  ]{#1};%
+}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=\dimexpr 1.0\linewidth-38pt\relax,height=3.0in,
+  xmin=-1.7,xmax=1.7,
+  xtick={-1.6094,-0.6931,0,0.6931,1.6094},
+  xticklabels={0.2,0.5,1,2,5},
+  xlabel={Cost ratio (first phrase / second phrase; log scale)},
+  ymin=-0.58,ymax=5.58,
+  ytick={5,4,3,2,1,0},
+  yticklabels={
+    \shortstack{permission / command\\wording A},
+    \shortstack{permission / command\\wording B},
+    \shortstack{permission / assertion\\wording A},
+    \shortstack{permission / assertion\\wording B},
+    \shortstack{assertion / command\\wording A},
+    \shortstack{assertion / command\\wording B}
+  },
+  title={Reasoning-token cost ratios across 47 articles},
+  title style={font=\bfseries\fontsize{9pt}{10pt}\selectfont},
+  label style={font=\fontsize{8.5pt}{9.5pt}\selectfont},
+  tick label style={font=\fontsize{7.5pt}{8.5pt}\selectfont},
+  axis lines=left,
+  axis line style={draw=black!80,line width=0.9pt},
+  x axis line style={draw=black!80,line width=0.9pt,arrows=-},
+  y axis line style={draw=black!80,line width=0.9pt,arrows=-},
+  tick style={draw=black!80,line width=0.9pt},
+  xmajorgrids,ymajorgrids,
+  grid style={draw=gray!15,line width=0.3pt},
+  legend style={
+    at={(0.5,-0.18)},anchor=north,legend columns=3,
+    draw=none,font=\fontsize{7.5pt}{8.5pt}\selectfont,
+    column sep=0.16in,row sep=1pt
+  },
+  clip=false
+]
+\addplot[draw=gray!60,densely dashed,line width=0.9pt,forget plot]
+  coordinates {(0,-0.58) (0,5.58)};
+\node[anchor=south west,text=gray!60,font=\fontsize{7.5pt}{8.5pt}\selectfont]
+  at (axis cs:0.03,5.42) {1$\times$};
+
+% Model color is fixed across rows; circle/square distinguishes wording A/B.
+\ForestSeriesForward{figs/data/forest_Qwen3827BINT4_R.csv}{0.27}{*}{ForestQwen}{0}{0}
+\ForestSeriesForward{figs/data/forest_Qwen3827BINT4_R.csv}{0.27}{square*}{ForestQwen}{1}{1}
+\ForestSeriesReverse{figs/data/forest_Qwen3827BINT4_R.csv}{0.27}{*}{ForestQwen}{2}{2}
+\ForestSeriesReverse{figs/data/forest_Qwen3827BINT4_R.csv}{0.27}{square*}{ForestQwen}{3}{3}
+\ForestSeriesForward{figs/data/forest_Qwen3827BINT4_R.csv}{0.27}{*}{ForestQwen}{4}{4}
+\ForestSeriesForward{figs/data/forest_Qwen3827BINT4_R.csv}{0.27}{square*}{ForestQwen}{5}{5}
+\ForestSeriesForward{figs/data/forest_gptoss20b_R.csv}{0.09}{*}{ForestOSS20}{0}{0}
+\ForestSeriesForward{figs/data/forest_gptoss20b_R.csv}{0.09}{square*}{ForestOSS20}{1}{1}
+\ForestSeriesReverse{figs/data/forest_gptoss20b_R.csv}{0.09}{*}{ForestOSS20}{2}{2}
+\ForestSeriesReverse{figs/data/forest_gptoss20b_R.csv}{0.09}{square*}{ForestOSS20}{3}{3}
+\ForestSeriesForward{figs/data/forest_gptoss20b_R.csv}{0.09}{*}{ForestOSS20}{4}{4}
+\ForestSeriesForward{figs/data/forest_gptoss20b_R.csv}{0.09}{square*}{ForestOSS20}{5}{5}
+\ForestSeriesForward{figs/data/forest_Olmo37BThink_R.csv}{-0.09}{*}{ForestOlmo}{0}{0}
+\ForestSeriesForward{figs/data/forest_Olmo37BThink_R.csv}{-0.09}{square*}{ForestOlmo}{1}{1}
+\ForestSeriesReverse{figs/data/forest_Olmo37BThink_R.csv}{-0.09}{*}{ForestOlmo}{2}{2}
+\ForestSeriesReverse{figs/data/forest_Olmo37BThink_R.csv}{-0.09}{square*}{ForestOlmo}{3}{3}
+\ForestSeriesForward{figs/data/forest_Olmo37BThink_R.csv}{-0.09}{*}{ForestOlmo}{4}{4}
+\ForestSeriesForward{figs/data/forest_Olmo37BThink_R.csv}{-0.09}{square*}{ForestOlmo}{5}{5}
+\ForestSeriesForward{figs/data/forest_gptoss120b_R.csv}{-0.27}{*}{ForestOSS120}{0}{0}
+\ForestSeriesForward{figs/data/forest_gptoss120b_R.csv}{-0.27}{square*}{ForestOSS120}{1}{1}
+\ForestSeriesReverse{figs/data/forest_gptoss120b_R.csv}{-0.27}{*}{ForestOSS120}{2}{2}
+\ForestSeriesReverse{figs/data/forest_gptoss120b_R.csv}{-0.27}{square*}{ForestOSS120}{3}{3}
+\ForestSeriesForward{figs/data/forest_gptoss120b_R.csv}{-0.27}{*}{ForestOSS120}{4}{4}
+\ForestSeriesForward{figs/data/forest_gptoss120b_R.csv}{-0.27}{square*}{ForestOSS120}{5}{5}
+
+\addlegendimage{line legend,draw=ForestQwen,line width=1.2pt}
+\addlegendentry{Qwen3.8-27B INT4}
+\addlegendimage{line legend,draw=ForestOSS20,line width=1.2pt}
+\addlegendentry{gpt-oss-20b}
+\addlegendimage{line legend,draw=ForestOlmo,line width=1.2pt}
+\addlegendentry{Olmo-3-7B-Think}
+\addlegendimage{line legend,draw=ForestOSS120,line width=1.2pt}
+\addlegendentry{gpt-oss-120b}
+\addlegendimage{only marks,mark=*,mark size=2.8pt,mark options={fill=gray!30,draw=black!70,line width=0.5pt}}
+\addlegendentry{wording A}
+\addlegendimage{only marks,mark=square*,mark size=2.8pt,mark options={fill=gray!30,draw=black!70,line width=0.5pt}}
+\addlegendentry{wording B}
+\end{axis}
+\end{tikzpicture}
+\caption{\small Reasoning-token cost ratios for 47 articles (first phrase / second phrase; 95\% intervals). Color identifies model; shape identifies wording A/B.}
+\label{fig:p2forestR}
+\end{figure}

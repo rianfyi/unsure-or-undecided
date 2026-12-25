@@ -1,0 +1,9 @@
+{
+ "results/closed_model_tests/reb_s5/r4l/prompt_token_summary.json": "Prompt-token counts from the Anthropic count_tokens API (run_closed.py count, not released). Recomputing the summary from prompt_tokens.jsonl gives the same bytes.",
+ "results/closed_model_tests/reb_s5/r4w/prompt_token_summary.json": "Prompt-token counts from the Anthropic count_tokens API (run_closed.py count, not released). Recomputing the summary from prompt_tokens.jsonl gives the same bytes.",
+ "results/closed_model_tests/reb_s5/r4l/item_layouts.json": "Task-builder output (build_r4l.py). The builder needs the article-curation ledgers, which are not released. The tasks it built are in tasks/.",
+ "results/generality_tests/reb_r1/r1d_a3.tsv": "Task-builder output (build_r1d.py). Rerunning the builder rewrites it byte for byte.",
+ "results/held_out_test/reb_s8/xfam/prediction.json.sha256": "Freeze receipt for prediction.json.",
+ "results/held_out_test/reb_s8/xfam/prediction_olmo.json.sha256": "Freeze receipt for prediction_olmo.json.",
+ "results/w417_summary.json": "Mechanism summary over 102 derivers (analysis/mech/w417_share.py). Its uncapped anchor rows (st/arbc/qwen_uncapped, 3,072 rows) and intermediates were lost in a scratch purge, so it cannot be rebuilt. Recomputing the 21 reasoning-share runs from the released rows with w417_share.py's functions matches 20 exactly. The uncapped anchor run needs the lost rows."
+}

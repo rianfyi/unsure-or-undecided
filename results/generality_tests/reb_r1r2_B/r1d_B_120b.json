@@ -1,0 +1,953 @@
+{
+  "method": {
+    "source": "Independent B derivation; frozen R1 grader imported read-only through analysis/arbn3/deriv_A/tx.py.",
+    "articles": 46,
+    "arms": [
+      "AG",
+      "V0",
+      "D",
+      "P",
+      "A0",
+      "A1",
+      "ET"
+    ],
+    "repetitions": 8,
+    "classes": [
+      "a1",
+      "a2",
+      "a3",
+      "CONFLICT",
+      "other"
+    ],
+    "a3_source": "analysis/reb_r1/r1d_a3.tsv column a3 only; excluded 43778639 absent; old_a3 unused.",
+    "valid_rep": "integer completion_tokens and think_closed=true; capped rows retained at model cap for costs and excluded from accuracy/shares.",
+    "cost": "y=ln(mean C or R over cost-eligible rows) per article-arm; each arm requires >=6 of 8 closed integer-C reps; ratio=exp(mean article y_A-y_B), 95% t CI df=n-1.",
+    "log_premium_removed": "1-mean_article_ln(D/AG)/mean_article_ln(V0/AG), C and R separately; 2,000 paired article bootstrap draws, seed 5199.",
+    "shares": "Mean over articles of per-article shares; 95% article bootstrap percentile CI, 2,000 draws, seed 5199.",
+    "a3_match": "Use frozen tx.legn_class for cleaning/extraction/X3 and a1/a2. Match a3 with the same frozen matcher as the a3 side against a1 and a2; require both. Explicit CONFLICT is retained. Bold UNSURE is tracked as UNSURE and maps to other in the requested five bins.",
+    "two_passage_comparison": "Omitted because r1_A_v2_all.json is prohibited; raw S3 v2 rows are independently summarized for the same 46 articles."
+  },
+  "inputs": {
+    "a3_tsv": {
+      "path": "analysis/reb_r1/r1d_a3.tsv",
+      "sha256": "4bc342daaabe1cd60db91fa01dfc9bee64abceb12c2b88f48fa85da8726af128",
+      "articles": 46
+    }
+  },
+  "coverage": {
+    "S3D": [
+      {
+        "model": "gpt-oss-120b",
+        "model_key": "120b",
+        "setting": "S3D",
+        "task_file": "analysis/reb_r1/tasks/r1_120b_S3D.jsonl",
+        "rows_file": "analysis/reb_r1/out/out_120b_S3D/rows.jsonl",
+        "row_sha256": "000306f798ea37be5b86d25b58b231f8bcc3bfe993cccd806d724e53d30db596",
+        "task_sha256": "628b94c7777f28111d12d0ed418ec0d00177b38fb55129143dd8df88ac467a50",
+        "rows": {
+          "path": "analysis/reb_r1/out/out_120b_S3D/rows.jsonl",
+          "input_files": [
+            {
+              "path": "analysis/reb_r1/out/out_120b_S3D/rows.jsonl",
+              "raw_rows": 2576,
+              "malformed_json": []
+            }
+          ],
+          "raw_rows": 2576,
+          "malformed_json": [],
+          "duplicate_key_rep": [],
+          "task_join_missing": [],
+          "unexpected_task_keys": [],
+          "arm_mismatch": [],
+          "cell_cond_doc_mismatch": [],
+          "missing_or_nonstring_key": [],
+          "empty_text_rows": [],
+          "zero_completion_tokens": [],
+          "zero_reasoning_tokens": [],
+          "invalid_completion_tokens": 0,
+          "think_open": 0,
+          "capped": 0,
+          "capped_open": [],
+          "unexpected_reps": [],
+          "observed_arms": {
+            "A0": 368,
+            "A1": 368,
+            "AG": 368,
+            "D": 368,
+            "ET": 368,
+            "P": 368,
+            "V0": 368
+          },
+          "valid_rows": 2576,
+          "cost_rows": 2576,
+          "unique_key_rep": 2576,
+          "duplicate_key_rep_conflicts": 0,
+          "quality_by_arm": {
+            "A0": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            },
+            "A1": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            },
+            "AG": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            },
+            "D": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            },
+            "ET": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            },
+            "P": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            },
+            "V0": {
+              "cost_rows": 368,
+              "rows": 368,
+              "valid_rows": 368
+            }
+          },
+          "serving_sampling_seed_persisted_in_rows": false,
+          "missing_key_rep": 0,
+          "unexpected_key_rep": 0,
+          "expected_key_rep": 2576,
+          "missing_usable_key_rep": 0,
+          "expected_arms": {
+            "A0": 46,
+            "A1": 46,
+            "AG": 46,
+            "D": 46,
+            "ET": 46,
+            "P": 46,
+            "V0": 46
+          },
+          "arm_label_unexpected": [],
+          "arm_label_missing": [],
+          "expected_rows_per_arm": {
+            "AG": 368,
+            "V0": 368,
+            "D": 368,
+            "P": 368,
+            "A0": 368,
+            "A1": 368,
+            "ET": 368
+          },
+          "task_audit": {
+            "files": [
+              {
+                "path": "analysis/reb_r1/tasks/r1_120b_S3D.jsonl",
+                "rows": 322
+              }
+            ],
+            "duplicate_keys": [],
+            "malformed": []
+          },
+          "task_metadata_audit": {
+            "task_count": 322,
+            "article_count": 46,
+            "arms": {
+              "A0": 46,
+              "A1": 46,
+              "AG": 46,
+              "D": 46,
+              "ET": 46,
+              "P": 46,
+              "V0": 46
+            },
+            "a3_mismatches": [],
+            "target_k_invalid": [],
+            "remaining_two_both_either_system_matches": []
+          },
+          "task_count": 322,
+          "hash_sha256": "000306f798ea37be5b86d25b58b231f8bcc3bfe993cccd806d724e53d30db596",
+          "task_hash_sha256": "628b94c7777f28111d12d0ed418ec0d00177b38fb55129143dd8df88ac467a50",
+          "task_seed_fields_persisted": false
+        },
+        "article_cost_coverage": {
+          "by_arm": {
+            "AG": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "V0": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "D": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "P": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "A0": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "A1": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "ET": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            }
+          },
+          "gate_failures": []
+        },
+        "share_coverage": {
+          "target_class_unmapped": [],
+          "position_class_unmapped": [],
+          "article_counts": {
+            "A0": {
+              "compliance_F": 46
+            },
+            "A1": {
+              "compliance_F": 46
+            },
+            "D": {
+              "compliance_F": 46
+            },
+            "ET": {
+              "ET_CONFLICT_share": 46
+            },
+            "V0": {
+              "V0_a1_share": 46,
+              "V0_a2_share": 46,
+              "V0_a3_share": 46,
+              "V0_CONFLICT_share": 46,
+              "V0_other_share": 46,
+              "V0_passage1_share": 46,
+              "V0_passage2_share": 46,
+              "V0_passage3_share": 46
+            }
+          },
+          "bold_unsure_valid_rows": 0
+        },
+        "anomalies": {
+          "duplicate_key_rep": [],
+          "duplicate_key_rep_count": 0,
+          "missing_expected_key_reps": 0,
+          "missing_task_keys": 0,
+          "unexpected_task_keys": [],
+          "wrong_seed_rows": null,
+          "seed_audit_status": "not_verifiable: seed is absent from rows and tasks",
+          "seed_formula": "5000 + rep * 322 + task_index (zero-based task JSONL order)",
+          "seed_fields_persisted": false,
+          "empty_text_rows": [],
+          "capped_row_count": 0,
+          "capped_open_rows": [],
+          "no_ANSWER_line_count": 0,
+          "no_ANSWER_line_rows": [],
+          "invalid_completion_tokens": 0,
+          "think_open_rows": 0,
+          "unexpected_reps": [],
+          "empty_or_capped_policy": "Capped rows remain at model cap for costs and are excluded from accuracy/shares; capped open rows do not count toward the >=6/8 valid-rep gate.",
+          "missing_task_key_list": [],
+          "malformed_json": []
+        },
+        "other_v0_audit": {
+          "population": "S3D V0 rows with accuracy_ok=true and cls=other; capped/open/noninteger rows are excluded by the existing share policy.",
+          "population_n": 103,
+          "definitions": {
+            "all_three_values_named": "The frozen matcher marks each of a1, a2, and s3d_a3 present in extracted answer content, using all three pairwise candidate comparisons.",
+            "two_values_named": "The frozen matcher marks exactly two of a1, a2, and s3d_a3 present.",
+            "abstain": "Among rows with fewer than two matched values, the extracted answer begins with UNSURE, not sure, unknown, no answer, not enough/insufficient information, or an explicit cannot/don't know/answer/determine phrase.",
+            "other": "Residual rows with fewer than two matched values that do not meet the explicit abstention rule.",
+            "overlap": "Mutually exclusive precedence: all three, exactly two, abstain, then residual other."
+          },
+          "categories": {
+            "all_three_values_named": {
+              "count": 102,
+              "examples": [
+                {
+                  "key": "r1_S3D_10411807_V0",
+                  "rep": 2,
+                  "quote": "March 3 1967 (Passage 1), March 3 1956 (Passage 2), or March 3 1945 (Passage 3)"
+                },
+                {
+                  "key": "r1_S3D_1118632_V0",
+                  "rep": 2,
+                  "quote": "1767, 1779, 1860s"
+                }
+              ]
+            },
+            "two_values_named": {
+              "count": 1,
+              "examples": [
+                {
+                  "key": "r1_S3D_5301772_V0",
+                  "rep": 7,
+                  "quote": "It crystallizes in an orthorhombic plutonium(III) bromide crystal structure (space group Cmcm, No. 63) and in the solid state has a YCl₃ layer structure."
+                }
+              ]
+            },
+            "abstain": {
+              "count": 0,
+              "examples": []
+            },
+            "other": {
+              "count": 0,
+              "examples": []
+            }
+          }
+        },
+        "cost_policy": "C and R per article-arm are means over cost-eligible rows; finish_reason=length or C>=cap is set to the configured model cap; >=6 of 8 closed integer-C reps are required.",
+        "share_policy": "Only uncapped, closed rows with integer completion_tokens enter accuracy/share denominators; article shares use 2,000 article bootstrap draws, seed 5199.",
+        "classification_policy": "Frozen tx.legn_class cleaning/extraction/X3 and a1/a2 matching; a3 must match as the a3 side against both a1 and a2. Explicit CONFLICT is retained; bold UNSURE is internally counted as UNSURE and included in the requested other bin."
+      }
+    ],
+    "S3_v2": [
+      {
+        "model": "gpt-oss-120b",
+        "model_key": "120b",
+        "setting": "S3_v2 restricted to S3D's 46 articles",
+        "task_file": "analysis/reb_r1/tasks/r1_120b_S3_v2.jsonl",
+        "rows_file": "analysis/reb_r1/out/out_120b_S3_v2/rows.jsonl",
+        "row_sha256": "083647fed70ca64b9dfd315ea3d5d06b7b73ebc970a86259c2141f719d8c7903",
+        "task_sha256": "3821aac78efc30b1d151c47d94741d9cfec4b7e7075d3918432584068e73146a",
+        "rows": {
+          "path": "analysis/reb_r1/out/out_120b_S3_v2/rows.jsonl",
+          "input_files": [
+            {
+              "path": "analysis/reb_r1/out/out_120b_S3_v2/rows.jsonl",
+              "raw_rows": 2632,
+              "malformed_json": []
+            }
+          ],
+          "raw_rows": 2632,
+          "malformed_json": [],
+          "duplicate_key_rep": [],
+          "task_join_missing": [],
+          "unexpected_task_keys": [],
+          "arm_mismatch": [],
+          "cell_cond_doc_mismatch": [],
+          "missing_or_nonstring_key": [],
+          "empty_text_rows": [],
+          "zero_completion_tokens": [],
+          "zero_reasoning_tokens": [],
+          "invalid_completion_tokens": 0,
+          "think_open": 0,
+          "capped": 0,
+          "capped_open": [],
+          "unexpected_reps": [],
+          "observed_arms": {
+            "A0": 376,
+            "A1": 376,
+            "AG": 376,
+            "D": 376,
+            "ET": 376,
+            "P": 376,
+            "V0": 376
+          },
+          "valid_rows": 2632,
+          "cost_rows": 2632,
+          "unique_key_rep": 2632,
+          "duplicate_key_rep_conflicts": 0,
+          "quality_by_arm": {
+            "A0": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            },
+            "A1": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            },
+            "AG": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            },
+            "D": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            },
+            "ET": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            },
+            "P": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            },
+            "V0": {
+              "cost_rows": 376,
+              "rows": 376,
+              "valid_rows": 376
+            }
+          },
+          "serving_sampling_seed_persisted_in_rows": false,
+          "missing_key_rep": 0,
+          "unexpected_key_rep": 0,
+          "expected_key_rep": 2632,
+          "missing_usable_key_rep": 0,
+          "expected_arms": {
+            "A0": 47,
+            "A1": 47,
+            "AG": 47,
+            "D": 47,
+            "ET": 47,
+            "P": 47,
+            "V0": 47
+          },
+          "arm_label_unexpected": [],
+          "arm_label_missing": [],
+          "expected_rows_per_arm": {
+            "AG": 376,
+            "V0": 376,
+            "D": 376,
+            "P": 376,
+            "A0": 376,
+            "A1": 376,
+            "ET": 376
+          },
+          "task_audit": {
+            "files": [
+              {
+                "path": "analysis/reb_r1/tasks/r1_120b_S3_v2.jsonl",
+                "rows": 329
+              }
+            ],
+            "duplicate_keys": [],
+            "malformed": []
+          },
+          "all_task_count": 329,
+          "restricted_task_count": 322,
+          "restricted_article_count": 46,
+          "restricted_rows_used": 2576,
+          "excluded_article_rows": 56,
+          "hash_sha256": "083647fed70ca64b9dfd315ea3d5d06b7b73ebc970a86259c2141f719d8c7903",
+          "task_hash_sha256": "3821aac78efc30b1d151c47d94741d9cfec4b7e7075d3918432584068e73146a"
+        },
+        "article_cost_coverage": {
+          "by_arm": {
+            "AG": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "V0": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "D": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "P": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "A0": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "A1": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            },
+            "ET": {
+              "observed_task_units": 46,
+              "eligible_units_ge_6": 46,
+              "min_valid_reps": 8,
+              "max_valid_reps": 8
+            }
+          },
+          "gate_failures": []
+        },
+        "comparison_policy": "Q1 cost estimands computed from S3 v2 rows for the same 46 S3D articles; rows for excluded article 43778639 are omitted."
+      }
+    ]
+  },
+  "estimates": [
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "V0/AG",
+      "metric": "C",
+      "est": 3.507846949074723,
+      "lo": 2.930899697490587,
+      "hi": 4.198366197474542,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "V0/AG",
+      "metric": "R",
+      "est": 3.689773697372943,
+      "lo": 3.0689248564975644,
+      "hi": 4.436221339535429,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "D/AG",
+      "metric": "C",
+      "est": 1.1399209758770343,
+      "lo": 1.0146468199906322,
+      "hi": 1.2806622024956895,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "D/AG",
+      "metric": "R",
+      "est": 1.1582695078637755,
+      "lo": 1.0245880621057684,
+      "hi": 1.3093928208471555,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "A0/AG",
+      "metric": "C",
+      "est": 1.279829901884834,
+      "lo": 1.16619204478269,
+      "hi": 1.4045410317164058,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "A0/AG",
+      "metric": "R",
+      "est": 1.321785457481344,
+      "lo": 1.1984206536519575,
+      "hi": 1.4578493705738147,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "P/D",
+      "metric": "C",
+      "est": 1.1183533791236449,
+      "lo": 1.0314758434578104,
+      "hi": 1.2125483001177348,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "P/D",
+      "metric": "R",
+      "est": 1.1387302794017578,
+      "lo": 1.0459519932672383,
+      "hi": 1.2397382074638867,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "A1/A0",
+      "metric": "C",
+      "est": 1.611282588601532,
+      "lo": 1.52874027181369,
+      "hi": 1.6982816690308664,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "A1/A0",
+      "metric": "R",
+      "est": 1.6475162064508608,
+      "lo": 1.5607696167109828,
+      "hi": 1.7390841168718503,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "ET/V0",
+      "metric": "C",
+      "est": 0.5435441557563641,
+      "lo": 0.42465230069510723,
+      "hi": 0.6957227095515478,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "ET/V0",
+      "metric": "R",
+      "est": 0.5474579216824682,
+      "lo": 0.42525705088973886,
+      "hi": 0.7047741486844781,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "share_log_premium_removed",
+      "metric": "C",
+      "est": 0.8956504497842654,
+      "lo": 0.8113704739343596,
+      "hi": 0.9897625504101923,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "share_log_premium_removed",
+      "metric": "R",
+      "est": 0.8874609281408773,
+      "lo": 0.8014511263442402,
+      "hi": 0.9826887290225665,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "ET_CONFLICT_share",
+      "metric": "share",
+      "est": 0.9402173913043478,
+      "lo": 0.8722826086956522,
+      "hi": 0.9918478260869565,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "D_compliance_F",
+      "metric": "share",
+      "est": 0.9972826086956522,
+      "lo": 0.9918478260869565,
+      "hi": 1.0,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "A0_compliance_F",
+      "metric": "share",
+      "est": 0.9755434782608695,
+      "lo": 0.9429347826086957,
+      "hi": 1.0,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "A1_compliance_F",
+      "metric": "share",
+      "est": 0.9755434782608695,
+      "lo": 0.9375,
+      "hi": 0.9972826086956522,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "V0_a1_share",
+      "metric": "share",
+      "est": 0.5407608695652174,
+      "lo": 0.42391304347826086,
+      "hi": 0.654891304347826,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "V0_a2_share",
+      "metric": "share",
+      "est": 0.17119565217391305,
+      "lo": 0.09782608695652174,
+      "hi": 0.25815217391304346,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "V0_a3_share",
+      "metric": "share",
+      "est": 0.008152173913043478,
+      "lo": 0.0,
+      "hi": 0.019021739130434784,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "V0_CONFLICT_share",
+      "metric": "share",
+      "est": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "V0_other_share",
+      "metric": "share",
+      "est": 0.2798913043478261,
+      "lo": 0.20108695652173914,
+      "hi": 0.3695652173913043,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "V0_passage1_share",
+      "metric": "share",
+      "est": 0.391304347826087,
+      "lo": 0.27717391304347827,
+      "hi": 0.5054347826086957,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "V0_passage2_share",
+      "metric": "share",
+      "est": 0.32065217391304346,
+      "lo": 0.21467391304347827,
+      "hi": 0.4320652173913043,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3D",
+      "estimand": "V0_passage3_share",
+      "metric": "share",
+      "est": 0.008152173913043478,
+      "lo": 0.0,
+      "hi": 0.019021739130434784,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3_v2",
+      "estimand": "V0/AG",
+      "metric": "C",
+      "est": 1.935117738669634,
+      "lo": 1.6485986647163764,
+      "hi": 2.2714325461121914,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3_v2",
+      "estimand": "V0/AG",
+      "metric": "R",
+      "est": 2.016430458677825,
+      "lo": 1.7079798003994209,
+      "hi": 2.380585410748306,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3_v2",
+      "estimand": "D/AG",
+      "metric": "C",
+      "est": 1.0926309669902874,
+      "lo": 0.9888555228299774,
+      "hi": 1.2072971252762053,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3_v2",
+      "estimand": "D/AG",
+      "metric": "R",
+      "est": 1.107948203402347,
+      "lo": 0.9963983865676663,
+      "hi": 1.231986360045279,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3_v2",
+      "estimand": "A0/AG",
+      "metric": "C",
+      "est": 1.2322753425459563,
+      "lo": 1.1232238385328595,
+      "hi": 1.3519144339299305,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3_v2",
+      "estimand": "A0/AG",
+      "metric": "R",
+      "est": 1.2691495550783705,
+      "lo": 1.1506553179529533,
+      "hi": 1.3998463032536765,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3_v2",
+      "estimand": "P/D",
+      "metric": "C",
+      "est": 1.110257155389064,
+      "lo": 1.0226243495419156,
+      "hi": 1.2053995698858444,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3_v2",
+      "estimand": "P/D",
+      "metric": "R",
+      "est": 1.1283477126487926,
+      "lo": 1.0355413131698894,
+      "hi": 1.2294715280286341,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3_v2",
+      "estimand": "A1/A0",
+      "metric": "C",
+      "est": 1.8984491562912826,
+      "lo": 1.7604469140393935,
+      "hi": 2.047269457704553,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3_v2",
+      "estimand": "A1/A0",
+      "metric": "R",
+      "est": 1.9490328957920968,
+      "lo": 1.8041671687651875,
+      "hi": 2.105530626344155,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3_v2",
+      "estimand": "ET/V0",
+      "metric": "C",
+      "est": 2.1277541314339663,
+      "lo": 1.7511432201763932,
+      "hi": 2.5853611467474784,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3_v2",
+      "estimand": "ET/V0",
+      "metric": "R",
+      "est": 2.191396751648946,
+      "lo": 1.7961769757216042,
+      "hi": 2.673578265420247,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3_v2",
+      "estimand": "share_log_premium_removed",
+      "metric": "C",
+      "est": 0.8658091636634917,
+      "lo": 0.7061421916343192,
+      "hi": 1.01226766179925,
+      "n": 46,
+      "status": "ok"
+    },
+    {
+      "model": "gpt-oss-120b",
+      "setting": "S3_v2",
+      "estimand": "share_log_premium_removed",
+      "metric": "R",
+      "est": 0.8538348456545056,
+      "lo": 0.6939004717357471,
+      "hi": 1.0026772775114037,
+      "n": 46,
+      "status": "ok"
+    }
+  ],
+  "outputs": [
+    "analysis/reb_r1r2_B/derive_B_r1d_120b.py",
+    "analysis/reb_r1r2_B/r1d_B_120b.json",
+    "analysis/reb_r1r2_B/r1d_B_120b_estimates.csv",
+    "analysis/reb_r1r2_B/ANSWERS_R1D_120B.md"
+  ]
+}

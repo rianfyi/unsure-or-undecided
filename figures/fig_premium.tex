@@ -1,0 +1,85 @@
+% a: results/crossed_test/reb_s6/xf/derive_A/xf_A.csv, family Premium, completion_tokens (point, lo, hi), printed in Table tab:xf.
+%    U no sentence, N1 neutral clause, N2 long neutral clause, C01 source claim, C11 decision with claim, C10 decision.
+% b: results/trace_intervention/reb_ti/ti_A_{anchor,20b,120b}_h5.json, cells.<model>|C1.ratios_comp.{NEU,CLM,DEC}/NONE (ratio, lo, hi).
+%    NEU/NONE and DEC/NONE are printed in Table tab:ti. CLM/NONE is read from the same file.
+\providecommand{\condpt}[6]{% style (full|half), colour, row, estimate, 95% lower, 95% upper
+  \addplot[pci,draw=#2,mark=none,forget plot] coordinates {(#5,#3) (#6,#3)};%
+  \addplot[cond#1=#2,forget plot] coordinates {(#4,#3)};}
+\pgfplotsset{%
+  condfull/.style={only marks,mark=*,mark size=2.2pt,mark options={fill=#1,draw=white,line width=0.4pt}},
+  condhalf/.style={only marks,mark=halfcircle*,mark size=2.2pt,mark options={fill=cDecide,mark color=cClaim,draw=white,line width=0.4pt}}}
+\begin{figure}[t]
+\centering
+\begin{papergraphic}
+\begin{tikzpicture}[paperfigure]
+\begin{groupplot}[paper,
+group style={group size=3 by 2,horizontal sep=0.40cm,vertical sep=1.14cm,y descriptions at=edge left},
+scale only axis,
+xmode=log,log ticks with fixed point,xminorticks=false,
+y dir=reverse,yticklabel style={text=black!85,anchor=mid east},ytick style={draw=none},y axis line style={draw=none},
+title style={at={(0,1)},anchor=base west,yshift=4.5pt,inner sep=0pt},
+clip=true,clip mode=individual,clip marker paths=false,set layers=standard,
+crossed/.style={width=2.56cm,height=2.64cm,xmin=0.88,xmax=5,xtick={1,2,5,10,20},xticklabels={1,2,5,10,20},ymin=-0.5,ymax=5.5,ytick={0,1,2,3,4,5}},
+inserted/.style={width=2.56cm,height=1.32cm,xmin=0.429,xmax=1.45,xtick={0.2,0.5,1},xticklabels={0.2,0.5,1},ymin=-0.5,ymax=2.5,ytick={0,1,2}}]
+\nextgroupplot[crossed,title={Qwen3.8-27B},width=5.15cm,xmax=29,yticklabels={no sentence,neutral clause,long neutral clause,source claim,decision with claim,decision}]
+\draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,5.5);
+\begin{pgfonlayer}{axis background}\fill[cDecide!8] (axis cs:0.88,3.5) rectangle (axis cs:29,5.5);\end{pgfonlayer}
+\begin{pgfonlayer}{axis background}\draw[gridc,line width=0.5pt] (axis cs:0.88,0.5)--(axis cs:29,0.5) (axis cs:0.88,1.5)--(axis cs:29,1.5) (axis cs:0.88,2.5)--(axis cs:29,2.5) (axis cs:0.88,3.5)--(axis cs:29,3.5) (axis cs:0.88,4.5)--(axis cs:29,4.5);\end{pgfonlayer}
+\node[anchor=mid west,font=\figfont,text=txgray,inner sep=0pt] at (axis cs:1.08,0) {agreeing};
+\condpt{full}{cUnres}{0}{15.5780}{9.4925}{25.5648}% U
+\condpt{full}{cNeutral}{1}{2.5320}{2.1307}{3.0087}% N1
+\condpt{full}{cNeutral}{2}{2.6698}{2.2838}{3.1211}% N2
+\condpt{full}{cClaim}{3}{2.0517}{1.7390}{2.4207}% C01
+\condpt{half}{cDecide}{4}{1.9973}{1.6584}{2.4055}% C11
+\condpt{full}{cDecide}{5}{1.5032}{1.3175}{1.7151}% C10
+\nextgroupplot[crossed,title={gpt-oss-20b},yticklabels={}]
+\draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,5.5);
+\begin{pgfonlayer}{axis background}\fill[cDecide!8] (axis cs:0.88,3.5) rectangle (axis cs:5,5.5);\end{pgfonlayer}
+\begin{pgfonlayer}{axis background}\draw[gridc,line width=0.5pt] (axis cs:0.88,0.5)--(axis cs:5,0.5) (axis cs:0.88,1.5)--(axis cs:5,1.5) (axis cs:0.88,2.5)--(axis cs:5,2.5) (axis cs:0.88,3.5)--(axis cs:5,3.5) (axis cs:0.88,4.5)--(axis cs:5,4.5);\end{pgfonlayer}
+\condpt{full}{cUnres}{0}{3.4549}{2.7221}{4.3850}% U
+\condpt{full}{cNeutral}{1}{1.8252}{1.6471}{2.0225}% N1
+\condpt{full}{cNeutral}{2}{2.3531}{2.0698}{2.6753}% N2
+\condpt{full}{cClaim}{3}{3.3378}{2.8385}{3.9250}% C01
+\condpt{half}{cDecide}{4}{1.2678}{1.1565}{1.3897}% C11
+\condpt{full}{cDecide}{5}{1.1328}{1.0223}{1.2552}% C10
+\nextgroupplot[crossed,title={gpt-oss-120b},yticklabels={}]
+\draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,5.5);
+\begin{pgfonlayer}{axis background}\fill[cDecide!8] (axis cs:0.88,3.5) rectangle (axis cs:5,5.5);\end{pgfonlayer}
+\begin{pgfonlayer}{axis background}\draw[gridc,line width=0.5pt] (axis cs:0.88,0.5)--(axis cs:5,0.5) (axis cs:0.88,1.5)--(axis cs:5,1.5) (axis cs:0.88,2.5)--(axis cs:5,2.5) (axis cs:0.88,3.5)--(axis cs:5,3.5) (axis cs:0.88,4.5)--(axis cs:5,4.5);\end{pgfonlayer}
+\condpt{full}{cUnres}{0}{2.9325}{2.4436}{3.5193}% U
+\condpt{full}{cNeutral}{1}{1.4373}{1.3389}{1.5429}% N1
+\condpt{full}{cNeutral}{2}{1.6856}{1.5653}{1.8151}% N2
+\condpt{full}{cClaim}{3}{2.2452}{2.0164}{2.5000}% C01
+\condpt{half}{cDecide}{4}{1.2154}{1.1206}{1.3182}% C11
+\condpt{full}{cDecide}{5}{1.2174}{1.1404}{1.2996}% C10
+\nextgroupplot[inserted,width=5.15cm,xmin=0.125,yticklabels={neutral insert,claim insert,decision insert}]
+\draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,2.5);
+\begin{pgfonlayer}{axis background}\fill[cDecide!8] (axis cs:0.125,1.5) rectangle (axis cs:1.45,2.5);\end{pgfonlayer}
+\begin{pgfonlayer}{axis background}\draw[gridc,line width=0.5pt] (axis cs:0.125,0.5)--(axis cs:1.45,0.5) (axis cs:0.125,1.5)--(axis cs:1.45,1.5);\end{pgfonlayer}
+\node[anchor=mid east,font=\figfont,text=txgray,inner sep=0pt] at (axis cs:0.96,2) {uninterrupted};
+\condpt{full}{cNeutral}{0}{0.6543}{0.5349}{0.8002}% NEU/NONE
+\condpt{full}{cClaim}{1}{0.4602}{0.2968}{0.7136}% CLM/NONE
+\condpt{full}{cDecide}{2}{0.2293}{0.1354}{0.3885}% DEC/NONE
+\nextgroupplot[inserted,yticklabels={}]
+\draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,2.5);
+\begin{pgfonlayer}{axis background}\fill[cDecide!8] (axis cs:0.429,1.5) rectangle (axis cs:1.45,2.5);\end{pgfonlayer}
+\begin{pgfonlayer}{axis background}\draw[gridc,line width=0.5pt] (axis cs:0.429,0.5)--(axis cs:1.45,0.5) (axis cs:0.429,1.5)--(axis cs:1.45,1.5);\end{pgfonlayer}
+\condpt{full}{cNeutral}{0}{0.9506}{0.8195}{1.1026}% NEU/NONE
+\condpt{full}{cClaim}{1}{0.7820}{0.6516}{0.9385}% CLM/NONE
+\condpt{full}{cDecide}{2}{0.7411}{0.6167}{0.8906}% DEC/NONE
+\nextgroupplot[inserted,yticklabels={}]
+\draw[/pgfplots/refline] (axis cs:1,-0.5)--(axis cs:1,2.5);
+\begin{pgfonlayer}{axis background}\fill[cDecide!8] (axis cs:0.429,1.5) rectangle (axis cs:1.45,2.5);\end{pgfonlayer}
+\begin{pgfonlayer}{axis background}\draw[gridc,line width=0.5pt] (axis cs:0.429,0.5)--(axis cs:1.45,0.5) (axis cs:0.429,1.5)--(axis cs:1.45,1.5);\end{pgfonlayer}
+\condpt{full}{cNeutral}{0}{1.1380}{1.0022}{1.2923}% NEU/NONE
+\condpt{full}{cClaim}{1}{0.9785}{0.8595}{1.1139}% CLM/NONE
+\condpt{full}{cDecide}{2}{0.9726}{0.8531}{1.1089}% DEC/NONE
+\end{groupplot}
+\coordinate (lab) at ($(group c1r1.north west)+(-2.62cm,0)$);
+\node[anchor=base west,font=\figtitle,inner sep=0pt] at ($(lab)+(0,18.5pt)$) {a\enspace Crossed test: {\mdseries conflict premium relative to agreeing (log scale)}};
+\node[anchor=base west,font=\figtitle,inner sep=0pt] at ($(lab |- group c1r2.north)+(0,4.5pt)$) {b\enspace Trace intervention: {\mdseries tokens left after the insert, relative to an uninterrupted trace (log scale)}};
+\end{tikzpicture}
+\end{papergraphic}
+\caption{\takeaway{Stating the value to report removes most of the premium, and a source claim in its place leaves more.} Shaded sentences state that value. (a)~Six conditions on the same 47 articles. (b)~One sentence inserted where the second value first appears in unresolved traces (45 articles). Here the claim roughly matches the decision on both gpt-oss models. Lines are 95\% intervals (Appendix Table~\ref{tab:xf}).}
+\label{fig:premium}
+\end{figure}

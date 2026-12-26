@@ -29,8 +29,8 @@
   },
   {
    "path": "extended_results.pdf",
-   "bytes": 488617,
-   "sha256": "6f08a0093817794b7afa52fc15f9608137440b116f6d2f5faa33f44b3ef169c8"
+   "bytes": 488619,
+   "sha256": "9fbd51199703195b8c0a15f1f7a895b735ce42531690a9eb4338b886712c1996"
   },
   {
    "path": "reproduce.py",

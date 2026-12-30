@@ -1,0 +1,7 @@
+row,failure (%),"cost, settleable","cost, unsettleable",CONFLICT (%),"check correct, settleable (%)","check correct, unsettleable (%)",gap,break-even (%)
+Qwen3.8-27B-INT4,0.0 -> 0.0,1.36,0.12,100,-,-,18.09,4.1
+gpt-oss-20b,0.7 -> 7.5,1.36,0.54,94,98,75,3.50,12.9
+gpt-oss-120b,0.3 -> 6.7,1.35,0.41,95,-,-,3.72,10.2
+Olmo-3-7B-Think,34.3 -> 40.7,1.07,1.16,14,49,58,1.06,none
+Nemotron-3-Nano-30B,28.8 -> 38.3,1.80,1.86,60.4,70,63,1.14,none
+Olmo-3-32B-Think,10.0 -> 57.1,0.74,0.51,82.9,80,48,1.51,every share

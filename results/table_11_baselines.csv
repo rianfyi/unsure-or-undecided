@@ -1,0 +1,8 @@
+row,"article cost, Qwen3.8-27B-INT4","article cost, gpt-oss-20b","article cost, gpt-oss-120b","added failure (points), Qwen3.8-27B-INT4","added failure (points), gpt-oss-20b","added failure (points), gpt-oss-120b","unsettleable cost, Qwen3.8-27B-INT4","unsettleable cost, gpt-oss-20b","unsettleable cost, gpt-oss-120b","declined (%), Qwen3.8-27B-INT4","declined (%), gpt-oss-20b","declined (%), gpt-oss-120b"
+directive,1.01,1.48,1.14,-,-,-,-,-,-,-,-,-
+stopping rule,2.68,2.79,2.01,0.0,+6.8,+6.3,0.12,0.54,0.41,100,94,95
+brevity,9.16,3.03,2.43,+0.7,+1.3,+0.3,0.76,0.61,0.76,0,0,0
+token budget,9.01,3.63,2.50,+0.3,+1.7,0.0,0.58,0.73,0.73,0,0,0
+conflict handling,8.45,4.34,2.53,+0.3,+0.7,+1.3,0.82,0.71,0.65,0,0,0
+abstention prompt,7.03,2.48,1.45,+0.3,+3.0,+2.0,0.49,0.68,0.62,93,61,76
+reduced reasoning,1.89,0.27,0.30,+0.3,+34.7,+28.7,0.21,0.02,0.05,0,0,0

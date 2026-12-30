@@ -1,0 +1,7 @@
+row,Qwen3.8-27B-INT4,gpt-oss-20b,gpt-oss-120b
+"declarative decision / command, a","1.05 [1.03, 1.08]","1.00 [0.95, 1.05]","1.03 [0.97, 1.08]"
+"declarative decision / command, b","1.02 [0.98, 1.06]","0.93 [0.87, 0.99]","1.01 [0.96, 1.07]"
+"source claim / declarative decision, a","1.55 [1.45, 1.65]","3.28 [2.99, 3.60]","1.92 [1.79, 2.06]"
+"source claim / declarative decision, b","1.93 [1.75, 2.13]","3.71 [3.33, 4.13]","1.63 [1.51, 1.76]"
+"source claim / declarative decision with claim, a","1.06 [1.00, 1.12]","2.79 [2.58, 3.03]","1.79 [1.66, 1.94]"
+"source claim / declarative decision with claim, b","1.26 [1.14, 1.39]","3.21 [2.85, 3.61]","1.49 [1.37, 1.61]"

@@ -1,0 +1,31 @@
+model,condition,measure,value,low,high
+Qwen3.8-27B-INT4,unresolved,cost,1,1,1
+Qwen3.8-27B-INT4,unresolved,correct,0.996667,0.99,1
+Qwen3.8-27B-INT4,"stopping rule, ET-1",cost,0.331403,0.293951,0.373231
+Qwen3.8-27B-INT4,"stopping rule, ET-1",correct,0.996667,0.99,1
+Qwen3.8-27B-INT4,"stopping rule, ET-2",cost,0.289271,0.257426,0.325085
+Qwen3.8-27B-INT4,"stopping rule, ET-2",correct,1,1,1
+Qwen3.8-27B-INT4,directive,cost,0.0853047,0.0758647,0.0958232
+Qwen3.8-27B-INT4,directive,correct,0.08,0.05,0.11
+Qwen3.8-27B-INT4,licence,cost,0.24899,0.215702,0.28627
+Qwen3.8-27B-INT4,licence,correct,0.626667,0.586667,0.666667
+gpt-oss-20b,unresolved,cost,1,1,1
+gpt-oss-20b,unresolved,correct,0.996667,0.99,1
+gpt-oss-20b,"stopping rule, ET-1",cost,0.605065,0.528369,0.690855
+gpt-oss-20b,"stopping rule, ET-1",correct,0.956667,0.933333,0.976667
+gpt-oss-20b,"stopping rule, ET-2",cost,0.642946,0.563214,0.734618
+gpt-oss-20b,"stopping rule, ET-2",correct,0.956667,0.933333,0.976667
+gpt-oss-20b,directive,cost,0.211818,0.186482,0.240692
+gpt-oss-20b,directive,correct,0.0366667,0.0166667,0.06
+gpt-oss-20b,licence,cost,0.484072,0.418909,0.559799
+gpt-oss-20b,licence,correct,0.466667,0.42,0.513333
+Olmo-3-7B-Think,unresolved,cost,1,1,1
+Olmo-3-7B-Think,unresolved,correct,0.663333,0.613333,0.713333
+Olmo-3-7B-Think,"stopping rule, ET-1",cost,1.13063,1.03091,1.24415
+Olmo-3-7B-Think,"stopping rule, ET-1",correct,0.576667,0.523333,0.633333
+Olmo-3-7B-Think,"stopping rule, ET-2",cost,1.14791,1.04198,1.25997
+Olmo-3-7B-Think,"stopping rule, ET-2",correct,0.676667,0.626667,0.726667
+Olmo-3-7B-Think,directive,cost,0.935471,0.83948,1.03979
+Olmo-3-7B-Think,directive,correct,0.34,0.293333,0.39
+Olmo-3-7B-Think,licence,cost,0.8477,0.758513,0.94879
+Olmo-3-7B-Think,licence,correct,0.123333,0.09,0.16

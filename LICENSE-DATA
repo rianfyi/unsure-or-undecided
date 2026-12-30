@@ -1,0 +1,8 @@
+The files in data/, results/ and figures/ and the response text in the release are licensed under the
+Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+The passages come from Wikipedia (CC BY-SA 4.0). data/articles.csv lists every article. The passages of the
+initial comparison were collected by WikiContradict (https://arxiv.org/abs/2406.13805), which its authors
+release under the MIT license. Model responses are released under the same license as the data, subject to the
+terms of the models that generated them.

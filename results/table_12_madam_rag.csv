@@ -1,0 +1,5 @@
+row,Qwen3.8-27B-INT4,gpt-oss-20b,gpt-oss-120b
+"settleable worlds failed, MADAM-RAG (%)","74.0 [68.0, 80.0]","88.0 [82.7, 92.7]","97.3 [94.7, 99.3]"
+"settleable worlds failed, stopping rule (%)","0.7 [0.0, 2.0]","9.3 [5.3, 14.0]","6.7 [3.3, 10.7]"
+"synthetic cost, MADAM-RAG / stopping rule","45.54 [42.09, 49.63]","16.48 [15.55, 17.48]","13.77 [13.17, 14.40]"
+"conflict premium on articles, MADAM-RAG","6.45 [5.06, 8.21]","2.11 [1.83, 2.43]","2.37 [2.05, 2.74]"

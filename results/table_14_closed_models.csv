@@ -1,0 +1,25 @@
+row,Claude Haiku 5.5,Claude Sonnet 5.5,Claude Opus 5.5
+"unresolved / agreeing, medium","2.00 [1.75, 2.28]",-,"2.42 [2.10, 2.80]"
+"unresolved / agreeing, high","2.00 [1.74, 2.30]","2.65 [2.16, 3.25]","2.53 [2.18, 2.92]"
+"unresolved / agreeing, xhigh","2.10 [1.82, 2.42]","2.88 [2.45, 3.39]","2.78 [2.37, 3.26]"
+"directive / agreeing, high","0.95 [0.84, 1.08]","0.94 [0.81, 1.09]","1.21 [1.09, 1.34]"
+"declarative decision / agreeing, medium",0.85,-,1.03
+"declarative decision / agreeing, high","0.82 [0.74, 0.90]","0.86 [0.76, 0.97]","1.01 [0.91, 1.12]"
+"declarative decision / agreeing, xhigh",0.74,0.81,1.04
+"permission / directive, high","0.96 [0.89, 1.03]","1.08 [0.98, 1.18]","1.09 [1.03, 1.15]"
+"source claim / declarative decision, medium","1.10 [1.05, 1.16]",-,"1.33 [1.27, 1.40]"
+"source claim / declarative decision, high","1.13 [1.08, 1.17]","1.51 [1.40, 1.63]","1.40 [1.31, 1.49]"
+"source claim / declarative decision, xhigh","1.17 [1.12, 1.23]","1.52 [1.46, 1.58]","1.41 [1.32, 1.51]"
+"stopping rule / unresolved, medium",1.21,-,0.64
+"stopping rule / unresolved, high","1.23 [1.12, 1.35]","0.89 [0.77, 1.02]","0.63 [0.55, 0.72]"
+"stopping rule / unresolved, xhigh",1.24,"0.66 [0.56, 0.78]",0.63
+"unresolved / agreeing, high, three values","4.68 [3.61, 6.08]","4.57 [3.39, 6.15]","2.96 [2.34, 3.73]"
+"directive / agreeing, high, three values","1.73 [1.47, 2.03]","1.08 [0.88, 1.32]","1.43 [1.19, 1.71]"
+"permission / directive, high, three values","1.26 [1.05, 1.52]","1.29 [1.13, 1.47]","1.02 [0.93, 1.12]"
+"unresolved / agreeing, high, two turns","3.81 [3.12, 4.64]","4.31 [3.67, 5.06]","2.60 [2.09, 3.22]"
+"directive / agreeing, high, two turns","2.00 [1.66, 2.41]","1.31 [1.11, 1.55]","1.42 [1.19, 1.69]"
+"permission / directive, high, two turns","0.91 [0.78, 1.06]","1.01 [0.92, 1.12]","0.98 [0.90, 1.07]"
+"list price of 1,000 calls ($), agreeing",-,1.96,5.84
+"list price of 1,000 calls ($), unresolved",-,3.94,11.87
+"list price of 1,000 calls ($), directive",-,1.77,6.37
+"list price of 1,000 calls ($), declarative decision",-,1.65,5.65

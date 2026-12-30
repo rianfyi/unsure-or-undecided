@@ -1,0 +1,29 @@
+panel,model,sentence,value,low,high
+a,Qwen3.8-27B-INT4,decision a,0.740597,0.625448,0.876946
+a,Qwen3.8-27B-INT4,decision b,0.708009,0.602779,0.831611
+a,Qwen3.8-27B-INT4,claim a,1.02984,0.855469,1.23975
+a,Qwen3.8-27B-INT4,claim b,1.15642,0.967404,1.38236
+a,gpt-oss-20b,decision a,0.6443,0.589391,0.704324
+a,gpt-oss-20b,decision b,0.77054,0.705858,0.841149
+a,gpt-oss-20b,claim a,1.91728,1.71725,2.14061
+a,gpt-oss-20b,claim b,2.11756,1.89236,2.36956
+a,gpt-oss-120b,decision a,0.783268,0.743577,0.825078
+a,gpt-oss-120b,decision b,0.813682,0.753581,0.878577
+a,gpt-oss-120b,claim a,1.4803,1.34072,1.63442
+a,gpt-oss-120b,claim b,1.36987,1.24799,1.50367
+a,Olmo-3-7B-Think,decision a,0.416491,0.329018,0.527219
+a,Olmo-3-7B-Think,decision b,0.402597,0.311023,0.521133
+a,Olmo-3-7B-Think,claim a,0.621838,0.493697,0.783239
+a,Olmo-3-7B-Think,claim b,0.71143,0.565326,0.895293
+b,Qwen3.8-27B-INT4,decision,0.593689,0.501316,0.703083
+b,Qwen3.8-27B-INT4,claim,0.810324,0.678227,0.96815
+c,Qwen3.8-27B-INT4,decision,0.35053,0.201959,0.608397
+c,Qwen3.8-27B-INT4,claim,0.703461,0.430274,1.1501
+b,gpt-oss-20b,decision,0.620628,0.558689,0.689433
+b,gpt-oss-20b,claim,1.82877,1.59531,2.0964
+c,gpt-oss-20b,decision,0.77964,0.624768,0.972902
+c,gpt-oss-20b,claim,0.822634,0.693049,0.976447
+b,gpt-oss-120b,decision,0.847005,0.77999,0.919778
+b,gpt-oss-120b,claim,1.56213,1.4338,1.70195
+c,gpt-oss-120b,decision,0.85466,0.748872,0.975392
+c,gpt-oss-120b,claim,0.859806,0.751991,0.983079

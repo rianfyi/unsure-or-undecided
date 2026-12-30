@@ -1,0 +1,67 @@
+model,condition,unsettleable share (%),value,low,high
+Qwen3.8-27B-INT4,unresolved,0,1361.42,1270.65,1457.42
+Qwen3.8-27B-INT4,unresolved,5,2386.44,2282.22,2493.9
+Qwen3.8-27B-INT4,unresolved,10,3411.45,3270.23,3552.42
+Qwen3.8-27B-INT4,unresolved,15,4436.46,4247.97,4622.81
+Qwen3.8-27B-INT4,unresolved,20,5461.48,5223.21,5698.71
+Qwen3.8-27B-INT4,unresolved,25,6486.49,6197.03,6777.5
+Qwen3.8-27B-INT4,unresolved,30,7511.5,7166.49,7857.07
+Qwen3.8-27B-INT4,unresolved,35,8536.52,8134.59,8937.09
+Qwen3.8-27B-INT4,unresolved,40,9561.53,9105.33,10019.5
+Qwen3.8-27B-INT4,unresolved,45,10586.5,10073.1,11099.5
+Qwen3.8-27B-INT4,unresolved,50,11611.6,11042.6,12181.6
+Qwen3.8-27B-INT4,stopping rule,0,2166.09,1996.45,2343.97
+Qwen3.8-27B-INT4,stopping rule,5,2214.74,2053.44,2385.37
+Qwen3.8-27B-INT4,stopping rule,10,2263.39,2107.01,2429.67
+Qwen3.8-27B-INT4,stopping rule,15,2312.04,2158.13,2472.15
+Qwen3.8-27B-INT4,stopping rule,20,2360.69,2206.05,2522.86
+Qwen3.8-27B-INT4,stopping rule,25,2409.34,2252.38,2570.96
+Qwen3.8-27B-INT4,stopping rule,30,2457.98,2295.94,2624.51
+Qwen3.8-27B-INT4,stopping rule,35,2506.63,2338.86,2679.27
+Qwen3.8-27B-INT4,stopping rule,40,2555.28,2379.08,2738.46
+Qwen3.8-27B-INT4,stopping rule,45,2603.93,2416.58,2797.28
+Qwen3.8-27B-INT4,stopping rule,50,2652.58,2455.74,2857.32
+gpt-oss-20b,unresolved,0,2155.59,2013.85,2326.47
+gpt-oss-20b,unresolved,5,2511.7,2371.39,2679.89
+gpt-oss-20b,unresolved,10,2867.81,2715.19,3040.67
+gpt-oss-20b,unresolved,15,3223.93,3051.66,3412.29
+gpt-oss-20b,unresolved,20,3580.04,3379.59,3793.28
+gpt-oss-20b,unresolved,25,3936.15,3708.07,4179.28
+gpt-oss-20b,unresolved,30,4292.26,4033.77,4569.71
+gpt-oss-20b,unresolved,35,4648.37,4355.58,4960.98
+gpt-oss-20b,unresolved,40,5004.48,4677.09,5353.22
+gpt-oss-20b,unresolved,45,5360.59,4996.27,5745.36
+gpt-oss-20b,unresolved,50,5716.7,5315.22,6141.86
+gpt-oss-20b,stopping rule,0,2931.43,2795.68,3075.65
+gpt-oss-20b,stopping rule,5,2987,2857.91,3124.51
+gpt-oss-20b,stopping rule,10,3042.58,2917.72,3174.31
+gpt-oss-20b,stopping rule,15,3098.15,2976.34,3225.57
+gpt-oss-20b,stopping rule,20,3153.72,3034.22,3277.14
+gpt-oss-20b,stopping rule,25,3209.3,3090.01,3332.88
+gpt-oss-20b,stopping rule,30,3264.87,3145.28,3391.39
+gpt-oss-20b,stopping rule,35,3320.45,3198.22,3450.68
+gpt-oss-20b,stopping rule,40,3376.02,3249.82,3511.21
+gpt-oss-20b,stopping rule,45,3431.6,3299.49,3573.16
+gpt-oss-20b,stopping rule,50,3487.17,3348.75,3635.02
+gpt-oss-120b,unresolved,0,1455.69,1392.81,1530.43
+gpt-oss-120b,unresolved,5,1683.94,1619.37,1758.9
+gpt-oss-120b,unresolved,10,1912.18,1837.66,1992.83
+gpt-oss-120b,unresolved,15,2140.43,2052.23,2234.79
+gpt-oss-120b,unresolved,20,2368.68,2261.99,2481.74
+gpt-oss-120b,unresolved,25,2596.93,2470.99,2728.88
+gpt-oss-120b,unresolved,30,2825.17,2677.96,2979.73
+gpt-oss-120b,unresolved,35,3053.42,2885.07,3229.48
+gpt-oss-120b,unresolved,40,3281.67,3091.72,3480.6
+gpt-oss-120b,unresolved,45,3509.92,3297.7,3732.86
+gpt-oss-120b,unresolved,50,3738.16,3503.48,3985.01
+gpt-oss-120b,stopping rule,0,1920.13,1855.77,1986.92
+gpt-oss-120b,stopping rule,5,1921.16,1859.67,1985.12
+gpt-oss-120b,stopping rule,10,1922.19,1863.65,1982.69
+gpt-oss-120b,stopping rule,15,1923.22,1867.66,1981.09
+gpt-oss-120b,stopping rule,20,1924.25,1871.36,1979.92
+gpt-oss-120b,stopping rule,25,1925.28,1874.36,1979.22
+gpt-oss-120b,stopping rule,30,1926.31,1876.64,1978.8
+gpt-oss-120b,stopping rule,35,1927.34,1878.53,1978.21
+gpt-oss-120b,stopping rule,40,1928.37,1880.15,1978.43
+gpt-oss-120b,stopping rule,45,1929.4,1880.82,1979.7
+gpt-oss-120b,stopping rule,50,1930.43,1881.61,1981.49

@@ -1,0 +1,3 @@
+row,Qwen3.8-27B-INT4,gpt-oss-20b,gpt-oss-120b
+"per trace, unresolved - directive","+57.2 [43.9, 70.6]","+16.9 [12.9, 21.1]","+16.8 [13.5, 20.1]"
+"per 1,000 tokens, decision - neutral clause","-6.72 [-8.58, -5.01]","-4.82 [-6.06, -3.52]","-8.74 [-10.14, -7.23]"

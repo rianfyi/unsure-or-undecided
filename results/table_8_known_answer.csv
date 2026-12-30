@@ -1,0 +1,6 @@
+row,"Qwen3.8-27B-INT4, failed (%)","Qwen3.8-27B-INT4, cost","Qwen3.8-27B-INT4, CONFLICT (%)","gpt-oss-20b, failed (%)","gpt-oss-20b, cost","gpt-oss-20b, CONFLICT (%)","Olmo-3-7B-Think, failed (%)","Olmo-3-7B-Think, cost","Olmo-3-7B-Think, CONFLICT (%)"
+unresolved,0.3,1,0.0,0.3,1,0.0,33.7,1,0.0
+"stopping rule, ET-1",0.3,0.331,98.7,4.3,0.605,80.7,42.3,1.131,21.3
+"stopping rule, ET-2",0.0,0.289,100.0,4.3,0.643,76.0,32.3,1.148,16.0
+directive,92.0,0.085,0.0,96.3,0.212,0.0,66.0,0.935,0.0
+licence,37.3,0.249,99.3,53.3,0.484,82.0,87.7,0.848,38.0

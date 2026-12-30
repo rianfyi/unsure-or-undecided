@@ -1,0 +1,98 @@
+% Drawn by figures/draw_figures.py from the released data files.
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth]
+\begin{scope}[shift={(0.000,.40)}]
+\draw[rounded corners=2.5pt,draw=ql,line width=.4pt] (0.000,0.000) rectangle (4.500,3.750);
+\node[anchor=west,inner sep=0pt,font=\figface{8.4}\fontseries{sb}\selectfont,text=qink,text height=1.5ex,text depth=.35ex] at (0.140,3.480) {Qwen3.8-27B};
+\fill[qw] (0.620,0.550) rectangle (0.905,3.180);
+\fill[qink!20] (0.620,0.815) -- (0.966,1.026) -- (1.312,1.233) -- (1.658,1.437) -- (2.004,1.640) -- (2.350,1.844) -- (2.696,2.046) -- (3.042,2.248) -- (3.388,2.451) -- (3.734,2.653) -- (4.080,2.855) -- (4.080,3.093) -- (3.734,2.867) -- (3.388,2.641) -- (3.042,2.415) -- (2.696,2.190) -- (2.350,1.965) -- (2.004,1.739) -- (1.658,1.515) -- (1.312,1.291) -- (0.966,1.071) -- (0.620,0.854) -- cycle;
+\draw[line width=1.1pt,qink] (0.620,0.834) -- (0.966,1.048) -- (1.312,1.262) -- (1.658,1.476) -- (2.004,1.690) -- (2.350,1.904) -- (2.696,2.118) -- (3.042,2.332) -- (3.388,2.546) -- (3.734,2.760) -- (4.080,2.974);
+\fill[qs!20] (0.620,0.967) -- (0.966,0.979) -- (1.312,0.990) -- (1.658,1.000) -- (2.004,1.010) -- (2.350,1.020) -- (2.696,1.029) -- (3.042,1.038) -- (3.388,1.047) -- (3.734,1.054) -- (4.080,1.063) -- (4.080,1.146) -- (3.734,1.134) -- (3.388,1.122) -- (3.042,1.109) -- (2.696,1.098) -- (2.350,1.087) -- (2.004,1.077) -- (1.658,1.066) -- (1.312,1.057) -- (0.966,1.048) -- (0.620,1.039) -- cycle;
+\draw[line width=1.1pt,qs] (0.620,1.002) -- (0.966,1.012) -- (1.312,1.022) -- (1.658,1.033) -- (2.004,1.043) -- (2.350,1.053) -- (2.696,1.063) -- (3.042,1.073) -- (3.388,1.083) -- (3.734,1.094) -- (4.080,1.104);
+\draw[line width=.6pt,densely dashed,qink] (0.905,0.550) -- (0.905,3.180);
+\filldraw[draw=white,fill=qink,line width=.5pt] (0.905,1.010) circle (.085);
+\node[anchor=west,inner sep=0pt,font=\figface{9.4}\fontseries{sb}\selectfont,text=qink,text height=1.5ex,text depth=.35ex] at (1.025,2.940) {4.1\%};
+\node[anchor=west,inner sep=0pt,font=\figface{6.8},text=qg,text height=1.5ex,text depth=.35ex] at (1.025,2.640) {break-even};
+\draw[line width=.5pt,qink] (0.620,0.550) -- (4.080,0.550);
+\draw[line width=.5pt,qink] (0.620,0.550) -- (0.620,3.180);
+\draw[line width=.5pt,qink] (0.620,0.550) -- (0.620,0.500);
+\node[anchor=north,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (0.620,0.430) {0};
+\draw[line width=.5pt,qink] (2.350,0.550) -- (2.350,0.500);
+\node[anchor=north,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (2.350,0.430) {25};
+\draw[line width=.5pt,qink] (4.080,0.550) -- (4.080,0.500);
+\node[anchor=north,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (4.080,0.430) {50\%};
+\draw[line width=.5pt,qink] (0.620,0.550) -- (0.570,0.550);
+\node[anchor=east,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (0.520,0.550) {0};
+\draw[line width=.5pt,qink] (0.620,1.385) -- (0.570,1.385);
+\node[anchor=east,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (0.520,1.385) {4k};
+\draw[line width=.5pt,qink] (0.620,2.220) -- (0.570,2.220);
+\node[anchor=east,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (0.520,2.220) {8k};
+\draw[line width=.5pt,qink] (0.620,3.055) -- (0.570,3.055);
+\node[anchor=east,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (0.520,3.055) {12k};
+\node[anchor=east,inner sep=0pt,font=\figface{7.4},text=qink,text height=1.5ex,text depth=.35ex] at (2.212,2.074) {unresolved};
+\node[anchor=east,inner sep=0pt,font=\figface{7.4},text=qink,text height=1.5ex,text depth=.35ex] at (4.011,0.821) {stopping rule};
+\node[anchor=center,inner sep=0pt,font=\figface{7.4},text=qg,text height=1.5ex,text depth=.35ex] at (3.180,1.573) {rule costs less};
+\end{scope}
+\begin{scope}[shift={(4.700,.40)}]
+\draw[rounded corners=2.5pt,draw=ql,line width=.4pt] (0.000,0.000) rectangle (4.500,3.750);
+\node[anchor=west,inner sep=0pt,font=\figface{8.4}\fontseries{sb}\selectfont,text=qink,text height=1.5ex,text depth=.35ex] at (0.140,3.480) {gpt-oss-20b};
+\fill[qw] (0.620,0.550) rectangle (1.513,3.180);
+\fill[qink!20] (0.620,0.970) -- (0.966,1.045) -- (1.312,1.117) -- (1.658,1.187) -- (2.004,1.255) -- (2.350,1.324) -- (2.696,1.392) -- (3.042,1.459) -- (3.388,1.526) -- (3.734,1.593) -- (4.080,1.659) -- (4.080,1.832) -- (3.734,1.749) -- (3.388,1.667) -- (3.042,1.586) -- (2.696,1.504) -- (2.350,1.422) -- (2.004,1.342) -- (1.658,1.262) -- (1.312,1.185) -- (0.966,1.109) -- (0.620,1.036) -- cycle;
+\draw[line width=1.1pt,qink] (0.620,1.000) -- (0.966,1.074) -- (1.312,1.149) -- (1.658,1.223) -- (2.004,1.297) -- (2.350,1.372) -- (2.696,1.446) -- (3.042,1.520) -- (3.388,1.595) -- (3.734,1.669) -- (4.080,1.743);
+\fill[qs!20] (0.620,1.134) -- (0.966,1.147) -- (1.312,1.159) -- (1.658,1.171) -- (2.004,1.183) -- (2.350,1.195) -- (2.696,1.207) -- (3.042,1.218) -- (3.388,1.228) -- (3.734,1.239) -- (4.080,1.249) -- (4.080,1.309) -- (3.734,1.296) -- (3.388,1.283) -- (3.042,1.270) -- (2.696,1.258) -- (2.350,1.246) -- (2.004,1.234) -- (1.658,1.223) -- (1.312,1.213) -- (0.966,1.202) -- (0.620,1.192) -- cycle;
+\draw[line width=1.1pt,qs] (0.620,1.162) -- (0.966,1.173) -- (1.312,1.185) -- (1.658,1.197) -- (2.004,1.208) -- (2.350,1.220) -- (2.696,1.231) -- (3.042,1.243) -- (3.388,1.255) -- (3.734,1.266) -- (4.080,1.278);
+\draw[line width=.6pt,densely dashed,qink] (1.513,0.550) -- (1.513,3.180);
+\filldraw[draw=white,fill=qink,line width=.5pt] (1.513,1.192) circle (.085);
+\node[anchor=west,inner sep=0pt,font=\figface{9.4}\fontseries{sb}\selectfont,text=qink,text height=1.5ex,text depth=.35ex] at (1.633,2.940) {12.9\%};
+\node[anchor=west,inner sep=0pt,font=\figface{6.8},text=qg,text height=1.5ex,text depth=.35ex] at (1.633,2.640) {break-even};
+\draw[line width=.5pt,qink] (0.620,0.550) -- (4.080,0.550);
+\draw[line width=.5pt,qink] (0.620,0.550) -- (0.620,3.180);
+\draw[line width=.5pt,qink] (0.620,0.550) -- (0.620,0.500);
+\node[anchor=north,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (0.620,0.430) {0};
+\draw[line width=.5pt,qink] (2.350,0.550) -- (2.350,0.500);
+\node[anchor=north,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (2.350,0.430) {25};
+\draw[line width=.5pt,qink] (4.080,0.550) -- (4.080,0.500);
+\node[anchor=north,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (4.080,0.430) {50\%};
+\draw[line width=.5pt,qink] (0.620,0.550) -- (0.570,0.550);
+\node[anchor=east,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (0.520,0.550) {0};
+\draw[line width=.5pt,qink] (0.620,1.385) -- (0.570,1.385);
+\node[anchor=east,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (0.520,1.385) {4k};
+\draw[line width=.5pt,qink] (0.620,2.220) -- (0.570,2.220);
+\node[anchor=east,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (0.520,2.220) {8k};
+\draw[line width=.5pt,qink] (0.620,3.055) -- (0.570,3.055);
+\node[anchor=east,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (0.520,3.055) {12k};
+\node[anchor=center,inner sep=0pt,font=\figface{7.4},text=qg,text height=1.5ex,text depth=.35ex] at (2.797,2.074) {rule costs less};
+\node[anchor=center,inner sep=0pt,font=\figface{6.8},text=qg,align=center] at (1.067,2.074) {costs\strut\\more\strut};
+\end{scope}
+\begin{scope}[shift={(9.400,.40)}]
+\draw[rounded corners=2.5pt,draw=ql,line width=.4pt] (0.000,0.000) rectangle (4.500,3.750);
+\node[anchor=west,inner sep=0pt,font=\figface{8.4}\fontseries{sb}\selectfont,text=qink,text height=1.5ex,text depth=.35ex] at (0.140,3.480) {gpt-oss-120b};
+\fill[qw] (0.620,0.550) rectangle (1.327,3.180);
+\fill[qink!20] (0.620,0.841) -- (0.966,0.888) -- (1.312,0.934) -- (1.658,0.978) -- (2.004,1.022) -- (2.350,1.066) -- (2.696,1.109) -- (3.042,1.152) -- (3.388,1.195) -- (3.734,1.238) -- (4.080,1.281) -- (4.080,1.382) -- (3.734,1.329) -- (3.388,1.277) -- (3.042,1.224) -- (2.696,1.172) -- (2.350,1.120) -- (2.004,1.068) -- (1.658,1.016) -- (1.312,0.966) -- (0.966,0.917) -- (0.620,0.869) -- cycle;
+\draw[line width=1.1pt,qink] (0.620,0.854) -- (0.966,0.901) -- (1.312,0.949) -- (1.658,0.997) -- (2.004,1.044) -- (2.350,1.092) -- (2.696,1.140) -- (3.042,1.187) -- (3.388,1.235) -- (3.734,1.283) -- (4.080,1.330);
+\fill[qs!20] (0.620,0.937) -- (0.966,0.938) -- (1.312,0.939) -- (1.658,0.940) -- (2.004,0.941) -- (2.350,0.941) -- (2.696,0.942) -- (3.042,0.942) -- (3.388,0.942) -- (3.734,0.943) -- (4.080,0.943) -- (4.080,0.964) -- (3.734,0.963) -- (3.388,0.963) -- (3.042,0.963) -- (2.696,0.963) -- (2.350,0.963) -- (2.004,0.963) -- (1.658,0.964) -- (1.312,0.964) -- (0.966,0.964) -- (0.620,0.965) -- cycle;
+\draw[line width=1.1pt,qs] (0.620,0.951) -- (0.966,0.951) -- (1.312,0.951) -- (1.658,0.951) -- (2.004,0.952) -- (2.350,0.952) -- (2.696,0.952) -- (3.042,0.952) -- (3.388,0.953) -- (3.734,0.953) -- (4.080,0.953);
+\draw[line width=.6pt,densely dashed,qink] (1.327,0.550) -- (1.327,3.180);
+\filldraw[draw=white,fill=qink,line width=.5pt] (1.327,0.951) circle (.085);
+\node[anchor=west,inner sep=0pt,font=\figface{9.4}\fontseries{sb}\selectfont,text=qink,text height=1.5ex,text depth=.35ex] at (1.447,2.940) {10.2\%};
+\node[anchor=west,inner sep=0pt,font=\figface{6.8},text=qg,text height=1.5ex,text depth=.35ex] at (1.447,2.640) {break-even};
+\draw[line width=.5pt,qink] (0.620,0.550) -- (4.080,0.550);
+\draw[line width=.5pt,qink] (0.620,0.550) -- (0.620,3.180);
+\draw[line width=.5pt,qink] (0.620,0.550) -- (0.620,0.500);
+\node[anchor=north,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (0.620,0.430) {0};
+\draw[line width=.5pt,qink] (2.350,0.550) -- (2.350,0.500);
+\node[anchor=north,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (2.350,0.430) {25};
+\draw[line width=.5pt,qink] (4.080,0.550) -- (4.080,0.500);
+\node[anchor=north,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (4.080,0.430) {50\%};
+\draw[line width=.5pt,qink] (0.620,0.550) -- (0.570,0.550);
+\node[anchor=east,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (0.520,0.550) {0};
+\draw[line width=.5pt,qink] (0.620,1.385) -- (0.570,1.385);
+\node[anchor=east,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (0.520,1.385) {4k};
+\draw[line width=.5pt,qink] (0.620,2.220) -- (0.570,2.220);
+\node[anchor=east,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (0.520,2.220) {8k};
+\draw[line width=.5pt,qink] (0.620,3.055) -- (0.570,3.055);
+\node[anchor=east,inner sep=0pt,font=\figface{6.8},text=qink,text height=1.5ex,text depth=.35ex] at (0.520,3.055) {12k};
+\node[anchor=center,inner sep=0pt,font=\figface{7.4},text=qg,text height=1.5ex,text depth=.35ex] at (2.704,2.074) {rule costs less};
+\node[anchor=center,inner sep=0pt,font=\figface{6.8},text=qg,align=center] at (0.974,2.074) {costs\strut\\more\strut};
+\end{scope}
+\node[anchor=south,inner sep=0pt,font=\figface{7.4},text=qink,text height=1.5ex,text depth=.35ex] at (6.950,0.020) {tokens per item, by the share of conflicts that are unsettleable};
+\end{tikzpicture}%

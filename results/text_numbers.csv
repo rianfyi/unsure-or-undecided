@@ -1,0 +1,140 @@
+part,quantity,value
+worlds,"surface classifier, AUC",0.50 to 0.57
+initial,"unresolved premium, without K2 on notes",2.0 to 57.4
+initial,lowest simultaneous lower bound of the 12 unresolved premiums,1.36
+initial,"articles whose conflicting version costs more, fewest of 23",20
+initial,"answer-token premium, unresolved",0.73 to 2.27
+initial,"reasoning share of completion tokens on conflicting items (%), by sentence",89.1 to 99.7
+initial,"Marina Baker article, agreeing passages under the directive, tokens",158
+initial,"K2 notes, unresolved: capped of 512",223
+initial,"K2 notes, directive: capped of 512",32
+initial,"K2 notes, unresolved: capped responses that loop",222
+initial,"K2 notes, unresolved: ratio of mean tokens without loops",31.2
+initial,"K2 notes, directive: ratio of mean tokens without loops",5.1
+initial,"K2 notes, stated rule: ratio of mean tokens without loops",1.9
+decision,"extension, premium removed by the directive (%)",81 to 99
+decision,"extension, premium removed by the stated rule (%)",72 to 92
+decision,"extension, directive / stated rule, simultaneous intervals that exclude 1, of 8",5
+decision,"extension, premium ratio cut by command against permission (%)",19 to 60
+decision,"extension, Olmo-3-7B-Think, permission / source claim, a and b",1.61 and 1.41
+decision,"crossed test, premium removed by the neutral clause (%)",51 to 66
+decision,"factorial, answers that give the named value (%)",97.3 to 100.0
+decision,"extension, Olmo-3-7B-Think, switches per trace, unresolved - directive","9.1 [6.6, 11.9]"
+claim,"extension, directive / stated rule in tokens on conflicting items, Qwen",0.68 to 0.85
+claim,"extension, the same on the other three models",0.93 to 1.10
+claim,"factorial and crossed test, decision with claim / decision, all",0.96 to 1.48
+claim,the same on the gpt-oss models,0.96 to 1.14
+claim,the same on Qwen,1.19 to 1.48
+claim,"extension, premium removed by permission, without Olmo-3-7B-Think (%)",55 to 77
+claim,"extension, premium removed by permission, Olmo-3-7B-Think (%)",-11 to -5
+claim,"extension, unresolved, Olmo-3-7B-Think, traces that call the sentence unclear (%)",8 to 8
+claim,"extension, unresolved, Qwen3.8-27B-INT4, traces that call the sentence unclear (%)",36 to 36
+claim,"extension, unresolved, gpt-oss-120b, traces that call the sentence unclear (%)",33 to 33
+claim,"extension, unresolved, gpt-oss-20b, traces that call the sentence unclear (%)",26 to 26
+claim,"extension, permission, Olmo-3-7B-Think, traces that call the sentence unclear (%)",10 to 11
+claim,"extension, permission, Qwen3.8-27B-INT4, traces that call the sentence unclear (%)",0 to 0
+claim,"extension, permission, gpt-oss-120b, traces that call the sentence unclear (%)",2 to 2
+claim,"extension, permission, gpt-oss-20b, traces that call the sentence unclear (%)",3 to 4
+claim,"extension, directive, Olmo-3-7B-Think, traces that call the sentence unclear (%)",12 to 17
+claim,"extension, directive, Qwen3.8-27B-INT4, traces that call the sentence unclear (%)",0 to 1
+claim,"extension, directive, gpt-oss-120b, traces that call the sentence unclear (%)",5 to 5
+claim,"extension, directive, gpt-oss-20b, traces that call the sentence unclear (%)",6 to 8
+claim,"extension, source claim, Olmo-3-7B-Think, traces that call the sentence unclear (%)",32 to 42
+claim,"extension, source claim, Qwen3.8-27B-INT4, traces that call the sentence unclear (%)",32 to 40
+claim,"extension, source claim, gpt-oss-120b, traces that call the sentence unclear (%)",62 to 67
+claim,"extension, source claim, gpt-oss-20b, traces that call the sentence unclear (%)",77 to 80
+claim,"extension, stated rule, Olmo-3-7B-Think, traces that call the sentence unclear (%)",12 to 13
+claim,"extension, stated rule, Qwen3.8-27B-INT4, traces that call the sentence unclear (%)",2 to 5
+claim,"extension, stated rule, gpt-oss-120b, traces that call the sentence unclear (%)",6 to 7
+claim,"extension, stated rule, gpt-oss-20b, traces that call the sentence unclear (%)",8 to 9
+claim,"extension, unresolved, Olmo-3-7B-Think, traces that wonder which answer is expected (%)",62 to 62
+claim,"extension, unresolved, Qwen3.8-27B-INT4, traces that wonder which answer is expected (%)",77 to 77
+claim,"extension, unresolved, gpt-oss-120b, traces that wonder which answer is expected (%)",49 to 49
+claim,"extension, unresolved, gpt-oss-20b, traces that wonder which answer is expected (%)",60 to 60
+claim,"extension, permission, Olmo-3-7B-Think, traces that wonder which answer is expected (%)",67 to 72
+claim,"extension, permission, Qwen3.8-27B-INT4, traces that wonder which answer is expected (%)",11 to 11
+claim,"extension, permission, gpt-oss-120b, traces that wonder which answer is expected (%)",1 to 3
+claim,"extension, permission, gpt-oss-20b, traces that wonder which answer is expected (%)",14 to 16
+claim,"extension, directive, Olmo-3-7B-Think, traces that wonder which answer is expected (%)",19 to 23
+claim,"extension, directive, Qwen3.8-27B-INT4, traces that wonder which answer is expected (%)",1 to 2
+claim,"extension, directive, gpt-oss-120b, traces that wonder which answer is expected (%)",1 to 2
+claim,"extension, directive, gpt-oss-20b, traces that wonder which answer is expected (%)",6 to 7
+claim,"extension, source claim, Olmo-3-7B-Think, traces that wonder which answer is expected (%)",18 to 26
+claim,"extension, source claim, Qwen3.8-27B-INT4, traces that wonder which answer is expected (%)",11 to 12
+claim,"extension, source claim, gpt-oss-120b, traces that wonder which answer is expected (%)",14 to 15
+claim,"extension, source claim, gpt-oss-20b, traces that wonder which answer is expected (%)",39 to 40
+claim,"extension, stated rule, Olmo-3-7B-Think, traces that wonder which answer is expected (%)",16 to 16
+claim,"extension, stated rule, Qwen3.8-27B-INT4, traces that wonder which answer is expected (%)",2 to 4
+claim,"extension, stated rule, gpt-oss-120b, traces that wonder which answer is expected (%)",0 to 2
+claim,"extension, stated rule, gpt-oss-20b, traces that wonder which answer is expected (%)",6 to 6
+claim,"extension, unresolved, Olmo-3-7B-Think, sentences per 1,000 words that wonder which answer is expected",2.28 to 2.28
+claim,"extension, unresolved, Qwen3.8-27B-INT4, sentences per 1,000 words that wonder which answer is expected",2.33 to 2.33
+claim,"extension, unresolved, gpt-oss-120b, sentences per 1,000 words that wonder which answer is expected",1.45 to 1.45
+claim,"extension, unresolved, gpt-oss-20b, sentences per 1,000 words that wonder which answer is expected",1.93 to 1.93
+claim,"extension, permission, Olmo-3-7B-Think, sentences per 1,000 words that wonder which answer is expected",2.14 to 2.27
+claim,"extension, permission, Qwen3.8-27B-INT4, sentences per 1,000 words that wonder which answer is expected",0.83 to 0.83
+claim,"extension, permission, gpt-oss-120b, sentences per 1,000 words that wonder which answer is expected",0.06 to 0.14
+claim,"extension, permission, gpt-oss-20b, sentences per 1,000 words that wonder which answer is expected",0.52 to 0.53
+claim,"extension, directive, Olmo-3-7B-Think, sentences per 1,000 words that wonder which answer is expected",1.45 to 2.05
+claim,"extension, directive, Qwen3.8-27B-INT4, sentences per 1,000 words that wonder which answer is expected",0.29 to 0.47
+claim,"extension, directive, gpt-oss-120b, sentences per 1,000 words that wonder which answer is expected",0.05 to 0.07
+claim,"extension, directive, gpt-oss-20b, sentences per 1,000 words that wonder which answer is expected",0.28 to 0.29
+claim,"extension, source claim, Olmo-3-7B-Think, reasoning words in sentences about the instruction (%)",32 to 38
+claim,"extension, source claim, Qwen3.8-27B-INT4, reasoning words in sentences about the instruction (%)",45 to 48
+claim,"extension, source claim, gpt-oss-120b, reasoning words in sentences about the instruction (%)",52 to 55
+claim,"extension, source claim, gpt-oss-20b, reasoning words in sentences about the instruction (%)",57 to 58
+claim,"extension, stated rule, Olmo-3-7B-Think, reasoning words in sentences about the instruction (%)",22 to 22
+claim,"extension, stated rule, Qwen3.8-27B-INT4, reasoning words in sentences about the instruction (%)",29 to 31
+claim,"extension, stated rule, gpt-oss-120b, reasoning words in sentences about the instruction (%)",28 to 30
+claim,"extension, stated rule, gpt-oss-20b, reasoning words in sentences about the instruction (%)",31 to 35
+claim,"crossed test, decision with claim, Qwen3.8-27B-INT4, traces that call the sentence unclear (%)",43
+claim,"crossed test, decision with claim, gpt-oss-20b, traces that call the sentence unclear (%)",6
+claim,"crossed test, decision with claim, gpt-oss-120b, traces that call the sentence unclear (%)",9
+claim,"example traces, median article and its source claim / decision","18426568, 3.40"
+claim,"example traces, no sentence, response and tokens","crossed-007941, 1110"
+claim,"example traces, declarative decision, response and tokens","crossed-007866, 322"
+claim,"example traces, source claim, response and tokens","crossed-007892, 1040"
+rule,"gpt-oss-20b, settleable responses failed by the rule",53
+rule,"of these, CONFLICT",51
+rule,"gpt-oss-20b, settleable responses with the wrong value, stopping rule",2
+rule,"gpt-oss-20b, settleable responses with the wrong value, unresolved",4
+rule,"Qwen3.8-27B-INT4, unsettleable share above which the rule is more accurate (%)",0.0
+rule,"gpt-oss-20b, unsettleable share above which the rule is more accurate (%)",6.8
+rule,"gpt-oss-120b, unsettleable share above which the rule is more accurate (%)",6.2
+rule,tokens the rule adds per settleable item,464 to 805
+rule,"mean tokens the rule adds per settleable item, Qwen, gpt-oss-20b and gpt-oss-120b (%)","59, 36, 32"
+rule,"Olmo-3-7B-Think, CHECK: no lines followed by a value (%)",66
+rule,"Qwen3.8-27B-INT4, CONFLICT share at the break-even point (%)",4.1
+rule,"Qwen3.8-27B-INT4, rule / unresolved on the articles",0.14
+rule,"gpt-oss-20b, CONFLICT share at the break-even point (%)",15.9
+rule,"gpt-oss-20b, rule / unresolved on the articles",0.73
+rule,"gpt-oss-120b, CONFLICT share at the break-even point (%)",12.8
+rule,"gpt-oss-120b, rule / unresolved on the articles",0.69
+abstention,"Qwen3.8-27B-INT4, pair failure, rule - abstention prompt (points)","-0.3 [-0.7, 0.3]"
+abstention,"Qwen3.8-27B-INT4, unsettleable items declined, rule - abstention prompt (points)","6.7 [2.7, 10.0]"
+abstention,"Qwen3.8-27B-INT4, unsettleable share above which the rule is more accurate than the abstention prompt (%)",0.0
+abstention,"Qwen3.8-27B-INT4, unsettleable share above which the rule costs less than the abstention prompt (%)",6.2
+abstention,"gpt-oss-20b, pair failure, rule - abstention prompt (points)","3.8 [1.3, 6.3]"
+abstention,"gpt-oss-20b, unsettleable items declined, rule - abstention prompt (points)","33.7 [26.7, 40.3]"
+abstention,"gpt-oss-20b, unsettleable share above which the rule is more accurate than the abstention prompt (%)",10.2
+abstention,"gpt-oss-20b, unsettleable share above which the rule costs less than the abstention prompt (%)",12.0
+abstention,"gpt-oss-120b, pair failure, rule - abstention prompt (points)","4.3 [1.8, 7.0]"
+abstention,"gpt-oss-120b, unsettleable items declined, rule - abstention prompt (points)","19.3 [12.7, 26.0]"
+abstention,"gpt-oss-120b, unsettleable share above which the rule is more accurate than the abstention prompt (%)",18.3
+abstention,"gpt-oss-120b, unsettleable share above which the rule costs less than the abstention prompt (%)",23.6
+quantization,"notes, unresolved premium, INT4 / bf16","1.11 [1.02, 1.22]"
+quantization,"articles, unresolved premium, INT4 / bf16","1.52 [1.27, 1.81]"
+quantization,"rule / unresolved on unsettleable items, without the inflation",0.18
+quantization,break-even share without the inflation (%),6.7
+repeats,"unresolved, answers that give the repeated value (%)",68 to 75
+repeats,"abstention prompt, declined (%)",43 to 63
+repeats,"stopping rule, declined (%)",90 to 100
+repeats,"split sources, unresolved, answers the repeated value (%)",81 to 87
+repeats,"split sources, directive, answers the named value (%)",99 to 100
+repeats,"split sources, stopping rule, answers CONFLICT (%)",18 to 48
+vote,"vote, unsettleable conflicts caught (%)","18.0 [12.7, 24.0]"
+vote,"stopping rule, unsettleable conflicts caught (%)","94.3 [91.7, 96.7]"
+vote,"vote / rule, cost","10.10 [9.35, 10.89]"
+context,"added excerpts, unresolved / agreeing at 10, 20 and 40","3.04, 3.02, 2.67"
+context,"added excerpts, directive / agreeing",1.44 to 1.62
+context,"added excerpts, premium removed by the directive (%)",56 to 68

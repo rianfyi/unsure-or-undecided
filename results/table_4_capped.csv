@@ -1,0 +1,7 @@
+row,capped,responses
+Qwen3.8-27B-INT4,13,512
+Qwen3.8-27B-bf16,0,512
+gpt-oss-20b,0,512
+Nemotron-3-Nano-30B,0,512
+Olmo-3-32B-Think,9,512
+K2-Horizon-7B,223,512
